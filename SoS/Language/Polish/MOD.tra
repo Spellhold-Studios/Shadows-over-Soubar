@@ -1,0 +1,2848 @@
+/////////////////////////////////////////////////////////////////////////////////////
+// Scripts - unified Journal entries
+/////////////////////////////////////////////////////////////////////////////////////
+//SELENCE.BAF
+@5090 = ~Selence Gwiezdne Wzgórze: Dłużnik
+
+Wygląda na to, że mój najnowszy kontakt – złodziejka z Athkatli, wie coś o kimś, kto mnie szukał. Zawarła z nimi umowę, lecz nie powie mi jeszcze, kim oni są – sądzi, że musi mnie wpierw przetestować. Nie mam pewności, o co w tym wszystkim chodzi, ale zdążyła mi oznajmić, iż pewien amnijski możny winien jest jej jakieś pieniądze. Mam odzyskać złoto z sejfu w domu szlachcica, w Dzielnicy Rządowej w Athkatli.~
+//CBPROM06.BAF
+@5091 = ~Kres mroku spowijającego Soubar!
+
+Po zwycięstwie, odniesionym nad Rolfem Niechybne Ostrze w Warowni Lyrara, nastąpił mój powrót w chwale do Soubar. Ciepło mnie przywitano, a następnie zaproponowano stanowisko. Ni mniej, ni więcej, tylko posadę burmistrza. Nie mogę niestety skorzystać z tej propozycji, wszak muszę kontynuować swą karierę łowcy przygód. Tutejsza ludność musi odbudować swe domy i gospodarstwa, zniszczone podczas ataków bandytów. Zasługują na przywódcę, który będzie na miejscu, by im pomóc.~
+@5092 = ~Adiutant
+
+Burmistrz Soubar nagrodził mnie awansem. To wprost nie do uwierzenia – ja, proste dziecko z Candlekeep... A okazało się, że jestem dziecięciem Bhaala. No, a teraz awansuję! Adiutant!~
+@5093 = ~Adiutant
+
+Gajusz, paladyn z Soubar, pod nieobecność oficjalnie wybranych władz, nagrodził mnie awansem. To wprost nie do uwierzenia – ja, proste dziecko z Candlekeep... A okazało się, że jestem dziecięciem Bhaala. No, a teraz awansuję! Adiutant!~
+@5094 = ~Atak na Warownię Lyrara
+
+Po ataku, jaki bandyci przypuścili na Soubar, pozwolono mi na użycie wszelkich środków, aby się z nimi rozprawić – włączając w to uderzenie na ich warownię. Kwestia natarcia została przedyskutowana z prefektem, lecz zbyt wielu jego ludzi zostało zabitych lub rannych w czasie walk, toteż nie może on wysłać żołnierzy, którzy by mi pomogli. Muszę to zrobić we własnym zakresie. Prefekt wskazał mi dwie drogi do Warowni: naziemną, która zmusiłaby mnie do zdobycia blanków zamku, oraz podziemną sieć tuneli, prowadzących z Soubar wprost do Warowni. Jeszcze nie wiem, które z wyjść obiorę; jedno jest pewne – obie drogi są bardzo niebezpieczne. Prefekt życzył mi powodzenia w misji. Mam nadzieję, że wkrótce powrócę do Soubar.~
+//CBPROM05.BAF
+@5095 = ~Kres mroku spowijającego Soubar!
+
+Po zwycięstwie, odniesionym nad Rolfem Niechybne Ostrze w Warowni Lyrara, nastąpił mój powrót w chwale do Soubar. Ciepło mnie przywitano, a następnie obdarzono zaszczytnym stanowiskiem. Ni mniej, ni więcej, tylko posadą burmistrza. Prawdę mówiąc, nie spodziewam się, by sprawowanie tej funkcji przysporzyło zbyt wiele zachodu; tutejsza ludność musi odbudować swe domy i gospodarstwa, zniszczone podczas ataków bandytów. Póki co sądzę, że osiądę tu na jakiś czas.~
+
+/////////////////////////////////////////////////////////////////////////////////////
+// Dialogues - unified Journal entries
+/////////////////////////////////////////////////////////////////////////////////////
+
+//CBSBIN75.D
+@50100 = ~Szpieg w Soubar!
+
+Pewne niepotwierdzone raporty z ratusza wydają się wskazywać, iż bandyci wiedzą doskonale jaką obroną, siłami i zasobami dysponuje Soubar. Prawdopodobnie gdzieś w murach miasta czai się szpieg. Zdania tego jest również prefekt. Nie wiem, kto mógłby nim być, ale pewnym jest, że muszę go znaleźć i unieszkodliwić. Zapłaci za zdradę.~
+@50101 = ~Podejrzani o szpiegostwo
+
+Rozmawialiśmy ze starym przyjacielem, Winthropem, o ostatnich wydarzeniach, które wskazywałyby, że w mieście ukrył się szpieg. Łowca, który właśnie przebywał w gospodzie Winthropa, przypadkiem usłyszał naszą rozmowę i pomógł mi wyselekcjonować potencjalnych szpiegów. Stworzyliśmy listę podejrzanych, których należy przesłuchać w pierwszej kolejności:
+*Łowca z gospody Winthropa
+*Sam Winthrop
+*Burmistrz Sirrus Melandor
+*Osoba, która kupiła dom Artura Młynarza
+*Ktoś z Klubu Towarzyskiego Soubar
+*Chłopak, którego uratowałem z gospodarstwa – Charlie
+*Wysiedleni rolnicy, walczący w starym składzie.~
+@50120 = ~Szpieg w Soubar?
+
+Wydaje mi się, że rozwiązaliśmy zagadkę szpiega w Soubar. Sądzę, że to Winthrop, uważany przeze mnie dotąd za mojego przyjaciela. Został umieszczony w więzieniu pod koszarami Straży, gdzie będzie oczekiwał na proces.~
+@50121 = ~Szpieg w Soubar
+
+Wygląda na to, że podejrzenia prefekta okazały się słuszne; w Soubar działał szpieg. Okazało się, że był nim mój stary przyjaciel, Winthrop. Rolf Niechybne Ostrze uratował go, a na mnie podczas starcia czekała zasadzka.~
+
+//CB285FTX.D
+@50122 = ~Szpieg w Soubar
+
+Wygląda na to, że podejrzenia prefekta okazały się słuszne; w Soubar działał szpieg. Okazało się, że byli to owi wojownicy, którzy udawali rolników z gospodarstw w pobliżu Soubar. Rolf Niechybne Ostrze uratował ich, a na mnie podczas starcia czekała zasadzka.~
+@50123 = ~Szpieg w Soubar?
+
+Wydaje mi się, że rozwiązaliśmy zagadkę szpiega w Soubar. Sądzę, że to, wysiedleni z pobliskich gospodarstw, wojownicy, którzy udawali niewinnych. Zostali umieszczeni w więzieniu pod koszarami Straży, gdzie będą oczekiwali na proces.~
+
+//CB428MJ.D
+@50103 = ~Awans
+
+Prefekt awansował mnie za wykonaną w Straży Soubar pracę. Mój nowy stopień to wachmistrz. Oczekuję, że wraz z tym stopniem wzrośnie odpowiedzialność, ale i wynagrodzenie.~
+@50105 = ~Awans w Straży Soubar!
+
+Raz jeszcze prefekt był zadowolony z realizacji wyznaczonych mi zadań i nagrodził mnie awansem. Mój nowy stopień to rotmistrz. Przyznam, że bardzo mnie to ucieszyło – nie muszę już korzystać z ekwipunku straży, mogę używać własnego.~
+
+//CBCHRRAN.D
+@50124 = ~Szpieg w Soubar?
+
+Wydaje mi się, że rozwiązaliśmy zagadkę szpiega w Soubar. Sądzę, że to łowca z gospody Winthropa. Został umieszczony w więzieniu pod koszarami Straży, gdzie będzie oczekiwał na proces.~
+
+//CBISSON2.D
+@50125 = ~Szpieg w Soubar
+
+Wygląda na to, że podejrzenia prefekta okazały się słuszne; w Soubar działał szpieg. Okazało się, że był nim spotkany wcześniej w Targowie Ceeb Isson. Rolf Niechybne Ostrze uratował go, a na mnie podczas starcia czekała zasadzka.~
+
+//CBSIRRUS.D
+@50126 = ~Atak na Soubar!
+
+Soubar zostało nieoczekiwanie zaatakowane przez niewielki oddział bandytów, jednak rozmiarów strat nie da się nawet oszacować. Nie wiem, jak wielu mieszkańców miasta i jego obrońców utraciło życie w walce, ale coraz mniej mi się podoba to, że burmistrz nie pozwala zaatakować siedziby najeźdźców, znanej jako Warownia Lyrara. Coś trzeba zrobić, a ja czuję, że tylko marnuję swój czas.~
+@50127 = ~Szpieg w Soubar
+
+Wygląda na to, że podejrzenia prefekta okazały się słuszne; w Soubar działał szpieg. To szokujące, lecz, jak się okazało, był nim sam burmistrz – Sirrus Melandor. Rolf Niechybne Ostrze uratował go, a na mnie podczas starcia czekała zasadzka.~
+@50106 = ~Soubar
+
+Nareszcie udało się nam dotrzeć do Soubar. Spotkaliśmy się z burmistrzem, mężczyzną zwanym Sirrus Melandor. Wydaje się on mocno niepokoić o swoje miasto oraz konsekwencjami, którym musiałoby ono stawić czoła, jeśli bandyci byliby w stanie przejąć kontrolę nad społecznością. Melandor nie chce posyłać mnie w otwarty bój z nękającymi mieszkańców Doliny Chionthar bandytami, a ja się z nim zgadzam. Przemoc nie zawsze jest dobrym rozwiązaniem, a my postaramy się jej uniknąć. Burmistrz zaproponował mi dołączenie do Straży Miejskiej Soubar, w nadziei, że broniąc miasta zasłużę na szacunek mieszkańców. Tak też uczynię, postaram się wkupić w łaski mieszkańców, jednocześnie broniąc ich własnym życiem.~
+
+//CBSOUMJ1.D
+@50107 = ~W szeregach Straży
+
+Spotkał się ze mną, dowodzący tutejszą strażą, prefekt. Zgodził się przyjąć mnie do Straży Miejskiej, choć w charakterze szeregowego strażnika. Zmuszono mnie też do pozostawienia całego swojego dobytku w koszarach, gdzie zostanie tymczasowo przechowany, w zamian mam otrzymać przepisowy ekwipunek. Zapewniono mnie, że wszystko zostanie mi zwrócone, kiedy odejdę ze służby lub zostanę oficerem. Póki co, pozostanę w Straży.~
+@50108 = ~Patrol
+
+Prefekt zlecił mi pierwszą misję. Mam się zameldować wachmistrzowi na północnym krańcu Soubar, gdzie obejmę wartę. Nie mam pojęcia, czy bandyci spróbują przebić się do miasta, ale uczynię wszystko, co w mej mocy, by w czasie mojej służby uniknąć śmierci niewinnych mieszczan.~
+@50102 = ~Uratowanie zwiadowców
+
+Prefekt dał mi kolejne zadanie. Razem z wachmistrzem udamy się do gospodarstwa na północ od Soubar, gdzie oddział zwiadowców miał obserwować ruchy wroga. Niestety, ów oddział jeszcze nie powrócił, a prefekt chce, byśmy się dowiedzieli, co się z nim stało.~
+
+//CBSOUMJ2.D
+@50104 = ~Uchodźcy z Triel
+
+Prefekt powierzył mi zadanie zadbania o bezpieczeństwo wewnątrz miasta. Gdy bandyci najechali na znajdujące się na zachodzie Triel, wielu uciekinierów osiedliło się w Soubar. Prefekt boi się, że mogą sprawiać kłopoty mieszkańcom i ich interesom, w związku z tym przez jakiś czas mam pobyć w Narwal, ekskluzywnej karczmie/tawernie w zachodniej części Soubar.~
+@50109 = ~Szkolenie strażników
+
+Po incydencie w Narwal, prefekt rozkazał mi przeszkolić więźniów z Triel mając nadzieję, że wspomogą oni oddziały Soubar w obronie przed najazdami bandytów. Tak wyglądają moje obecne obowiązki, ale prefekt dał po sobie poznać, że jest zadowolony z mojej służby i jeśli uda mi się właściwie przeszkolić ludzi, ponownie mnie awansuje.~
+
+//CBSOUMJ3.D
+@50111 = ~<CHARNAME> na posyłki
+
+Wydawało mi się, że ranga rotmistrza sprawi, iż będę się cieszyć pewnymi przywilejami w Straży Miejskiej Soubar, ale najwyraźniej tak się nie stało. Prefekt zażądał, by doręczyć dwa listy do liderów potężnych organizacji w Amn. Jeden mam dostarczyć prałatowi Wessalenowi, przywódcy Zakonu Promiennego Serca. Drugi mam zanieść do Targowa i wręczyć Wielkiemu Kupcowi Loganowi Coprithowi.~
+@50128 = ~Atak na Soubar!
+
+Bandyci, w odwecie za kłopoty, jakie sprawiliśmy Rolfowi Niechybne Ostrze, przeprowadzili otwarty atak na Soubar. Wielu, naprawdę wielu mieszkańców, strażników i innych poległo lub zaginęło podczas tego napadu. Udało mi się pokonać bandytów, niektórym jednak udało się uciec. Nie spocznę, póki nie odpłacę wszystkim bandytom, którzy poważyli się na ten gwałt, choćby wiązało się to z koniecznością przemierzenia całego Faerûnu. Po tym jak wysłuchał mojej opowieści o całym zajściu, prefekt oznajmił mi, że jego chorąży poległ w walce z agresorem. Ku mojej radości zaproponował objęcie tego prestiżowego stanowiska mnie. Awansuję!~
+@50110 = ~Rotmistrz kompanii
+
+Prefekt przydzielił mi kompanię strażników Soubar. Poprosił, by nakazać moim ludziom przejąć moje dotychczasowe obowiązki, to jest pilnowanie i patrolowanie miasta, i dał mi w tym wolną rękę. Prefekt powiedział, że kompania zebrała się na zewnątrz koszar i czeka tam na mnie.~
+
+//CHARLOTJ.D
+@50113 = ~Status łowcy: Charlotte
+
+Jako łowczyni, Charlotte wydaje się dobrze znać okolice Soubar, szczególnie lasy na południu Soubar i na zachód od Wrót Baldura. Mieliśmy sporo szczęścia, że zdecydowała się nam pomóc przy przeprawie przez potężną rzekę Chionthar. W miejscu, w którym przeprawialiśmy się, rwał ostry nurt, a woda była zdecydowanie za ZIMNA! Na szczęście dzięki wskazówkom Charlotte udało nam się dostać z południowo-wschodniego brzegu na północno-zachodni bez większego szwanku.
+A sama Charlotte coraz bardziej zaczyna się ponownie zachowywać jak łowca. Miejmy nadzieję, że wkrótce odzyska swój dawny status.~
+@50114 = ~Status łowcy: Charlotte
+
+Charlotte, upadła łowczyni, i ja wróciliśmy z szybkiego zwiadu u źródeł Chionthar. Wygląda na to, że wszystko tam wraca do normy. To dobrze, i wydaje nam się, że trucizna z belladonny musiała zostać wlana do rzeki w niewielkich ilościach, więc wpływ na środowisko i życie społeczności w dół biegu rzeki powinien być niewielki. Sama Charlotte zdaje się być bliżej odpowiedzi na pytanie, jak to się stało, że popadła w niełaskę jako łowca, i zrobiła krok w stronę odzyskania szacunku, jakim darzy się prawdziwych łowców.~
+@50208 = ~Status łowcy: Charlotte
+
+Charlotte odzyskała swój status łowcy. Dobrze znów móc widzieć ją szczęśliwą.~
+
+//CHARLOT0.D
+@50115 = ~Rzeka Chionthar znów czysta!
+
+Po spotkaniu z upadłą łowczynią i jej pupilkiem, lwem, odkryliśmy, że potężna Chionthar płynąca do Wrót Baldura została zatruta przez nieświadomego ogra. Ogr, Narulf było mu na imię, został poinstruowany przez swojego szefa, jak wrzucić butelki z sokiem z belladonny do rzeki. Łowczyni próbowała pomóc zwierzętom, chorym i wściekłym, zarażonym belladonną. Doprawdy, mieliśmy łut szczęścia, że udało nam się znaleźć ogra nim środowisko ucierpiało na tyle, że nie byłoby zdolne same się zregenerować. Skoro jednak udało nam się odkryć postępek Narulfa w porę, to z biegiem czasu nie będzie śladu ambarasu; zrymowało się niechcący. Może za parę dni powrócimy by przekonać się, w jakim stopniu natura wróciła do równowagi.~
+
+//CB232CLU.D
+@50200 = ~Szpieg w Soubar
+
+Wygląda na to, że podejrzenia prefekta okazały się słuszne; w Soubar działał szpieg. Okazało się, że był nim uratowany z gospodarstwa chłopak, Charlie. Rolf Niechybne Ostrze uratował go, a na mnie podczas starcia czekała zasadzka.~
+@50202 = ~Płonące gospodarstwa
+
+Podczas walki z bandytami na północ od Soubar, znaleźliśmy młodego chłopaka o imieniu Charlie. Udało mu się uciec bandytom i uniknąć pewnej śmierci, kryjąc się w jabłoniowym sadzie. Powiedział mi, że widział, co się stało z jego rodziną, kiedy bandyci zaatakowali gospodarstwo, ale nie dostrzegł żadnych zwiadowców z Soubar w tej okolicy. Nie wiem, czy minęli już gospodarstwo, czy może sami wpadli w zasadzkę i zginęli. Powrócę do Soubar i zamelduję o tym prefektowi.~
+
+//CBWILLMA.D
+@50201 = ~Męskie problemy Sir Williama
+
+Wygląda na to, że Selence Gwiezdne Wzgórze nakryła jednego z prominentnych szlachciców z Athkatli w kompromitującej sytuacji. Nie wiem, jak on się z tego wyplącze, ale istotne jest, że mam klucz do jego sejfu. Mam zamiar wziąć z niego pieniądze na łapówkę dla Selence i zamknąć jej usta w sprawie jego łóżkowych sensacji.~
+
+//CBLDBUCK.D
+@50203 = ~Budynek lorda Młotorękiego 
+
+Udało mi się oczyścić budynek Bucko z inwazji łakobestii. Nie sądzę, żeby powróciły, ale może odwiedzę go za jakiś czas, by się upewnić.~
+
+//CBISSON1.D
+//CBCUTDF2.D
+@50204 = ~Pomniejszy Pomiot Bhaala?
+
+Czy to możliwe? Spotkaliśmy dziś u Vyatriego, w Targowie, maga. Wydawał się mieć lekkiego świra, ale słyszał o mnie. Powiedział, że w jego żyłach również płynie krew Bhaala, ale nie wiem, czy od urodzenia, czy na skutek wstrętnych eksperymentów jak te, przeprowadzane przez Irenicusa. To bez znaczenia. Ceeb Isson, potężny i boski mag, pomiot Bhaala, powiedział mi, że szuka mnie kilku ludzi. Nie wiedział, jakie mają zamiary względem mnie, ale mam przeczucie, że ich spotkam i wtedy się dowiem.
+Mam nadzieję, że będę mieć wkrótce okazję sprawdzić się na Ceebie, bo jak mi się wydaje, okazja sama puka do drzwi.~
+
+//TOMASTOJ.D
+@50205 = ~Szczury, szczury, szczury...
+
+Pewien kupiec z Athkatli wziął sobie wolne popołudnie i wygląda na to, że nieświadomie nabył Fujarkę szczurołapa. Grał na niej przez jakiś czas i sprowadził setki szczurów do miasta. Udało mi się wyperswadować mu granie na fujarce i nakłonić na powrót do swego kramu. Szczury straciły zainteresowanie grajkiem i ostatecznie poszukały sobie innego miejsca na inwazję.~
+
+//TOMASTO1.D
+@50206 = ~Tomas poluje na półorka zwanego Niechybne Ostrze. Powiedział nam, że Niechybne Ostrze zabił kogoś mu bliskiego.~
+
+//SELENCE.D
+@50207 = ~Selence okazuje się być pożyteczna
+
+Selence Gwiezdne Wzgórze, przemytniczka i paserka z Athkatli, wreszcie zdradziła mi coś istotnego. Dała mi klucz, otwierający zamknięte drzwi w któreś gospodzie tu, w mieście. Powiedziała, że to popularna gospoda, a w Athkatli są tylko dwie większe. Pod Pięcioma Dzbanami, gdzie spotkaliśmy ją wcześniej, to dobry wybór, z drugiej jednak strony, Miedziany Diadem jest co najmniej równie popularną tawerną. Musi chodzić o jedną z nich. Stamtąd, jak powiedziała, dostanę się do tych ludzi, którzy szukali okazji, by się ze mną spotkać. Dobrze by było udać się do jednej z tych tawern i poszukać jakichś wskazówek.~
+
+//////////////////////////////////////////////////////////
+// Fixing invalid dialog.tlk strings (BG1 part mostly)
+//////////////////////////////////////////////////////////
+@9048 = ~Ach, tak... ach... rachunek. Umm... jeszcze jedno piwo, młoda damo... Pewien jestem, że masz już odliczone pieniądze.~ [VOLOO01]
+@9087 = ~Obcy jesteś; nie powinieneś łazić, gdzie cię nie proszą.~ [HALFL02]
+@9088 = ~Chciałbym tylko mieć przy sobie moją fajkę. ~ [HALFL04]
+@9089 = ~I bez tego jestem dostatecznie wściekły!~ [DWARF03]
+@9090 = ~Muszę przestać żłopać... *czka* własne trunki~ [BARTN03]
+@9091 = ~Nie jesteście najemnikami, prawda? Nienawidzę tych dusigroszy.~ [INNKE04]
+@9112 = ~Nie dotykaj mnie, brudasie.~ [NOBw202]
+@9131 = ~To JA jestem tu prawem!~ [FLAMN02]
+
+
+//////////////////////////////////////////////////////////
+// SCRIPTS
+//////////////////////////////////////////////////////////
+
+@10000 = ~Oba końce konopnej liny zostały zawiązane dookoła konaru drzewa. Prowizoryczny „most” teraz łączy oba brzegi rzeki. Możesz przeprawić się przez Chionthar nie tracąc równowagi i nie zostając porwanym prze nurt.~
+@10001 = ~Załoga katapulty ładuje beczki z gorącą smołą.~
+@10002 = ~Załoga katapulty napina wyrzutnię, ładując ramię katapulty.~
+@10003 = ~Załoga katapulty wystrzeliwuje beczkę z gorącą smołą.~
+@10004 = ~Uważajcie na cięcia z boku!~
+@10005 = ~Cios dołem! Za ciosem!~
+@10006 = ~Uderzając zważajcie na kąt natarcia ostrza.~
+@10007 = ~Nieźle.~
+@10008 = ~Strzałę skierujcie nad cel, inaczej spadnie za wcześnie.~
+@10009 = ~Ludzie, ładujcie szybciej te strzały!~
+@10010 = ~Cięciwa przy policzku.~
+@10011 = ~Dobra robota, ludziska.~
+@10012 = ~Ciosy wyprowadzajcie na poziomie oczu.~
+@10013 = ~Łokcie zgięte.~
+@10014 = ~Trzymajcie klingę zdecydowanie i wyprowadźcie cios.~
+@10015 = ~Dobra robota.~
+@10016 = ~Pchnijcie prosto w cel!~
+@10017 = ~Rozluźnijcie chwyt, żołnierzu!~
+@10018 = ~Celujcie w szczeliny zbroi!~
+@10019 = ~Gdy skręcasz, zauważasz, że hall jest ciemny jak smoła w beczce. Twoje doświadczenie poszukiwacza przygód mówi ci, że takich miejsc trzeba się obawiać.~
+@10020 = ~Patrzysz na swoich towarzyszy z dobrze im znanym wyrazem twarzy i kiwasz głową. Każdy z was nieraz stawał w obliczu śmierci i jesteście gotowi, by stanąć przed nią znowu. W głowach całej drużyny kołacze się tylko jedna myśl – to może być koniec.~
+@10021 = ~Ale wcale nie musicie się wycofać. Możecie ruszyć dalej, odważnie mierząc się z wszystkimi wyzwaniami, jakie na was czyhają, albo podkulić ogon i uciec.~
+@10022 = ~To nas przerasta. Powinniśmy znaleźć jakąś pomoc.~
+@10023 = ~Kilka stolików zostało uprzątniętych, Oskarze. Możesz tam posadzić ludzi.~
+@10024 = ~Stoliki są uprzątnięte, Oskarze. Możesz posadzić przy nich ludzi, jeśli chcą.~
+@10025 = ~Oskarze, naczynia są umyte i wysuszone. Idę na przerwę.~
+@10026 = ~Co podać?~
+@10027 = ~Jakąś rybę białą, półmisek sera, chleb i piwo.~
+@10028 = ~Powiadomię Oskara. Za minutę podam do stołu.~
+@10029 = ~Żeberka i jakieś wino, proszę.~
+@10030 = ~Kolejne brudne naczynia.~
+@10031 = ~Po prostu wspaniale. Umyj je.~
+@10032 = ~Atak! Nie wstrzymujcie ognia!~
+@10033 = ~Strzelajcie, to nie uda im się dostać do środka!~
+@10034 = ~Nie bójcie się, chłopcy. Jest mocna. Wytrzyma!~
+@10035 = ~Ludzie! Są tam, gdzie chcieliśmy! Nie mogą się dostać do środka!~
+@10036 = ~Ludzie! Musimy wzmocnić bramę! Zbierz kilku strażników!~
+@10037 = ~Słabnie! Przeładujcie i strzelajcie szybciej, chłopcy!~
+@10038 = ~Brama! Zaraz padnie! Łucznicy, na tyły! Pikinierzy! DO PRZODU!~
+@10039 = ~Oloth plynn dos!~
+@10040 = ~Hlaund ulu usstan!~
+@10041 = ~Khaless nau uss!~
+@10042 = ~Za Quarval-sharess!~
+@10043 = ~Usstan streea!~
+@10044 = ~Żołnierzu!... uciszcie się. Słyszę jakiś hałas.~
+@10045 = ~Co? Gdzie?~
+@10046 = ~Przy grani? Widzisz?~
+@10047 = ~Bandyci! Musimy ostrzec innych! Jest ich zaledwie kilku, ale są dobrze uzbrojeni.~
+@10048 = ~Zabij tak wielu, jak zdołasz, ale jeśli uda im się zbliżyć, wycofamy się do wioski!~
+@10049 = ~Odwrót! Chodź... ukryj się w zaroślach! Wracaj do Soubar!~
+@10050 = ~Tunel się wali! Biegnij co sił!~
+@10051 = ~Wschodni brzeg rzeki Chionthar jest stromy, lecz pokryty masą wystających korzeni i kruchych skał, więc bez problemu możesz zejść po urwisku.~
+@10052 = ~Próbujesz zejść po wschodnim brzegu Chionthar, ale tracisz podparcie i ześlizgujesz się.~
+@10053 = ~Wschodni brzeg rzeki Chionthar jest stromy, lecz pokryty masą wystających korzeni i kruchych skał, więc bez problemu możesz wejść po urwisku.~
+@10054 = ~Próbujesz wspiąć się po brzegu Chionthar, ale ześlizgujesz się i lądujesz z powrotem w lodowatej wodzie.~
+@10055 = ~dołącza do twojej siatki złodziei.~
+@10056 = ~Raz jeszcze, twoja pozycja na podziemnym czarnym rynku zwabiła nowego koleżkę, buchacza. Zyskujesz dodatkowy kontakt w swojej złodziejskiej siatce. Twój nowy pomocnik jest sprzymierzeńcem, ale jego lojalność nie będzie trwała długo, jeśli źle go potraktujesz. Dodatkowo, nie będzie podążał za tobą z regionu mapy na inny, jednak przyjdzie ci z pomocą, jeśli stwierdzi, że takowej potrzebujesz.~
+@10057 = ~Wygląda na to, że Ribald Kramarz odkrył, że do jego sklepu włamano się przez fundamenty Targu Przygód. Wynajął murarzy, którzy zapieczętowali dziurę solidnymi betonowymi blokami i cementem. Nie możesz dostać się do fundamentów bez zaklęcia Zamiana kamienia w błoto, Przeniknięcie ściany, albo podobnego zaklęcia, czy też sprzętu do podkopu. Poza tym, wygląda na to, że nie ma powrotu na miejsca zbrodni.~
+@10058 = ~SARN! SREEN! THALACKZ'HIND! QUARVAL-SHARESS ORTHAE SSUSSUN ELGG!~
+@10059 = ~Zgoda, panowie. Potrzebujemy pomocy Sojuszu Lordów.~ [CB_74163]
+@10060 = ~Bez ich pomocy wkrótce nie damy rady bronić się przed bandytami z Warowni Lyrara.~ [CB_74164]
+@10061 = ~Kontaktowaliśmy się z Piergeironem i władcami Waterdeep, burmistrzu. Nie kiwną palcem.~ [CB_74165]
+@10062 = ~Nie, Gajuszu, to nie do końca prawda. Nie mogą udzielić nam pomocy, muszą bowiem chronić własne interesy. Plotki o wojnie na południu powstrzymują ich od działania.~ [CB_74166]
+@10063 = ~Więc musimy znaleźć kogoś nieskrępowanego polityczną powściągliwością.~ [CB_74167]
+@10064 = ~Czy skarbiec miasta może pozwolić sobie na zaciąg dodatkowych oddziałów? Najemników?~ [CB_74168]
+@10065 = ~Burmistrzu, nie ma mowy, aby Soubar mogło pozwolić sobie na kontrakty z kompaniami najemników.~ [CB_74169]
+@10066 = ~W takim razie nie ma mowy, aby Soubar przetrwało.~ [CB_74170]
+@10067 = ~Co więc sugerujesz, burmistrzu Melandorze?~ [CB_74171]
+@10068 = ~Szczerze powiedziawszy nie wiem, Arwinie, zacny przyjacielu. Masz jakieś pomysły?~ [CB_74172]
+@10069 = ~Może kogoś spośród tych Pomiotów Bhaala z Tethyru?~ [CB_74173]
+@10070 = ~Oszalałeś? Pomiot Bhaala? Z Saradush? W Soubar?~ [CB_74174]
+@10071 = ~Nie, nie wolno nam. Nie możemy tu sprowadzić Pomiotu Bhaala. To byłoby gorsze w skutkach, niż najazd bandytów.~ [CB_74175]
+@10072 = ~Ach, mój zacny „burmistrz”. Jakże miło znów cię widzieć.~ [CB_74176]
+@10073 = ~To ty! Czego tu chcesz? Nie jesteś mile widziany w naszym mieście!~ [CB_74177]
+@10074 = ~Ale będę. Co do twojego pytania – chcę dać ci kolejną szansę. Nie chcę rozlewu krwi. Wiesz o tym. Możemy to rozwiązać w bardziej cywilizowany sposób.~ [CB_74178]
+@10075 = ~Poddaj mi miasto, a zostanie ono ocalone. W przeciwieństwie do Triel.~ [CB_74179]
+@10076 = ~Nigdy! Nie zrobię tego. Nie ma mowy! I z całą pewnością to ty jesteś niecywilizowany.~ [CB_74180]
+@10077 = ~Sirrusie, popełniasz śmiertelny błąd. Zapłacisz za niego... i miasto również.~ [CB_74181]
+@10078 = ~Zabieraj stąd swój bękarci orczy odór! Nie zastraszysz nas. Jesteś tylko tchórzliwym opryszkiem nieczystej krwi.~ [CB_74182]
+@10079 = ~Gajuszu, uspokój się. W tym budynku będziemy zachowywać się przyzwoicie.~ [CB_74183]
+@10080 = ~Burmistrzu, Arwin miał rację. Rozważyłem to ponownie. Myślę, że jego wcześniejsza sugestia była słuszna. Musimy to zrobić.~ [CB_74184]
+@10081 = ~Dziękuję, Lordzie Varrosie. Doceniam twoje poparcie. Jutro udamy się po pomoc.~ [CB_74185]
+@10082 = ~Bardzo dobrze. A teraz, zabierzcie to... stworzenie z mojego miasta. Nie jesteś tu mile widziany.~ [CB_74186]
+@10083 = ~Uważaj w podróży, Arwinie. Nie możemy sobie pozwolić na porażkę. Dla dobra wszystkich z Soubar, musi nam się udać.~ [CB_74187]
+@10084 = ~Na biust Besheby! Gdzie są moi ludzie?!~ [CB_74188]
+@10085 = ~Nie wyjdziesz żywcem z mojego zamku!~ [CB_74189]
+@10086 = ~Chodź, Pomiocie Bhaala, spotkajmy się w moich prywatnych kwaterach!~ [CB_74190]
+@10087 = ~Posiłki! Do przodu!~
+@10088 = ~Żołnierzu, sprowadźcie posiłki!~
+@10089 = ~Gdzie znajdę osobę zwącą się <CHARNAME>?~
+@10090 = ~Naszym celem jest <CHARNAME>, jeśli trafi w nasze ręce, miasto nie zostanie ukarane!~
+@10091 = ~Naszym celem jest <CHARNAME>, Niechybne Ostrze chce głowy tej osoby!~
+@10092 = ~Naszym celem jest <CHARNAME>, dziesięć tysięcy sztuk złota dla tego, kto nam wyda tę osobę!~
+@10093 = ~Chyba, że <CHARNAME> za twoją namową obróci się przeciwko nam, wtedy zabijemy każdego mężczyznę, kobietę i dziecko!~
+@10094 = ~Naszym celem jest <CHARNAME>, wydaj nam tę osobę, i to już!~
+@10095 = ~Osłaniajcie mnie! Zabić ich!~
+@10096 = ~Znajdę naszych ludzi.~
+@10097 = ~Trzymaj się. Wyciągniemy cię z tego w mgnieniu oka.~
+@10098 = ~Chodźmy. Niechybne Ostrze chce zamienić sobie słowo z tobą.~
+@10099 = ~Dobrego dnia. Jeśli potrzebujesz czegoś tutaj, w Śpiewającej Klindze, po prostu daj mi znać.~
+@10100 = ~Witaj w Śpiewającej Klindze. Jeśli czegoś ci trza, po prostu wołaj.~
+@10101 = ~Gdzie jest cała straż Soubar?~
+@10102 = ~Potrzebujemy więcej zaopatrzenia i żołnierzy.~
+@10103 = ~Niech bogowie mają nas w swojej opiece.~
+@10104 = ~Miejmy nadzieję, że wkrótce się to skończy.~
+@10105 = ~Bandyci złupili Triel.~
+@10106 = ~Mam nadzieję, że bandyci nie wrócą.~
+@10107 = ~Na pewno jedzenie i zaopatrzenie jest już w drodze.~
+@10108 = ~Co ten Melandor wyprawia? Dlaczego nie szuka nowych strażników?~
+@10109 = ~Skąd na Dziewięć Piekieł te wszystkie szczury się biorą?!~
+@10110 = ~Talona przysłała swe sługi do Athkatli! Pani Zarazy nadchodzi!~
+@10111 = ~Przeklęte szczury są wszędzie!~
+@10112 = ~Gdyby tylko ktoś oczyścił miasto, nie byłoby tych wszystkich szczurów w rynsztokach.~
+@10113 = ~Kliknij raz jeszcze na konar drzewa, by przewiązać jeden koniec liny dookoła niego, budując prowizoryczny most, mający pomóc ci w przedostaniu się przez rzekę Chionthar.~
+@10114 = ~Jeden koniec konopnej liny został przez ciebie przewiązany dookoła drzewa na wschodnim brzegu. Teraz musisz przywiązać drugi koniec.~
+@10115 = ~Złodziej! Ośmielasz się okradać mnie? Odbiorę to, co według prawa należy do mnie!~
+@10116 = ~Co? Okradać ciebie? Niby czemu miałabym to robić? Odczep się, zanim zawołam straże.~
+@10117 = ~Kłamiesz! Osobiście powiadomię straże. Nie ujdzie ci to na sucho.~
+@10118 = ~Jakby mieli wysłuchać zwykłego wieśniaka. Głupcze.~
+@10119 = ~Hmm, nie można ufać wojskowym. Najlepiej jeśli schowamy gdzieś bezpiecznie nasz ekwipunek, inaczej skonfiskują cały ten sprzęt.~
+
+////////////////////////////////////////////////////////////////////////
+// TP2
+///////////////////////////////////////////////////////////////////////
+@20000 = ~Shadows over Soubar mod do BG II, BG II EE, BGT i EET~
+@20001 = ~Rejestrowanie GUI...~
+@20002 = ~Shadows over Soubar: Selence pojawia się na Promenadzie po spotkaniu z Gaelanem w Slumsach~
+@20003 = ~ Baldur's Gate<TM> i Opowieści z Wybrzeża Mieczy<TM> lub ~
+@20004 = ~„Tortured Souls”~
+@20005 = ~%separator%„The Darkest Day”~
+@20006 = ~%separator%„Shadows over Soubar”~
+@20007 = ~ wraz z nowym(i) rozszerzeniem(ami): ~
+@20008 = ~%separator%„Neverending Journey”~
+@20009 = ~%separator%„Big Picture”~
+@20010 = ~%separator%„Check the Bodies”~
+@200101 = ~%separator%„Region of Terror”~
+@20011 = ~Rozpoczęcie rozgrywki%bgt%Cienie Amn<TM>%separator2%%ts%%tdd%%sos%%nej%%bp%%ctb%%rot%~
+@20012 = ~Naprawianie nieprawidlowych linii......~
+@20013 = ~Uaktualnianie Mapy swiata...~
+@20014 = ~Wężowa knieja~
+@20015 = ~Trollowe góry~
+@20016 = ~Eshpurta~
+@20017 = ~Świątynia Wiedzy~
+@20018 = ~Riatavin~
+@20019 = ~Knieja Mir~
+@20020 = ~Nawiedzony las~
+@20021 = ~Trollowy bród~
+@20022 = ~Wieża Orgotha~
+@20023 = ~Purskul~
+@20024 = ~Zardzewiała Pochwa~
+@20025 = ~Chionthar~
+@20026 = ~Uzupelnianie zasad (2DA, IDS)...~
+
+@20028 = ~Dziedzictwo Amaunatora~
+@20029 = ~Promień słońca~
+@20030 = ~Oddech Auril~
+@20031 = ~Stożek zimna~
+@20032 = ~Cynizm~
+@20033 = ~Znajdowanie pułapek~
+@20034 = ~Otwarcie~
+@20035 = ~Pocałunek Posępnego mrozu~
+@20036 = ~Burza zemsty~
+@20037 = ~Swoboda działania~
+@20038 = ~Rozmycie~
+@20039 = ~Lustrzane odbicie~
+@20040 = ~Ociemniałość~
+@20041 = ~Migoczące barwy~
+@20042 = ~Płaszcz strachu~
+@20043 = ~Kostur demona~
+@20044 = ~Przyzwanie Tanar'ri~
+@20045 = ~Przemiana w Zabójcę~
+@20046 = ~Piekielne ostrze: Pożeracz żywotów~
+@20047 = ~Przyspieszenie~
+@20048 = ~Piekielne ostrze: Wysysacz dusz~
+@20049 = ~Ochrona przed negatywną energią~
+@20050 = ~Piekielne ostrze: Łupieżca dusz~
+@20051 = ~Przemiana Tensera~
+@20052 = ~Piekielne ostrze: Zasysacz dusz~
+@20053 = ~Klosz niewrażliwości mniejszej~
+@20054 = ~Piekielne ostrze: Obnażyciel dusz~
+@20055 = ~Kamienna skóra~
+@20056 = ~Piekielne ostrze: Spopielacz dusz~
+@20057 = ~Mgielny horror~
+@20058 = ~Miecz głodu~
+@20059 = ~Symbol śmierci~
+@20060 = ~Szał barbarzyńcy~
+@20061 = ~Czarodziejskie oko~
+@20062 = ~Leczenie oślepienia~
+@20063 = ~Wykrycie niewidzialnego~
+@20064 = ~Kostur umiejętności~
+@20065 = ~Leczenie poważnych ran~
+@20066 = ~Ożywienie martwego~
+@20067 = ~Gospodarstwa położone na północ od Soubar to miejsca zazwyczaj ciche i spokojne. W normalnych okolicznościach można w nich znaleźć odprężenie kładąc się w cieniu wielkiego dębu albo wylegując się w słońcu obok małego stawu. Niestety, w związku z kłopotami w Dolinie Chionthar, te pofałdowane, pełne zaoranych pól uprawnych, pastwisk i sadów wzgórza, nie stanowią miejsca, w którym można by obecnie miło spędzić czas. Bandyci z Warowni Lyrara najechali przynajmniej kilka gospodarstw, skutkiem czego, w trakcie krótkiej podróży na północ od miasta, twoim oczom ukazuje się czarny dym unoszący się znad zgliszcz.
+
+Kiedy wkraczasz na teren jednego z takich gospodarstw, wyczuwasz fetor rozkładającej się padliny. Ze swej kryjówki dostrzegasz w oddali pewną liczbę bandytów wciąż wałęsających się po gospodarstwie. W zasięgu wzroku nie ma żadnych mieszkańców, ale modlisz się do bogów, by przynajmniej kilku przeżyło atak.~ [LEKSOS01]
+@20068 = ~Podnosisz wzrok i pokrótce badasz zniszczenia górnego poziomu Warowni Lyrara. W pokoju zapanował nieład – rozbryzgi krwi, twojej i Rolfa, utworzyły na ścianach przypadkowe wzory śmierci. Meble są połamane, posiekane, zmiażdżone; nadają się jedynie do spalenia. Na podłodze walają się metalowe płyty z uszkodzonej zbroi.
+
+Walka ze spoczywającym teraz u twych stóp Rolfem Niechybne Ostrze była niewątpliwie wielką bitwą, i zajmie w twych wspomnieniach poczesne miejsce, podobnie jak starcie z Sarevokiem pod Wrotami Baldura, pierwsze spotkanie z wrogo nastawionym gnollem, pokonanie Upiornego rycerza w głębokich podziemiach Wieży Durlaga, zabicie pierwszego smoka, starcie z wojownikami i magami Kultu smoka czy przebicie się przez Podmrok z depczącymi ci po piętach drowami.
+
+Realizowane przez ciebie w poszukiwaniu przygód zadania doprowadziły cię do wielu egzotycznych miejsc, fantastycznych światów i pozwoliły ci na spotkanie wszystkich ras, nie tylko Faerûnu, lecz także innych sfer – zarówno dobrych, jak i tych złych. Wszystko ma jednak swoją cenę – możność przeżycia tych przygód sporo kosztowała twoje ciało i duszę, skutkiem czego odczuwasz już pewne znużenie. Opierasz się ciężko na rękojeści broni, a u twych stóp leży martwy Rolf.
+
+Wraz z jego śmiercią, pokój raz jeszcze może zawitać do Soubar i całej Doliny Chionthar; bez swojego przywódcy pozostali przy życiu opryszkowie i bandyci, którzy zaszyli się w Warowni Lyrara, będą zmuszeni się rozproszyć. By zakończyć to zadanie i usunąć mrok spowijający Soubar, musisz uczynić jeszcze jedną rzecz – zdać relację o powodzeniu swojej misji burmistrzowi Soubar. Powrót tam nie zajmie ci wiele czasu, a możesz liczyć na zwolnienie z milicji. To pozwoli ci kontynuować przygody w Amn lub Tethyrze, czy też osiąść przy ciepłym palenisku w jakiejś przyjemnej gospodzie.~ [LEKSOS02]
+@20069 = ~Instalowanie dialogow...~
+@20070 = ~Uzupelnianie oryginalnych obszarow i skryptow BG2...~
+@20071 = ~Nocą Targ Przygód jest zamknięty – możesz poczekać do rana, kiedy Ribald otworzy swój sklep.~
+@20072 = ~Instalowanie nowych skryptow...~
+@20073 = ~Instalowanie nowych obszarow...~
+@20074 = ~Pajęczyny, pochodzenia zarówno naturalnego, jak i magicznego, powodują, że dostęp do tego lochu jest trudny i napawa cię wstrętem.~
+@20075 = ~Klub towarzyski w Soubar~
+@20076 = ~Narwal~
+@20077 = ~Koszary straży Soubar~
+@20078 = ~Ratusz Soubar~
+@20079 = ~Czytelnia nauki Chaunteanu~
+@20080 = ~Na północ – Warownia Lyrara~
+@20081 = ~Na południe – rzeka Chionthar~
+@20082 = ~Noc~
+@20083 = ~Czerwony Smok znad Ansalonu~
+@20084 = ~Upadek Istar~
+@20085 = ~Sztuka abstrakcyjna~
+@20086 = ~Te worki, baryłki i pojemniki wypełnione są różnymi artykułami żywnościowymi i niepsującymi się towarami. Wygląda na to, że niższy poziom więzienia Soubar jest używany również jako magazyn podstawowych zapasów miasta.~
+@20087 = ~Warownia Lyrara~
+@20088 = ~Ten wieńczący szkatułkę Lyrara posążek przedstawia Tyche lub, być może, nawet dawniejszą boginię szczęścia.~
+@20089 = ~Wszystkie te wysokie kamienne posągi wykazują podobieństwo do odzianej w szatę figury, o twarzy zwróconej ku tyłowi.~
+@20090 = ~Instalowanie stworzen...~
+@20091 = ~Bolivar~
+@20092 = ~Taa?~ [CBBOL_16]
+@20093 = ~Tu skończylim.~ [CBBOL_01]
+@20094 = ~Co? Myślisz, że nasze wrogi przyjdom do nas?~ [CBBOL_13]
+@20095 = ~Tera ja poprowadze.~ [CBBOL_09]
+@20096 = ~Dość zabawy na dziś, czas spać.~ [CBBOL_11]
+@20097 = ~Dość tego. Zabierzmy sie za robote.~ [CBBOL_12]
+@20098 = ~Rozpłatam cie na dwoje.~ [CBBOL_04]
+@20099 = ~Chono tu, gnido.~ [CBBOL_05]
+@20100 = ~Giń!~ [CBBOL_06]
+@20101 = ~Umyje brode w twojej jusze.~ [CBBOL_07]
+@20103 = ~Nie... moge... iść...~ [CBBOL_15]
+@20104 = ~Potrzebuje leczenia.~ [CBBOL_14]
+@20105 = ~Pewnie, kiedy wszystko inne zawodzi, rzuć najprzód krasnoluda.~ [CBBOL_08]
+@20106 = ~Naprawde nie masz żadnego tropu, co?~ [CBBOL_30]
+@20107 = ~Czego?~ [CBBOL_17]
+@20108 = ~Tum jest.~ [CBBOL_18]
+@20109 = ~Hmmm?~ [CBBOL_19]
+@20110 = ~Ta?~ [CBBOL_21]
+@20111 = ~Czego?!~ [CBBOL_22]
+@20112 = ~Jako prawisz, dawaj dalej.~ [CBBOL_31]
+@20113 = ~Racja.~ [CBBOL_24]
+@20114 = ~Patrz, jak mi idzie.~ [CBBOL_25]
+@20115 = ~Proste jak ciacho z goblina.~ [CBBOL_29]
+@20116 = ~Taa est.~ [CBBOL_27]
+@20117 = ~To wszystko?~ [CBBOL_28]
+@20118 = ~Odpocznijmy teraz, odważny przyjacielu.~ [CBBOL_39]
+@20119 = ~Nie zapomnom nas.~ [CBBOL_40]
+@20120 = ~To najlepsze, co możesz zrobić?~ [CBBOL_34]
+@20122 = ~Bodajbyś szczezł po tym, gnoju.~ [CBBOL_33]
+@20123 = ~Przeklinam twe oczy.~ [CBBOL_32]
+@20124 = ~Nic z tego... uciekaj!~ [CBBOL_02]
+@20125 = ~Zapytany o przeszłość, BOLIVAR, krasnolud o typowym dla tej rasy budowie, wzroście i wadze, wypowiada oschłym i wypitym głosem, „odpieprz się”, po czym zazwyczaj w tył głowy pytającego uderza kamień. Przeszłość Bolivara nie należy do wyrazistych, nie zalicza się on bowiem do gawędziarzy, w przeciwieństwie do jego charakteru – stanowi on archetyp krasnoluda: oschły, szorstki, wybuchowy i pijany. Pije wszystko, co może znaleźć; w myśl zasady: im bardziej sfermentowane, tym lepiej. Nie potrafisz odpowiedzieć, czy jego sposób bycia wynika z faktu, że jest krasnoludem, jest gwałtowny, pijany, albo po prostu taki jest z natury. Ale to może i lepiej nie wiedzieć, dlaczego jest tak podły.~
+@20126 = ~Ork bandyta~
+@20127 = ~Bandyta z oddziału~
+@20128 = ~Dowódca oddziału~
+@20129 = ~Charlie~
+@20130 = ~Krowa~
+@20131 = ~Poszukiwacz przygód~
+@20132 = ~Koń~
+@20133 = ~Niziołek złodziej~
+@20134 = ~Mieszkaniec Soubar~
+@20135 = ~Kot~
+@20136 = ~Wojownik~
+@20137 = ~Rotmistrz Soubar~
+@20138 = ~Operator katapulty (pierwszy oddział)~
+@20139 = ~Operator katapulty~
+@20140 = ~Operator katapulty (drugi oddział)~
+@20141 = ~Mieszkaniec Triel~
+@20142 = ~Gnoll~
+@20143 = ~Hobgoblin wojownik~
+@20144 = ~Ork łucznik~
+@20145 = ~Troll~
+@20146 = ~Pomywacz~
+@20147 = ~Posługaczka~
+@20148 = ~Kiper~
+@20149 = ~Edward~
+@20150 = ~Erdane~
+@20151 = ~Reyna~
+@20152 = ~Prefekt Soubar~
+@20153 = ~Bandyta łucznik~
+@20154 = ~Odźwierny~
+@20155 = ~Straż mostu zwodzonego~
+@20156 = ~Bandyta-olbrzym~
+@20157 = ~Alduvar Śnieżnoznaki~
+@20158 = ~Alduvar Śnieżnoznaki~
+@20159 = ~Narulf~
+@20160 = ~Lord Arwin Kothonos~
+@20161 = ~Arwin Kothonos~
+@20162 = ~Są zbyt silni! Wycofujemy się!~ [ILLASE06]
+@20163 = ~Gińcie, głupcy!~ [ILLASE02]
+@20164 = ~Czerwoni zabójcy, do ataku!~ [ILLASE03]
+@20167 = ~Nie przeszkodzisz mi.~ [ILLASE01]
+@20168 = ~Amnijski żołnierz~
+@20169 = ~Amnijski legionista~
+@20170 = ~Cóż, Yaga-Shura nie spotkał jeszcze takiej broni, jak ta, którą dzierżę!~
+@20171 = ~Zguba Bane'a~
+@20172 = ~Lisz Bane'a~
+@20173 = ~Niezniszczony lisz Bane'a~
+@20174 = ~Władca wilkołaków~
+@20175 = ~Płonący szkielet~
+@20176 = ~Chaunteański pastor~
+@20177 = ~Niedźwiedź grizzly~
+@20178 = ~Cętkowany lew~
+@20179 = ~Wilk~
+@20180 = ~Łowca~
+@20181 = ~Strażnik Soubar~
+@20182 = ~Smok głębinowy: Drake~
+@20183 = ~Smok głębinowy~
+@20184 = ~Smok głębinowy: Humanoid~
+@20185 = ~Smok głębinowy: Wąż~
+@20186 = ~Betra Bucko~
+@20187 = ~Drider kapłan~
+@20188 = ~Drider wojownik~
+@20189 = ~Drider czarodziej~
+@20190 = ~Gracz w strzałki~
+@20191 = ~Tarcza do strzałek~
+@20192 = ~Drow wojownik~
+@20193 = ~Najwyższa służka Lolth~
+@20194 = ~Najwyższa służka~
+@20195 = ~Najwyższa kapłanka Lolth~
+@20196 = ~Najwyższa kapłanka~
+@20197 = ~Drow czarodziej~
+@20198 = ~Gajusz Varros~
+@20199 = ~Gajusz Varros~
+@20200 = ~Większy kościany demon~
+@20201 = ~Bandyta~
+@20202 = ~Ceeb Isson~
+@20203 = ~Bracia Czuwania, odwrót!~ [ODREN06]
+@20204 = ~Ku chwale Helma!~ [ODREN02]
+@20205 = ~Niech Helm poprowadzi moją rękę!~ [ODREN03]
+@20208 = ~Niech Helm cię strzeże.~ [ODREN01]
+@20209 = ~Ken Piekarz~
+@20210 = ~Lord Bucko Młotoręki~
+@20211 = ~Lord Bucko~
+@20212 = ~Awatar Lolth~
+@20217 = ~Ośmielasz się do mnie zbliżyć, śmiertelniku?~ [DEMOG01]
+@20218 = ~Lolth~
+@20219 = ~Lolth~
+@20220 = ~Leeta Bucko~
+@20221 = ~Magiczne usta~
+@20222 = ~Dozorca więzienia~
+@20223 = ~Wściekły wilk~
+@20224 = ~Wściekły niedźwiedź~
+@20225 = ~Wściekły jeleń~
+@20226 = ~Rolf Niechybne Ostrze~
+@20227 = ~Rolf Niechybne Ostrze~
+@20228 = ~Dobra zabawa! HA!!~ [GROM02]
+@20229 = ~Głupcy!~ [GROM03]
+@20231 = ~To n-n... nie możliwe...~ [GROM05]
+@20232 = ~Zwiastun Świtu Alvanna~
+@20233 = ~Flecista~
+@20237 = ~Wachmistrz Soubar~
+@20238 = ~Kąpiąca się kobieta~
+@20239 = ~Berda Cedmac~
+@20240 = ~Johan Branding~
+@20241 = ~Ludwig Kross~
+@20242 = ~Oskar Kerlin~
+@20243 = ~Maria Wrzos~
+@20244 = ~Eryn Lashir~
+@20245 = ~Winthrop~
+@20246 = ~Auberigine~
+@20247 = ~Voron Lashir~
+@20248 = ~Śpiący soubarianin~
+@20249 = ~Forel Lashir~
+@20250 = ~Challot~
+@20251 = ~Gaolla Lashir~
+@20252 = ~Susan Branding~
+@20253 = ~Jill Ann Kross~
+@20254 = ~Laura Kross~
+@20255 = ~Karl Kross~
+@20256 = ~Preparator zwierząt~
+@20257 = ~Wytwórca mydła~
+@20258 = ~Rzeźnik~
+@20259 = ~Kołodziej~
+@20260 = ~Sprzedawca ryb~
+@20261 = ~Perfumerzysta~
+@20262 = ~Księgowy~
+@20263 = ~Aptekarz~
+@20264 = ~Piekarz~
+@20265 = ~Cyrulik~
+@20266 = ~Piwowar~
+@20267 = ~Mydlarz~
+@20268 = ~Szewc~
+@20269 = ~Kwiaciarz~
+@20270 = ~Złotnik~
+@20271 = ~Uzdrowiciel~
+@20272 = ~Jubiler~
+@20273 = ~Handlarz starzyzną~
+@20274 = ~Kamieniarz~
+@20275 = ~Bankier~
+@20276 = ~Garncarz~
+@20277 = ~Mędrzec~
+@20278 = ~Krawiec~
+@20279 = ~Wytwórca narzędzi~
+@20280 = ~Przedsiębiorca pogrzebowy~
+@20281 = ~Rzeźbiarz~
+@20282 = ~Sendai~
+@20283 = ~Roger Paser~
+@20284 = ~Sirrus Melandor~
+@20285 = ~Sirrus Melandor~
+@20286 = ~Abor Bucko~
+@20287 = ~Pomniejszy pająk~
+@20288 = ~Odrażający yeti~
+@20289 = ~Korhun Bucko~
+@20290 = ~Zmumifikowany banita~
+@20291 = ~Rura kanalizacyjna~
+@20292 = ~Tanar'ri~
+@20293 = ~Gaelion~
+@20294 = ~Gaelion~
+@20295 = ~Maltanar~
+@20296 = ~Maltanar~
+@20297 = ~Mercurial~
+@20298 = ~Mercurial~
+@20299 = ~Honor i chwała będą nasze!~
+@20301 = ~W imię Vistani, przeklinam ciebie!~
+@20302 = ~Naprzód więc, przejdźmy do legendy.~
+@20303 = ~Najlepiej będzie, jeśli pomyślimy o spoczynku. Moje reakcje nie są zbyt szybkie.~
+@20304 = ~Jeśli wszystkim, czego oczekiwałbym od życia byłoby stanie w miejscu i gwizdanie, wybrałbym dalece bezpieczniejsze miejsce, niż to.~
+@20305 = ~Pożałujesz, że wszedłeś mi w drogę.~
+@20306 = ~Poderżnę ci gardło szybciej, niż zdążysz zmrużyć oczy.~
+@20309 = ~Jeśli masz odrobinę współczucia, potrzebuję leczenia!~
+@20310 = ~Jak zwykle – niebezpieczeństwo czai się za każdym krzakiem.~
+@20311 = ~Głosy miasta; tworzą własną muzykę.~
+@20312 = ~Trzymaj się... Cienie wokół... mają, ach, zęby.~
+@20313 = ~Godziny światła słonecznego są tak cenne.~
+@20314 = ~Niebezpieczeństwo zawsze najbliżej czai się w nocy.~
+@20315 = ~Chcesz czegoś?~
+@20316 = ~Jakie dokładnie jest twe życzenie?~
+@20317 = ~Co jest potrzebne?~
+@20318 = ~Spytaj jednak, odpowiem.~
+@20319 = ~Do usług.~
+@20320 = ~Najlepsze będzie odpowiednie. Oczekuję przyzwoitej butelki wina.~
+@20321 = ~Łatwiej zrobić, niż powiedzieć.~
+@20322 = ~Ponieważ nalegasz.~
+@20323 = ~To wymaga specjalnego traktowania.~
+@20324 = ~Wdzięcznie i szybko, jak zawsze.~
+@20325 = ~To jest mym przeznaczeniem? Idź, przynieś i zrób?~
+@20326 = ~To nie zakrawa na bycie legendarnym.~
+@20327 = ~Myślisz, że to takie proste, na jakie wygląda?~
+@20328 = ~Ten cyrk zapamięta twe czyny na zawsze!~
+@20329 = ~Zapamiętasz tę chwilę!~
+@20330 = ~Ha! Mogę zrobić to lepiej.~
+@20331 = ~Moje ręce są już dość zajęte.~
+@20332 = ~Jak zwykle – ślady są ślepe, głuche i zawsze nieme.~
+@20333 = ~Nie patrz zbyt dokładnie. Cienie są moimi przyjaciółmi.~
+@20334 = ~Moje skupienie! Przepadło!~
+@20335 = ~Potencjusz~
+@20336 = ~Potencjusz~
+@20337 = ~Te Elle~
+@20338 = ~Te Elle~
+@20339 = ~Pomniejszy robak wstrząsów~
+@20340 = ~Większy robak wstrząsów~
+@20341 = ~Robak wstrząsów~
+@20342 = ~Większy wilkołak~
+@20343 = ~Sir William~
+@20344 = ~Śpiący Sir William~
+@20345 = ~Sługa~
+@20346 = ~Charlotte~
+@20347 = ~Zrobię wszystko, co w mojej mocy, by trzymać się z daleka od kłopotów.~ [CHARL_04]
+@20348 = ~W ogóle nic nam nie wychodzi.~ [CHARL_01]
+@20349 = ~Muszę się pożegnać.~ [CHARL_02]
+@20350 = ~Postaram się być dobrym przywódcą.~ [CHARL_08]
+@20351 = ~Nie mogę iść dalej. Potrzebuję snu, zanim padnę z wycieńczenia.~ [CHARL_11]
+@20352 = ~Stanie tutaj to marnowanie moich talentów.~ [CHARL_12]
+@20353 = ~Do boju!~ [CHARL_05]
+@20354 = ~Czas sprawdzić moją odwagę.~ [CHARL_06]
+@20355 = ~Teraz zapłacisz.~ [CHARL_07]
+@20357 = ~Nalegam, by udzielono mi jakiejś pomocy.~ [CHARL_14]
+@20358 = ~Naprawdę nie czuję się dobrze.~ [CHARL_15]
+@20359 = ~Oczekuję na twoje rozkazy.~ [CHARL_19]
+@20360 = ~Naprzód.~ [CHARL_20]
+@20361 = ~Co rozkażesz?~ [CHARL_21]
+@20362 = ~Myślę, że jestem gotowa.~ [CHARL_22]
+@20363 = ~Masz moją niepodzielną uwagę.~ [CHARL_17]
+@20364 = ~Co sobie zażyczysz?~ [CHARL_16]
+@20365 = ~Oczywiście.~ [CHARL_24]
+@20366 = ~Brzmi rozsądnie.~ [CHARL_25]
+@20367 = ~Tak.~ [CHARL_26]
+@20368 = ~Zgoda.~ [CHARL_27]
+@20369 = ~Jeśli tego chcesz.~ [CHARL_28]
+@20370 = ~Zrozumiano.~ [CHARL_29]
+@20371 = ~Tak, kochanie?~ [CHARL_30]
+@20372 = ~Zapalę za ciebie świecę.~ [CHARL_39]
+@20373 = ~Och, jak widzę, próbujesz udowadnić, kto jest najbardziej irytujący.~ [CHARL_31]
+@20374 = ~Mam nadzieję, że twoją rękę pochłonie mór.~ [CHARL_33]
+@20375 = ~Zapytana o przeszłość, CHARLOTTE zaczyna opowieść o tym, jak dorastała na odizolowanej wyspie elfów, Evermeet, gdzie pobierała nauki w klasycznych dziedzinach sztuki, literatury, religii, historii, muzyki i dramatu. Mimo że przyjemne, studia te nie były czymś, co pozwoliłoby jej poczuć się wartościowym członkiem swej społeczności. Pomimo pewnych niewątpliwych umiejętności – możliwości rozpoznania dokładnego czasu (z dokładnością do roku) namalowania obrazu i jego twórcy, nie została obdarzona talentem, by stworzyć własne, oryginalne dzieło. Wiedząc to zdecydowała, że potrzebuje czegoś innego; kiedy skończyła studia, jako młoda elfka, opuściła wyspę i wbrew woli rodziny, wyruszyła w podróż na, opuszczany przez inne elfy, stały ląd. Charlotte poświęciła całe dziesięciolecia na wędrówki po lasach, nim uświadomiła sobie, że jest łowcą. Mimo iż nigdy nie przeszła formalnego przeszkolenia w tej dziedzinie, stała się ona jej powołaniem – nową drogę życia potraktowała niezwykle poważnie i, czy to za sprawą elfiej, czy też może kobiecej natury (nie ma to jednak żadnego znaczenia) okazała się być całkiem utalentowana. Ostatnio, z jakiejś przyczyny straciła wiarę, skutkiem czego nie potrafi korzystać ze swoich umiejętności. Jednak w sercu w dalszym ciągu pozostaje łowcą, dlatego ostatecznie w pełni odzyska swój status.~
+@20376 = ~Tomas Tomalson~
+@20377 = ~Tomas~
+@20378 = ~Przewaga jest zbyt duża... odwrót.~ [CBTOM_01]
+@20379 = ~Jestem tak podekscytowany, że nie mogę tego ukryć.~ [CBTOM_30]
+@20380 = ~<CHARNAME>, potrzebuję odpoczynku.~ [CBTOM_11]
+@20381 = ~Droga tutaj była całkiem męcząca.~ [CBTOM_10]
+@20382 = ~Oni nigdzie nie idą.~ [CBTOM_07]
+@20383 = ~Dostałem ich.~ [CBTOM_06]
+@20384 = ~Zajmę się tym.~ [CBTOM_03]
+@20385 = ~Spróbuję trzymać to przez chwilę.~ [CBTOM_04]
+@20386 = ~Nie mogę kontynuować walki, jeśli mam pozostać przy życiu.~ [CBTOM_02]
+@20387 = ~Niech to... umier... aaa...~ [CBTOM_37]
+@20388 = ~Potrzebna pomoc.~ [CBTOM_14]
+@20389 = ~Znam druida, który potrafi podłączyć cię do naprawdę dobrego towarku.~ [CBTOM_33]
+@20390 = ~Strzeż się, Faerûnie. Przybywa najbardziej szalony spośród żyjących. Hej!~ [CBTOM_32]
+@20391 = ~Hmmm.~ [CBTOM_05]
+@20392 = ~Tak, wszystko w porządku.~ [CBTOM_08]
+@20393 = ~Przypuszczam, że jestem równie dobry, jak ktokolwiek inny.~ [CBTOM_09]
+@20394 = ~Gotowe.~ [CBTOM_19]
+@20395 = ~Co?~ [CBTOM_21]
+@20396 = ~Hohoho.~ [CBTOM_24]
+@20397 = ~Tego nie można utrzymać.~ [CBTOM_15]
+@20398 = ~Mmm hmmm.~ [CBTOM_16]
+@20399 = ~Tja.~ [CBTOM_17]
+@20400 = ~Hę?~ [CBTOM_18]
+@20401 = ~Mmm.~ [CBTOM_20]
+@20402 = ~Czy mogę pomóc?~ [CBTOM_22]
+@20403 = ~Pewnie.~ [CBTOM_23]
+@20404 = ~Przykro mi, ale muszę ruszać.~ [CBTOM_39]
+@20405 = ~Ooch...~ [CBTOM_40]
+@20406 = ~Dobra.~ [CBTOM_25]
+@20407 = ~Spoko, spoko.~ [CBTOM_27]
+@20408 = ~Zapytany o przeszłość, TOMAS wygłasza serię sentencji (elfich), których znaczenie jest dla ciebie zagadką. Wygląda na to, że Tomas opowiedział ci właśnie całe przeszłe dzieje, zarówno swoje, jak i własnych rodziców, dziadków (ze strony ojca i matki), pra- (ze strony ojca i matki), prapra- (ze strony ojca i matki), praprapradziadków (ze strony ojca i matki), więcej, niż pół tuzina rodzeństwa, więcej, niż dwóch tuzinów ciotek i wujów, więcej, niż sześciu tuzinów kuzynów i innych krewniaków i znacznie, znacznie więcej, niż setki różnych pociotków – a uczynił to w tych kilku zdaniach, które powiedział. Kiwasz tylko głową i sięgasz do sakwy po napój leczniczy, ponieważ w twojej głowie aż huczy.~
+@20409 = ~Instalowanie przedmiotow...~
+@20410 = ~Jest to metalowy klucz o unikalnej konstrukcji. Sądząc z jego kształtu, niemożliwym jest sforsować zamek, do którego pasuje.~
+@20411 = ~Łom~
+@20412 = ~Jest to przeciętny stalowy łom, używany do wyważania zamków i krat.~
+@20413 = ~Fiolka tajemniczego płynu~
+@20414 = ~Mikstura z belladonny~
+@20415 = ~Mikstura ta zawiera dziwną zieloną substancję podobną do tej, którą dane ci było widzieć na niektórych typach broni czy sztyletach. Płyn w środku wydaje się być jednocześnie oleisty i wodnisty, jak gdyby został rozcieńczony. Dziwnie pachnie, ale ma bardzo ładny kolor.~
+@20416 = ~Sadzonki belladonny mają specyficzny zapach gnijącej fauny, mimo to są przepiękne. Przez zgniecenie płatków tych kwiatów i dodanie do powstałego pyłu małych ilości płynu, zwykle soku z sadzonek belladonny, złodzieje czy mordercy potrafią stworzyć potężną i śmiertelną truciznę. Tę dał ci napotkany na nabrzeżach Chionthar Narulf.~
+@20417 = ~Encyclopaedia Maxima Mundi Aurory~
+@20418 = ~W księdze tej opisano olbrzymią ilość przedmiotów, które można kupić, ukraść czy znaleźć w różnych miejscach Zapomnianych Krain. Uczony czytelnik może użyć zawartych w niej, na ogół bardzo dokładnych informacji do identyfikacji przedmiotów, które napotka.
+
+PARAMETRY:
+
+Wiedza: +80 na stałe
+Specjalne: znika po przeczytaniu
+Użycie: włóż do przegródki Podręcznego przedmiotu~
+@20419 = ~Wiedza wzrosła na stałe o 80 punktów~
+@20420 = ~Wartki nurt~
+@20421 = ~Chionthar~
+@20422 = ~Amulet Słowa mocy: ból~
+@20423 = ~W chwili wypowiedzenia słowa mocy wszystkie istoty w promieniu 6 metrów od celu (w zasięgu wzroku używającego) muszą wykonać udany rzut przeciw różdżkom, w przeciwnym razie na okres 2-8 rund zostaną opanowane przez, powodujący w czasie walki obniżenie celności o 4 i zdolności obronnych o 1, wyniszczający ból. Słowo mocy może zostać wymówione tylko raz dziennie, a amulet musi być dzierżony w ręku, by czar zadziałał.
+
+PARAMETRY:
+
+Specjalne:
+ Ofiara otrzymuje -4 do TraK0 i -1 do Klasy Pancerza przez okres 2K4 rund, jeśli nie powiedzie się jej rzut obronny przeciw różdżkom (odporność na magię nie ma znaczenia)~
+@20424 = ~Strzała leczenia~
+@20425 = ~Uważa się, że te niezwykle rzadkie, zmyślnie wykonane strzały zostały stworzone przez jakąś sektę dawno umarłych kapłanów. Drzewce strzały leczenia stanowi prosty gładki kawałek drewna, jednak jej brzechwa zazwyczaj mieni się dziesiątkami barw – żywymi zieleniami, błękitami i czerwieniami – wskutek użycia przypuszczalnie piór papug, grot z kolei tępo spiłowano i umagiczniono potężnym zaklęciem leczącym.
+Kiedy grot zatapia się w celu, poprzez strzał, lub też, analogicznie do włóczni czy sztyletu, dźgnięcie, powoduje 1 punkt obrażeń. Jednakże podczas zagłębianie się uwolnione zostaje także zaklęcie, które leczy 2-20 (2K10) obrażeń. Trawi ono grot, co umożliwia bezproblemowe wyciągnięcie drzewca.
+Przedmiotem rozmyślań mędrców jest to, czy strzały wypuszczano w celu wzmocnienia walczących w pierwszym szeregu wojowników, by umożliwić im dłuższe wytrwanie na zajmowanej pozycji.
+
+PARAMETRY:
+
+Specjalne:
+ Zadaje 1 punkt obrażeń lecząc jednocześnie 2-20 PŻ
+Wyrzutnia: łuk~
+@20426 = ~Strzała bólu~
+@20427 = ~Te strzały wyglądają niemal identycznie jak strzały leczenia. Jednakże bliższe oględziny ujawniają zaostrzone jak brzytwa, zębate zakończenie grotu. Istota trafiona strzałą bólu odnosi 1K6 punktów obrażeń – nie różni się to od ran zadawanych przez inne tego typu pociski. Jeśli jednak w ciele ofiary pozostaną resztki strzały, przez kolejne 3 rundy będzie ona otrzymywać 1-4 punkty dodatkowych obrażeń.
+
+PARAMETRY:
+
+Obrażenia: 1K6
+Typ obrażeń: pocisk (kłute)
+Specjalne:
+ 1K4 punktów obrażeń przez 3 rundy po uderzeniu w cel
+Wyrzutnia: łuk~
+@20428 = ~Strzała ogłuszania~
+@20429 = ~Strzała ogłuszania nie różni się niczym od innych, poza faktem, że pulsuje słabo, kiedy zostaje założona na cięciwę. Prawdziwe działanie widać wówczas, gdy po trafieniu przeciwnik pada na ziemię ogłuszony.
+
+PARAMETRY:
+
+Obrażenia: 1K6
+Typ obrażeń: pocisk (kłute)
+Specjalne:
+ Cel musi wykonać udany rzut przeciw petryfikacji albo zostanie ogłuszony na 30 sekund
+Opóźnienie: 2
+Wyrzutnia: łuk~
+@20430 = ~Ugryzienie zguby Bane'a!~
+@20431 = ~Draśnięcie zguby Bane'a!~
+@20432 = ~Ceeb Isson – Ekologie~
+@20433 = ~Ceeb Isson – Ekologie: O płonących szkieletach
+Pierwszych dni po śmierci Bhaala nowy bóg śmierci, Cyric, nie zapamiętał jako udanych, ponieważ wielu z jego świeżo upieczonych akolitów zostało wyrżniętych rękoma potężnych Banitów. Wkrótce potem Cyric wzmocnił wybranych spośród swoich kapłanów częścią swojej mocy, na tyle jednak potężną, że ich śmiertelne powłoki uległy rozkładowi, a oni sami stali się niczym więcej, jak czystymi szkieletami i płomienną potęgą Ciemnego Słońca. Owi nowi nieumarli, płonące szkielety, z wyglądu są podobni do, napotkanych w ruinach Myth Drannor, wybuchających szkieletów, ale to właściwie wszystko, co można powiedzieć o podobieństwach. Płonące szkielety pragną nosić na sobie (jako np. święty znak) symbol Cyrika, jako oznakę swego oddania.~
+@20434 = ~Ceeb Isson – Ekologie: O liszach Bane'a
+
+Kiedy Bane, bóg walki, przed wiekami po raz pierwszy ustanowił swój kościół, jego wyznawcy, jeśli nie zbierali się w pokaźnej sile, byli zaszczuwani na śmierć przez siły dobra. Zmęczony ciągłą ofiarą swych wiernych, Bane zdecydował się wybierać w każdym półwieczu najpotężniejszego spośród swoich kapłanów i wyjawiać mu lub jej tajemnicę odrażającego rytuału, by przekształcić ich, poprzez moc wiary, siłę woli i boską rękę Bane'a, w potężne, nieśmiertelne formy – lisze Bane'a, albo Banelisze.
+
+Są to wychudłe, szkieletowe, gnijące humanoidalne formy z czarnymi oczodołami, w których płoną punkty czerwonego światła. Ich ubiór stanowią zniszczone szaty pontyfikalne przyozdobione świętym symbolem swego boga (czarna ręka Bane'a).
+
+Lisze Bane'a są nieśmiertelne. Jedynym sposobem na zniszczenie tego nieumarłego jest rozbicie jego filakterii. Osoba, która się tego podejmie i każdy (wliczając lisza Bane'a) w promieniu 3 metrów, musi wykonać udany rzut przeciw magii śmierci z modyfikatorem -1, albo zostanie śmiertelnie porażona przez eksplodującą z niewyobrażalną siłą, generowaną zniszczeniem tejże filakterii, negatywną energię.~
+@20435 = ~Identyfikator pasera~
+@20436 = ~Bransolety objawienia~
+@20437 = ~Używanie tych znakomicie wypolerowanych bransolet może powiedzieć wiele o tych, których spotykamy. Przez potrząśnięcie ręką innej osoby i zużycie jednego ładunku używający może określić klasę i zajęcie innej osoby; zużycie dwóch pozwala określić charakter. Bransolety nie umożliwią odkrycia pożądanych informacji, jeśli cel jest zabezpieczony amuletem ochrony przed wykryciem, bądź płaszczem o podobnym umagicznieniu. Zazwyczaj mają po 4-40 ładunków i nie mogą być ponownie napełnione.
+
+PARAMETRY:
+
+Specjalne:
+ Pozwalają odkryć klasę i poziom
+ Pozwalają odkryć charakter
+Nie może używać:
+ Zabójca magów
+ Kensai~
+@20438 = ~Ten lśniący mosiężny i niezwykle stary miecz pochodzi sprzed co najmniej trzech tysięcy lat przed Kalendarzem Dolin/KD/. Został wykonany przez Pouldinusa, arcymaga z Netheril, jako dar dla przyjaciela wojownika. Był nim Kalamnin, zagorzały wyznawca Amaunatora, surowego, zawziętego boga, który obecnie jest niemalże zapomniany przez mędrców. Amaunator był bogiem praw i słońca. Wymagał od swoich wyznawców ścisłego przestrzegania praw, które stanowił. Kalamnin starał się jak mógł najlepiej przestrzegać praw Amaunatora w swych peregrynacjach. Miecz zaginął, kiedy Kalamnin poległ w bitwie za sprawą hordy nikodemonów. Czarnoksiężnik, który ich przywołał, niejaki Ylmandi, przechowywał miecz w swojej rodzinie aż do upadku Netheril.
+
+PARAMETRY:
+
+Obrażenia: 2K4 +3
+TraK0: +3
+Typ obrażeń: sieczne
+Specjalne:
+ Dodatkowe 2K4 +3 obrażeń od ognia przeciwko nieumarłym
+ 5% szansa na rzucenie Płonącej krwi Beltyna przy trafieniu
+ Raz dziennie pozwala rzucić Promień słońca
+Waga: 3
+Opóźnienie: 1
+Rodzaj biegłości: długi miecz
+Typ broni: 1-ręczna
+Wymagana siła: 10
+Nie może używać:
+ Postać o chaotycznym charakterze
+ Druid
+ Kapłan
+ Mag
+ Złodziej
+ Władca zwierząt~
+@20439 = ~Amulet bariery~
+@20440 = ~Ten potężny amulet został wykonany w 727 roku KD przez mistrza zauroczeń Celemona z Calimportu, który zdołał przygotować dziesięć podobnych artefaktów, zanim został zabity przez zawistnych rywali, którzy potem próbowali odkryć tajniki procesu tworzenia amuletów. Niestety, nie byli oni równie utalentowani jak Celemon, dlatego w wyniku popełnionej pomyłki spowodowali wybuch, zabijając siebie samych i niszcząc przy tym laboratorium mistrza razem z tajemną formułą. Ten egzemplarz amuletu należał do elfiego maga-wojownika o imieniu Pelan Rainwind. Zaginął około 840 roku KD, kiedy jego właściciel poległ z rąk olbrzymów w górach Grzbiet Świata.
+
+PARAMETRY:
+
+Specjalne:
+ Rzuca na używającego jednocześnie Kamienną skórę i Klosz niewrażliwości mniejszej
+Może używać:
+ Mag (jedno, dwu i wieloklasowiec)~
+@20441 = ~Skarabeusz obrony~
+@20442 = ~Amulet ten ma formę rzeźbionego chrząszcza i można go odnaleźć na terenach wokół Mulhorand. Ten szczególny skarabeusz został wykonany w Thay przez Gulvaka Anraka, potężnego mistrza zauroczeń magicznych przyrządów ochronnych. Gulvak dał tego skarabeusza czeladnikowi Alikowi Banomowi, który został zabity przez żołnierzy cormyrańskich w roku 1021 KD. Mędrcy powiadają, że Alik zaczął walkę z jakimś cormyrańskim księciem, który obraził Thay i Czerwonych Magów. Mimo że Alik był potężny, nie miał żadnych szans z tłumem Purpurowych Smoków, którzy przybyli owemu księciu na pomoc.
+
+PARAMETRY:
+
+Specjalne:
+ +2 do rzutów obronnych przeciw petryfikacji i polimorfii~
+@20443 = ~Amulet mrocznego ciała~
+@20444 = ~Straszliwy, przeklęty przedmiot, wykonany przez Niri Eddina, calimshańskiego nekromantę. Amulet Mrocznego Ciała to znak choroby i powolnej śmierci. Eddin rozdawał go swym sekretnym wrogom jako prezent i odbierał poprzez swych służących złodziei, kiedy wrogów dopadła już choroba przezeń wywołana. Powiadają, że Niri wciąż „żyje” gdzieś w Krainach, pomimo faktu, że urodził się w roku 832 KD.
+
+PARAMETRY:
+
+Specjalne:
+ Po włożeniu tego pierścienia, używający zostaje sparaliżowany i zarażony chorobą~
+@20445 = ~Srebrzysta tarcza~
+@20446 = ~Ta srebrna tarcza niegdyś znajdowała się w Dłoni Seldarine, gdzie służyła do ochrony swego posiadacza przed zgubnym działaniem magii i rozmaitymi atakami. Z uwagi na swe rasowe przystosowanie nie przysłużyła się plądrującym bandom orków i goblinów, którzy pozostawili ją w wieży. Z ruin zabrała ją Panna Ilmadia.
+
+PARAMETRY:
+
+Klasa Pancerza: +3
+Specjalne:
+ +25% do odporności na magię
+Waga: 5
+Wymagana siła: 12
+Może używać tylko:
+ Elf
+ Półelf
+Nie może używać:
+ Druid
+ Złodziej
+ Mag
+ Bard
+ Mnich
+ Kensai~
+@20447 = ~Sztylet ten dzierżyła niegdyś Kontik, służka Auril, a jego moc zwiększono pewną ilością magii.
+
+PARAMETRY:
+
+Obrażenia: 1K4 +3
+TraK0: +3
+Typ obrażeń: kłute
+Specjalne:
+ +1 do inteligencji
+ -1 do charyzmy
+ Ustala odporność na zimno na poziomie 100% 
+ -50% do odporności na ogień
+ Dwa razy dziennie pozwala rzucać Stożek zimna
+Waga: 1
+Opóźnienie: 2
+Rodzaj biegłości: sztylet
+Typ broni: 1-ręczna
+Wymagana siła: 3
+Nie może używać:
+ Kapłan
+ Władca zwierząt~
+@20448 = ~Pas Gonda~
+@20449 = ~Gond, bóg twórczości i wynalazków, jest rzadko czczony przez tradycyjnych podróżników. Jednakże niektórzy złodzieje wielbią go za rolę, jaką odegrał w rozwoju przeróżnych zamków, pułapek i innych złożonych maszyn. Jednym z takich złodziei był Jurmar Spokojny, który swoją karierę zaczynał jako ślusarz. Znany ze swego spokojnego usposobienia i pewnej ręki Jurmar zapłacił kapłanom Gonda za wykonanie tego przyrządu. Kiedykolwiek Jurmar utknął w jakiejś sytuacji, w której nie miał właściwych narzędzi dla siebie, natychmiast w jednej z małych kieszonek przy pasie znajdował narzędzie, którego potrzebował.
+
+PARAMETRY:
+
+Specjalne:
+ +10 do Otwierania zamków
+ +5 do Szukania pułapek
+Może używać tylko:
+ Złodziej (jedno, dwu i wieloklasowiec)~
+@20450 = ~Miłość czarnej Bess~
+@20451 = ~Straszliwa broń, stworzona przez piękną, a zarazem okrutną czarodziejkę, czcicielkę pani nieszczęść Beshaby. Na imię miała Redani. Znana była ze swych mocy magicznych. Miłość Czarnej Bess przekazywała swemu ulubionemu adoratorowi w dowolnym momencie. Jej kochankowie nie wiedzieli jednak, że na wekierze kładła zawsze Pierścień Gotowości, przez co udawało jej się zachować pierścień pojednania na specjalną okazję. Kiedy znudziła się kochankami, a z reguły tak się działo, wówczas wręczała pierścień pojednania nowemu kochankowi, zlecając mu zabójstwo byłego kochanka. Nowy kochanek musiał tylko wezwać pierścień, a wekiera sama doń przylatywała.
+Na swoje nieszczęście, Redani została zamordowana, kiedy powierzyła zabójstwo poprzedniego kochanka niewłaściwemu człowiekowi. Gural z Chessenty, dobrze zakonspirowany kapłan Hoara, zobowiązał się pomścić pewnego człowieka, którego czaszkę znalazł na skraju gościńca. Pech Redani polegał na tym, że kapłani Hoara zrobią wszystko, aby pomścić zmarłych, nawet gdyby to oznaczało ożywienie jej wszystkich zmarłych kochanków, którzy rozerwaliby ją na strzępy.
+
+PARAMETRY:
+
+Obrażenia: 1K6 +4
+TraK0: +3
+Typ obrażeń: obuchowe
+Specjalne:
+ 10% wszystkich trafień sprawia, że ofiara traci 4 punkty Szczęścia 
+Waga: 7
+Opóźnienie: 5
+Rodzaj biegłości: wekiera
+Typ broni: 1-ręczna
+Wymagana siła: 10
+Nie może używać:
+ Druid
+ Mag
+ Złodziej
+ Mnich
+ Władca zwierząt~
+@20452 = ~Płonąca oliwa~
+@20453 = ~W środku tego szklanego naczynia znajduje się kosztowna mieszanka oliwy i innych chemikaliów. Po podpaleniu płonie przez kilka sekund w wysokiej temperaturze. Czasami ciężko posłużyć się płonącą oliwą, ponieważ dużo czasu zajmuje jej posiadaczowi opanowanie umiejętności wykonania poprawnego rzutu. Poszukiwacze przygód często mają oliwę przy sobie, aby mieć obronę przed trollami, na wypadek gdyby się na nich natknęli.
+
+PARAMETRY:
+
+Po trafieniu w cel szklane naczynie rozbija się, rozlewając płonącą oliwę na wszystko w promieniu 1,5 metra i powodując 2-16 obrażeń od ognia.~
+@20454 = ~Instrukcja Nauk Inżynieryjnych~
+@20455 = ~To starożytne dzieło dotyczy krasnoludzkich technik konstrukcyjnych. Chociaż w całości napisana po krasnoludzku, w kilkunastu miejscach ktoś umieścił tłumaczenie fragmentów. Ten tom zawiera szczegółową analizę konstrukcji mostu wiszącego.~
+@20456 = ~Buty Moandera~
+@20457 = ~Te zszyte z różnorodnych kawałków czerwono-czarnej skóry buty zostały wykonane przez czcicieli Moandera, starożytnego boga gnicia i rozkładu. Były noszone były przez kilkunastu wiernych wyznawców Pana Przynoszącego Mrok, kiedy walczyli z licznymi nieprzyjaciółmi Moandera, z których wielu oddawało cześć bóstwom przyrody. Ostatnio były w posiadaniu Aldarry od Chauntei, który z kolei dał je półelfowi Liberonowi Tuzin Drzew, będącemu przyjaznym łowcą.
+
+PARAMETRY:
+
+Specjalne:
+ Posiadacz jest odporny na Oplątanie
+Waga: 4~
+@20458 = ~Ostrze kurhanu~
+@20459 = ~Nazwany tak z uwagi na zdolność do kładzenia wroga pokotem miecz ten był używany przez najemnika Adala Kerrna. Kerrn był dobrze wyszkolonym żołnierzem ciężkiej piechoty. Wraz ze swą kompanią zwaną Zabijakami Kerrna, wynajmowali swe usługi przeróżnym watażkom, bandytom, magom i przywódcom religijnym. Zwykle umieszczano ich na przedzie frontu, aby mogli przechwytywać nacierające ciężkie jednostki kawalerii i łamać ich szyki. Kerrn zginął w roku 1054 KD, kiedy przypadkowo zabił konia pod pewnym zaciężnym nieprzyjacielem. Koń przewrócił się na Kerrna, zabijając go. Szaleńcza bitwa, która w chwilę potem rozgorzała, doprowadziła do rozbicia w puch większości ludzi Kerrna. Mimo, że ciała Kerrna nigdy nie znaleziono, to kościół Helma, który go wówczas wynajął, odzyskał jego charakterystyczny miecz.
+
+PARAMETRY:
+
+Obrażenia: 1K10 +4
+TraK0: +4
+Typ obrażeń: sieczne
+Waga: 20
+Opóźnienie: 10
+Rodzaj biegłości: miecz oburęczny
+Typ broni: 2-ręczna
+Wymagana siła: 14 
+Nie może używać:
+ Druid
+ Kapłan
+ Mag
+ Złodziej
+ Mnich
+ Władca zwierząt~
+@20460 = ~Zbroja nienawiści~
+@20461 = ~Zbroja ta została wykonana w 1221 roku KD. przez duergarskiego płatnerza pracującego dla pewnego kapłana Bane'a o imieniu Alleri z Zachodniego Waterdeep. Kiedy Alleri był jeszcze młodym kapłanem, często prowokował i atakował agentów Sune, dlatego ludzie Ognistowłosej Pani rzucili na niego zauroczenie, żeby powstrzymać go od prześladowań. Pod wpływem tego zauroczenia Alleri został zmuszony do wykonania na ulicach Waterdeep wielu zawstydzających czynów. Po wielu latach Alleri zdecydował się uczcić swojego boga nienawiści, zlecając wykonanie zbroi, która chroniłaby go przed zauroczeniami. W tym celu zasięgnął rady Bane'a, który powiedział mu o materiałach i rytuałach potrzebnych do stworzenia takiego pancerza. Zgodnie z rozkazami swojego mistrza, Alleri zamordował trzynaście młodych par i kazał wpleść ich obrączki w pasy zbroi. Następnie zabił trzynaście elfów i wymoczył się w ich krwi, przez trzynaście godzin odprawiając odpowiednie modły. Po tych rytuałach zbroja była gotowa. Ochraniała go przed magią Sunitów i napełniała nieposkromioną nienawiścią. Alleri wyruszył na trwającą trzy lata wyprawę wojenną przeciwko agentom Sune, Lliry i Hanali Celanil. Szał zabijania zakończył się dopiero wtedy, kiedy elfi łucznicy i kapłani Corellona Larethiana zastawili na niego pułapkę w pobliżu drogi na północ od Waterdeep.
+
+PARAMETRY:
+
+Klasa Pancerza: 3
+Specjalne:
+ Odporność na Okropne zauroczenie, Zauroczenie, Zamęt, Rozkaz i Bezmyślność
+ -2 do charyzmy
+Waga: 45
+Wymagana siła: 8
+Nie może używać:
+ Postać o charakterze dobrym
+ Druid
+ Mag
+ Złodziej
+ Mnich
+ Zmiennokształtny
+ Tropiciel
+ Władca zwierząt
+ Kensai
+ Łucznik~
+@20462 = ~Płaszcz Mithrana~
+@20463 = ~Ten elfi płaszcz, utkany z jedwabiu w wełny, był własnością potężnego czarnoksiężnika z Myth Nantar, imieniem Mithran Lightpetal. Mirhran znany był z umiłowania podróży, oraz z faktu, że był akceptowany przez „N'TelQuessir”, albo „nie ludzi”, nie-elfich mieszkańców świata. Płaszcz stał się właściwie przyczyną jego klęski, gdyż został on utkany i umagiczniony przez jego kochankę, mroczną elfkę, Rauve Vrinn. Styl tego czarnogranatowego płaszcza był tak wyraźnie nie elfi, że jego towarzysze stali się podejrzliwi.
+W końcu znajomy Mithrana, elfi łowca drowów imieniem Gaedel, odkrył odosobnioną kryjówkę Rauvy w lasach otaczających Myth Nantar. Z małą grupą wojowników, Gaedel napadł na jej chatę i zabił ją. Kiedy Mithran odkrył co się stało, wpadł w szał. Mag zabił Gaedela i jego braci, równając ich domek myśliwski z ziemią. Rodzina Gaedela zdecydowała się zemścić, zabijając nie wiedzącego, co dalej robić, Mithrana. Jego płaszcz został odzyskany przez jego dobrego przyjaciela, krasnoludzkiego wojownika Haela Bronzelake. Gdyby nie to, pochłonęłyby go fale Morza Spadających Gwiazd, które zalało Myth Nantar kilka lat później.
+
+PARAMETRY:
+
++3 do Klasy Pancerza
+Specjalne:
+ +2 do rzutów obronnych
+Nie może używać:
+ Zabójca magów~
+@20464 = ~Czarny napar berduskański~
+@20465 = ~Ten ciemny napój zawdzięcza swą nazwę kupcom z Berdusk, którzy ustalili jego recepturę. Kupcy ci mieli zawsze wiele różnych spraw do załatwienia i żyli w ciągłym pośpiechu, przez co czuli się zmęczeni i niedospani. Po wypiciu tego napoju, znikają efekty zmęczenia i znużenia, pozwalając na dokończenie tego, co zostało rozpoczęte.
+
+PARAMETRY:
+
+Usuwa zmęczenie, tak, jak gdyby pijący przespał całą noc~
+@20466 = ~Gulp!~
+@20467 = ~W roku 834 KD, pewien czarodziej znany jako Legedain Mądrzejszy schwytał znamienitego złodzieja, który akurat włamywał się do jego wieży. Złodziejem okazał się być cyniczny włamywacz o imieniu Ilfain Czarne Pióro. Legedain był już w podeszłym wieku, a jego słabowite ciało zaczynało już dawać mu się we znaki. Aby znaleźć wyjście z tej sytuacji, uciekł się do czaru znanego jako Magiczna wibracja. W ten sposób sprawił, aby umysł Ilfaina wniknął w jeden z klejnotów, które posiadał. Następnie dusza Legedaina przeszła do ciała młodego elfa. Klejnot pozostał na półce. Po stu latach Legedain postanowił coś z nim zrobić. Wykonał miecz dla swojego młodego i aroganckiego ochroniarza, Gundaka, a umysł Ilfaina przemieścił z klejnotu do owego miecza. Ilfain, który za życia miał wysoko rozwinięty zmysł krytyczny, zaczął telepatycznie krytykować poczynania Gundaka w jakiejś potyczce. Gundak zdenerwował się na miecz i porzucił go w jakiejś ulicy. Przechodził on z rąk do rąk, ale każdy z jego posiadaczy wkrótce pozbywał się go. W miarę upływu czasu przylgnęła doń obecna nazwa.
+
+PARAMETRY:
+
+Obrażenia: 2K4 +4
+TraK0: +4
+Typ obrażeń: sieczne
+Specjalne:
+ Raz dziennie pozwala rzucać Szukanie Pułapek
+ Raz dziennie pozwala rzucać Otwarcie
+Waga: 4
+Opóźnienie: 5
+Rodzaj biegłości: długi miecz
+Typ broni: 1-ręczna
+Wymagana siła: 6 
+Nie może używać:
+ Druid
+ Kapłan
+ Mag
+ Władca zwierząt~
+@20468 = ~Wspaniałe strzałki Zilzanzera~
+@20469 = ~Ekscentryczny mistrz magii Zilzanzer, słynący ze swego Pierścienia Gorgony, był także twórcą pewnej ilości magicznych broni strzeleckich. „Wspaniałe strzałki Zilzanzera” sprzedano wielu jego kolegom. W przeciwieństwie do wielu innych wytworów Zilzanzera, jego strzałki rzeczywiście działały dokładnie zgodnie z jego wolą. Zanim przedwcześnie umarł, zdążył stworzyć wiele takich strzałek.
+
+PARAMETRY:
+
+Obrażenia: 1K3 +2
+Typ obrażeń: pocisk (kłute)
+Specjalne:
+ Niezależnie od klasy można rzucić pięć strzałek Zilzanzera w jednej rundzie
+Opóźnienie: 1
+Rodzaj biegłości: strzałka
+Typ broni: 1-ręczna
+Nie może używać:
+ Kapłan
+ Kensai
+ Kawaler~
+@20470 = ~Zagłuszacz czarów~
+@20471 = ~Fechmistrz Naradon z Thesk był znany z tego, że potrafił szybko pokonać wrogich magów, nawet w obliczu przeważających sił nieprzyjaciela. Udawało mu się to dzięki trzem przedmiotom: miksturom szybkości, butom szybkości i dzięki swojemu mieczowi, Zagłuszaczowi czarów. W przeciwieństwie do większości innych broni magicznych, historia Zagłuszacza nie jest ani mroczna, ani związana z niezliczonymi trupami. Naradon zrezygnował z wypraw w poszukiwaniu przygód, kiedy miał trzydzieści dwa lata. Nadużywanie mikstur szybkości dało się we znaki, kiedy umarł śmiercią starca cztery lata później. Jego jedyny spadkobierca nie miał w sobie żyłki poszukiwacza przygód, dlatego kilka lat po śmierci ojca sprzedał jego miecz pewnemu włamywaczowi. Broń Naradona można rozpoznać po wygrawerowanym wizerunku zimorodka.
+
+PARAMETRY:
+
+Obrażenia: 1K6 +2
+TraK0: +2
+Typ obrażeń: kłute
+Specjalne:
+ 50% szansa na uniemożliwienie przeciwnikowi rzucania czarów przez okres 2 rund
+ +1 do rzutów obronnych przeciw czarom
+ +5% do odporności na magię
+Waga: 1
+Opóźnienie: 1
+Rodzaj biegłości: krótki miecz
+Typ broni: 1-ręczna
+Wymagana siła: 5 
+Nie może używać:
+ Druid
+ Kapłan
+ Mag
+ Władca zwierząt~
+@20472 = ~Lecznicze wino elfów~
+@20473 = ~W butelce znajduje się elfie wino, które ma takie właściwości, jak mikstura leczenia. W czasie jednego z elfich festynów, kapłani z Dłoni Seldarine wypili zbyt dużo i przez przypadek dodali beczkę elfiego wina do mikstury leczenia.
+
+PARAMETRY:
+
+Specjalne:
+ Leczy 2K8 PŻ~
+@20474 = ~Szata z Dłoni~
+@20475 = ~Stworzona w czasach Złotego Wieku elfów z Dłoni Seldarine i krasnoludów z Głębi Dorna, szata ta była własnością elfich magów z Dłoni. Choć niezbyt wygodna, zapewniała noszącemu ochronę przed zimnem, ogniem i elektrycznością.
+
+PARAMETRY:
+
+Klasa Pancerza: 9
+Specjalne:
+ -2 do zręczności
+ +40% do odporności na zimno
+ +40% do odporności na ogień
+ +40% do odporności na elektryczność
+Waga: 10
+Może używać tylko:
+ Mag (jedno, dwu i wieloklasowiec)~
+@20476 = ~Goblinowe strzały~
+@20477 = ~Te strzały nie tyle znane są ze swojej mocy niszczącej, co z irytującej mocy przywoływania. Goblinowe strzały zostały wynalezione przez złego gnoma o imieniu Turbar Talinbar i nietrudno o nie w kołczanach psotnych niziołków i elfów. Niektóre grupy poszukiwaczy przygód używają Goblinowych strzał, zanim przypuszczą jakikolwiek większy atak.
+
+PARAMETRY:
+
+Obrażenia: 1K6 +1
+TraK0: +1
+Typ obrażeń: pocisk (kłute)
+Specjalne:
+ Po trafieniu, w pobliże celu sprowadzany jest goblin
+Wyrzutnia: łuk~
+@20478 = ~Gwiazda dawania~
+@20479 = ~Ten srebrnoczarny morgensztern został stworzony przez cormyrskiego nekromantę, Dametha Bladego. Chociaż wygląda na groźną broń, ten pozbawiony ozdób przedmiot, kryje w sobie straszliwą moc. Został on sprzedany kapłanowi Myrkula, który wykorzystywał go w walkach z poszukiwaczami przygód. W końcu jednak kapłana pokonał paladyn Lathandera, który zabrał broń ze sobą. Historia tego morgenszterna zakończyła się, gdy w 1190 KD, świątynia w której się znajdował, została złupiona przez olbrzymy.
+
+PARAMETRY:
+
+Obrażenia: 2K4 +3
+TraK0: +3
+Typ obrażeń: obuchowe
+Specjalne:
+ 10% szansa rzucenia na używającego Leczenie lekkich ran i dodania +1 do siły na okres 5 rund
+Waga: 9
+Opóźnienie: 4
+Rodzaj biegłości: cep bojowy/morgensztern
+Typ broni: 1-ręczna
+Wymagana siła: 11 
+Nie może używać:
+ Postać o charakterze dobrym
+ Druid
+ Mag
+ Złodziej
+ Mnich
+ Władca zwierząt~
+@20480 = ~Rękawica męstwa~
+@20481 = ~Rękawica męstwa to niezwykle wartościowy przedmiot magiczny, będący częścią jednego z trzech pozostałych Oręży Mocy, wykonanych przez elfich arcymagów z Myth Drannor. Miały one służyć obrońcom prastarego miasta elfów w tych rzadkich przypadkach, gdy było ono w niebezpieczeństwie. Ta wiecznie lśniąca rękawica to szczyt kunsztu i magii elfów. Wielu poszukiwaczy przygód i ambitnych łotrów w Krainach niemało by dało za zdradzenie miejsca, w którym znajdują się wszystkie części Oręży Mocy.
+
+PARAMETRY:
+
+Obrażenia: 1K4 +1
+TraK0: +1
+Typ obrażeń: obuchowe
+Specjalne:
+ Noszący jest odporny na Zauroczenie, Unieruchomienie, Sen i podobne czary
+ Trzy razy dziennie pozwala przyzwać moce Rękawicy i użyć jej jako broni
+ 12% szansa na zadanie dodatkowych 3K6 punktów obrażeń i ogłuszenie celu na 3 sekundy
+Waga: 2
+Nie może używać:
+ Zabójca magów
+ Kensai~
+@20482 = ~Hełm zaufanego obrońcy~
+@20483 = ~Hełm ten był używany przez czterysta lat przez niziołki i gnomy w małej i praktycznie rzecz biorąc nieznanej społeczności zwanej Doliną Pasterza. Codziennie o poranku kapitan straży nocnej wręczał hełm kapitanowi straży dziennej. Codziennie o zmroku kapitan straży dziennej zwracał hełm. I tak to trwało bez przerwy, aż Pheldon Tock, kapitan straży nocnej, postanowił przehandlować ten hełm na inny. Hełm prawdopodobnie zostałby w Sklepie Dziwnych Zbroi Armstronga przez dłuższy czas, gdyby nie pewien znudzony krasnolud, który zakupił go i przytwierdził sobie do opończy w odległych krajach.
+
+PARAMETRY:
+
+Klasa Pancerza: +3
+Specjalne:
+ Noszący zyskuje odporność na Uśpienie i nie odczuwa zmęczenia
+Waga: 2
+Nie może używać:
+ Mag
+ Bard
+ Złodziej
+ Mnich
+ Kensai
+Może używać tylko:
+ Niziołek
+ Gnom~
+@20484 = ~Laur przychylności Sune~
+@20485 = ~Ten wieniec z liści laurowych i róż był darem od kościoła Sune dla kapłanki Hanali Celanil z Dłoni Seldarine. Reprezentanci ludzkiej bogini miłości i piękna zostali dobrze przyjęci, a wysoka kapłanka Hanali Celanil nosiła ten laur za każdym razem, kiedy ludzie składali wizytę w Dłoni. Kiedy orki napadły i złupiły wieżę kapłanów, wyrzuciły wieniec, gdyż uznały go za przedmiot bezużyteczny.
+
+PARAMETRY:
+
+Klasa Pancerza: +1
+Specjalne:
+ +1 do charyzmy
+Waga: 1~
+@20486 = ~Strzała powstrzymania~
+@20487 = ~Strzały powstrzymania, używane niemal wyłącznie przez eldathyńskich łowców w Zachodnim Śródziemiu Faerunu, są niezwykle cenione za to, że potrafią unieruchomić cel, nie zadając mu przy tym zbyt wielu obrażeń. Często używa się ich przeciwko szarżującej zwierzynie, ale są one równie skuteczne w walce z niebezpiecznymi humanoidami. Zazwyczaj są one ozdobione czerwono zielonymi wstążkami i kwiatami, co jest symbolem tego, że zostały wykonane przez strażników pokoju Eldath. Strojenia te powodują jednak, że strzały stają się trochę mniej efektywne w czasie walki.
+
+PARAMETRY:
+
+Obrażenia: 1K6 +1
+TraK0: -1
+Typ obrażeń: pocisk (kłute)
+Specjalne:
+ Po trafieniu cel przez 4 rundy znajduje się pod wpływem Oplątania
+Wyrzutnia: łuk~
+@20488 = ~Pancerz „Zimowego króla”~
+@20489 = ~Zbroja wykonana ze skóry najpotężniejszego robaka polarnego w Dolinie Lodowego Wichru, nazywanego przez tubylców „Zimowym królem”. Skóra tego zwierzęcia jest niezwykle gruba i twarda, a jednocześnie zadziwiająco lekka. Ma niezwykły wygląd i jest biała, z niewielkimi dodatkami niebieskiego koloru.
+
+PARAMETRY:
+
+Klasa Pancerza: 3
+Specjalne:
+ +25% do odporności na zimno i ogień
+Waga: 25
+Wymagana siła: 12
+Nie może używać:
+ Bard
+ Mag
+ Złodziej
+ Mnich
+ Zmiennokształtny
+ Barbarzyńca
+ Kensai
+ Łucznik
+ Władca zwierząt~
+@20490 = ~Ta broń została wykonana twoimi rękoma, prowadzonymi przez krasnoluda, Tiernona. Wykuto ją z lodu zdjętego ze ścian Posępnego Mrozu. Stąd ostrze to ma w sobie coś z właściwości lodowca, przejęło też część jego siły, stając się bronią budzącą grozę. Mimo że wykonany został z lodu, jest tylko trochę chłodny w dotyku i nie topi się, nawet jeżeli wystawiony jest na działanie najgorętszych płomieni.
+
+PARAMETRY:
+
+Obrażenia: 1K8 +4
+TraK0: +4
+Typ obrażeń: sieczne
+Specjalne:
+ +10% do odporności na ogień i zimno
+ Raz dziennie pozwala rzucić zaklęcie Burza zemsty
+ 5% szansa na zadanie dodatkowych 2K6 pkt. obrażeń od zimna
+Waga: 3
+Opóźnienie: 1
+Rodzaj biegłości: długi miecz
+Typ broni: 1-ręczna
+Wymagana siła: 6 
+Nie może używać:
+ Druid
+ Kapłan
+ Mag
+ Władca zwierząt~
+@20491 = ~Kościany kris czarnego śluzu~
+@20492 = ~Ten kawałek kości został uformowany na kształt krisa, czyli sztyletu o pofalowanym ostrzu. Co ciekawe, jego klinga od czasu do czasu wydziela czarny, trujący śluz.
+
+PARAMETRY:
+
+Obrażenia: 1K4 +2
+TraK0: +2
+Typ obrażeń: kłute
+Specjalne:
+ 20% szansa na zatrucie ofiary (udany rzut przeciwko śmierci neguje)
+Waga: 3
+Opóźnienie: 2
+Rodzaj biegłości: sztylet
+Wymagana siła: 3 
+Nie może używać:
+ Paladyn
+ Łowca
+ Kapłan
+ Władca zwierząt~
+@20493 = ~Symbol Labelasa Enoretha~
+@20494 = ~Stworzony w Złotym Wieku elfów z Dłoni Seldarine i krasnoludów z Głębi Dorna dla młodych adeptów magii, miał, dzięki zwiększeniu ich skupienia, umożliwić efektywniejsze rzucanie czarów. Bo chociaż starsi magowie Dłoni byli jednymi z najpotężniejszych w Krainach, to jednak zawsze byli zbyt zaangażowani w różne badania czy eksperymenty, by móc uczestniczyć w mniej istotnych bitwach czy ekspedycjach.
+
+PARAMETRY:
+
+Specjalne:
+ +1 do inteligencji
+Może używać tylko:
+ Mag (jedno, dwu i wieloklasowiec)~
+@20495 = ~Samotna droga~
+@20496 = ~Ta potężna broń składa się z długiego na kilka stóp, zwieńczonego ciężkim ostrzem, styliska. Ten topór może mieć ostrze pojedyncze, lub podwójne, po obu stronach styliska, a dzięki temu być obusiecznym. Jest jednak nieporęczny i tylko biegli wojownicy potrafią zadawać nim ciosy z olbrzymią siłą.
+
+PARAMETRY:
+
+Obrażenia: 1K10
+Typ obrażeń: sieczne
+Waga: 10
+Opóźnienie: 9
+Rodzaj biegłości: topór
+Typ broni: 2-ręczna
+Wymagana siła: 10 
+Nie może używać:
+ Druid
+ Kapłan
+ Mag 
+ Złodziej
+ Mnich
+ Władca zwierząt~
+@20497 = ~Była to broń człowieka przeklętego, skazanego na błądzenie wzdłuż i wszerz Faerûnu, za zbrodnie popełnione przeciwko elfom z Myth Drannor. Denell Harband był zaangażowany w powstanie „Szlaku Siekiery”. Pod rozkazami swego dowódcy, Halvana Czarnego, wolno przebijał się przez elfie lasy pomimo protestów i powtarzających się ataków. Kiedy w końcu elfom udało się go pojmać, z naciskiem stwierdził, że nie jest winny, gdyż wypełniał tylko rozkazy. Rada elfów zdecydowała, że Denell będzie musiał przejść od Wybrzeża Mieczy w Faerûnie do granicy na wschodzie i od Wielkiego Lodowca do Lurien. Wypełnienie tego zadania zabrało mu trzydzieści lat. Kiedy skończył, był świetnym wojownikiem, twardym i zaprawionym przez lata na obcych drogach. W drodze powrotnej do domu, przechodząc koło Harrowdale zobaczył drewniany posążek Halvana Czarnego, stojący dumnie w centrum małej wioski. Jednym ruchem ręki wbił swój olbrzymi topór w czoło posągu Halvana. Nie schodząc już z drogi, wrócił do swej chaty, gdzie żył do końca swych dni, jako odludny rolnik.
+
+PARAMETRY:
+
+Obrażenia: 1K10 +3
+TraK0: +3
+Typ obrażeń: sieczne
+Specjalne:
+ +1 do kondycji
+Waga: 10
+Opóźnienie: 6
+Rodzaj biegłości: topór
+Typ broni: 2-ręczna
+Wymagana siła: 10 
+Nie może używać:
+ Druid
+ Kapłan
+ Mag
+ Złodziej
+ Mnich
+ Władca zwierząt~
+@20498 = ~Instrument~
+@20499 = ~Lira postępu~
+@20500 = ~Lira~
+@20501 = ~Lirę postępu stworzył bard Sedini Paletto. Sedini był nauczycielem młodych, ambitnych bardów w ciężkich czasach. Instrument ten, cały czas trzymany blisko, pomagał Sediniemu zwalczać tych, którzy atakowali jego bądź jego studentów. Kiedy Sedini postarzał się, przekazał lirę swemu najlepszemu studentowi o imieniu Galwen Alaman. Galwen uczył przez kilka lat zanim postanowił wybrać się w dzikie ostępy i wieść życie poszukiwacza przygód. Niektórzy sądzą, że stracił swój instrument, kiedy przypadkowo upuścił go do mokradła.
+
+PARAMETRY:
+
+Specjalne:
+ Umożliwia zapamiętanie 2 dodatkowych czarów z 2. i 1 z 3. poziomu
+Może używać tylko:
+ Bard~
+@20502 = ~Kolczuga życia~
+@20503 = ~Ta zbroja została wykonana z żelaza meteorytowego przez krasnoludzkich i elfich kowali podczas Czasu Współpracy. Najwyższy Kapłan Moradina i Najwyższy Kapłan Labelasa Enoretha umagicznili ją swoimi mocami. Niestety, żaden elfi czy krasnoludzki wojownik nigdy nie założył tej kolczugi. Kiedy między Ręką Seldarine i Głębią Dorna pojawiły się zatargi, krasnoludy zamknęły zbroję w skarbcu, odmawiając użyć czegoś, do stworzenia czego przyłożyły rękę elfy.
+
+PARAMETRY:
+
+Klasa Pancerza: 2
+Specjalne: 
+ +10 Punktów Życia
+ Regeneruje 1 Punkt Życia na turę
+Waga: 40
+Wymagana siła: 8
+Nie może używać:
+ Druid 
+ Mag 
+ Złodziej
+ Mnich
+ Zmiennokształtny
+ Łucznik
+ Władca zwierząt
+ Tropiciel
+ Kensai~
+@20504 = ~Opończa Nadciągającej burzy~
+@20505 = ~Ta prosta szata, w celu ochrony noszącego, została nasycona kilkoma magicznymi właściwościami. Dotyczy to zarówno rzutów obronnych, jak i Klasy Pancerza, przez co jest idealnym rozwiązaniem zarówno dla magów, jak i innych, którzy nie mogą nosić masywniejszych bądź mocniejszych zbroi.
+
+PARAMETRY:
+
+Waga: 1
+Nie może używać:
+ Zabójca magów~
+@20506 = ~Ta na pierwszy rzut oka wytarta szata została „uśpiona” przez Lysan, która nie chciała, żeby ktoś rozpoznał ją jako kapłankę Auril. Wystarczy jednak, że spadnie na nią jeden płatek śniegu, a przeistoczy się w iskrzący, biały płaszcz, który umożliwi temu, kto go nosi, unoszenie się ponad zaspami śnieżnymi i przechodzenie przez nawet najbardziej rwące i lodowate rzeki. Większość kupców nie będzie chciała go odkupić, a jeśli tak, to za bardzo niską cenę, ponieważ uważają oni, że to przedmiot poświęcony Auril, Lodowej Pannie, i prawdopodobnie może przyciągać jej czcicieli... oraz ściągać na właściciela niezadowolenie bogini.
+Stworzona w czasie obrzędów Nadciągających burz (początek zimy), odprawianych ku czci Auril, szata ta została obdarzona odpornością na płomienie, dzięki czemu pozwala temu, kto ją nosi, na ich powstrzymywanie. Choć kapłanki Auril są z natury odporne na zimno i potrafią poruszać się po śniegu i przebywać lodowato zimne rzeki, szaty takie stanowią dodatkową ochronę przed zimnem (co pozwala noszącemu, który był już wcześniej odporny na zimno, na absorbowanie jego energii). W rezultacie osoba ubrana w taką szatę może nawet pochłaniać gorąco z ataków ogniowych. Oprócz tego szatę tę można kilka razy dodatkowo obdarzyć mocą, dzięki której osoba ją nosząca będzie mogła pokonać jakąkolwiek przeszkodę, która ją miała zatrzymać, taką jak zaklęcie Pajęczyna, paraliż ghuli, zaklęcie Unieruchomienie osoby itp.
+
+PARAMETRY:
+
+Klasa Pancerza: +1
+Specjalne:
+ Pozwala na rzucenie Swobody działania (3 ładunki)
+ +1 do rzutów obronnych przeciwko paraliżowi
+ +30% do odporności na zimno
+ +30% do odporności na ogień
+Waga: 1
+Nie może używać: 
+ Zabójca magów~
+@20507 = ~Zwierciadło z czarnego lodu~
+@20508 = ~Jest to przedmiot okręcony zwojami serpentyn na rogach i wepchnięty na swoje miejsce przez Tiernona, który obecnie można nosić wokół szyi. Wciąż spełnia tę samą rolę, co prawdziwe zwierciadło z czarnego lodu, ale teraz waży znacznie mniej. Odbicia w zwierciadle wydają się natomiast zarówno wyrazistsze, jak i jednocześnie bardziej matowe.
+Moc zwierciadła z czarnego lodu leży w jego zdolności mącenia wzroku atakującemu. Wystarczy zacząć je nosić, a już zdolności obronne właściciela znacznie wzrastają, jako że napastnicy błyskawicznie odkryją, że tam, gdzie był właściciel zwierciadła, nie ma zgoła nikogo. Koncentrując się jednakże na zwierciadle, właściciel może zmienić sposób, w jaki inni nań patrzą. Uczyni to poprzez rozmazanie własnego odbicia, aby ciężej było weń trafić; może też podzielić swoje odbicie na kilkanaście pomniejszych wizerunków, co jeszcze bardziej myli napastników. Zwierciadło dysponuje tylko ograniczoną ilością energii, pozwalającej na dokonywanie takich sztuczek, ale gdy moc Lustrzanego odbicia i Rozmycia zostaną zużyte, bierne właściwości obronne wciąż pozostają.
+
+PARAMETRY:
+
+Specjalne:
+ +3 do Klasy Pancerza przeciw pociskom
+ +2 do Klasy Pancerza przeciw wszystkim obrażeniom fizycznym z wyjątkiem obuchowych
+ +3 do rzutów obronnych przeciw czarom
+ Pozwala rzucić Rozmycie
+ Pozwala rzucić Lustrzane odbicie~
+@20509 = ~Miecz z Doliny Myrloch~
+@20510 = ~Powszechnie uważa się, że ten piękny miecz został wykuty przez istoty fae. Legendy głoszą, iż wykonano go w chłodnych głębinach Myrloch, jeziora leżącego w środku Gwynneth na wyspach Moonshae. Miecz ma nieziemski wygląd i jest prawdopodobnie bardzo stary. Jedynym, który podobno miał się nim posługiwać, był półelfi bard o imieniu Daen Winterbush. Niektórzy twierdzą, że znalazł on miecz przez przypadek, a potem nagle poczuł przypływ niezwykłej weny twórczej i potężnej wrażliwości w stosunku do otaczającego go świata. Przez czterdzieści lat podróżował i zasłynął wieloma najbardziej niepowtarzalnymi melodiami w Faerûnie. Mówią jeszcze, że Daen pod koniec życia stał się zbyt melancholijny na widok nędzy i ubóstwa, z którymi stykał się w swoich podróżach. Podobno kowale fae z Wysp Moonshae z radością powitali go w sercu Myrloch.
+
+PARAMETRY:
+
+Obrażenia: 1K8 +3
+TraK0: +3
+Typ obrażeń: sieczne
+Specjalne:
+ +20 do wiedzy
+Waga: 4
+Opóźnienie: 4
+Rodzaj biegłości: długi miecz
+Typ broni: 1-ręczna
+Wymagana siła: 6 
+Nie może używać:
+ Postać o charakterze złym
+ Druid
+ Kapłan
+ Mag
+ Władca zwierząt~
+@20511 = ~Zagadka Umarłych~
+@20512 = ~Przednia część tej ogromnej stalowej tarczy udekorowana jest czarnymi, emaliowanymi wzorami. W środku znajduje się jedna czaszka. Wnętrze tarczy wygrawerowane jest starożytnymi napisami. Jedyne słowa, które można odczytać, znajdują się na górze: „A CO Z UMARŁYMI?” Historia tego przedmiotu jak dotąd okryta jest mgłą niewiedzy.
+
+PARAMETRY:
+
+Klasa Pancerza: +4
+Specjalne:
+ +1 do Klasy Pancerza przeciw pociskom
+ Odporność na Palec śmierci i Słowo mocy: Giń
+Waga: 20
+Wymagana siła: 15
+Może używać tylko:
+ Człowiek
+ Półelf
+Nie może używać:
+ Druid
+ Złodziej
+ Mag
+ Bard
+ Mnich
+ Kensai~
+@20513 = ~Wspaniała szata Ogi-Luka~
+@20514 = ~Ta szata wykonana jest z mocnego materiału i zabarwiona na ciemnoniebiesko, ulubiony kolor jej dumnego właściciela, arcymaga Ogi-Luka. Arcymag urodził się w Sembii i był potężnym człowiekiem, zarówno fizycznie jak i umysłowo. Jednak zwykła siła mu nie wystarczała. Chciał być wyjątkowo silny. Gdy zakładał tę szatę, dumni odsuwali się na bok a chełpiarze milkli. Jednak mimo całej swojej dumy i umiejętności nie był w stanie pokonać mistrza odrzucania, Czerwonego Maga, Neska Vhaltima. Nesk zabrał szatę jako nagrodę. Później została ona skradziona i sprzedana przez pewnego śmiałego łotra.
+
+PARAMETRY:
+
+Klasa Pancerza: 4
+Specjalne:
+ Siła: 18/99
+ +2 do kondycji
+Waga: 5
+Może używać tylko:
+ Mag (jednoklasowiec)~
+@20515 = ~Lutnia~
+@20516 = ~Stara Lutnia Szału Pellona Kay~
+@20517 = ~Lutnia.~
+@20518 = ~Pellon Kay nigdy nie pojawiłby się literaturze historycznej z powodu swego talentu muzycznego. Gdyby nie jego słynna lutnia, nikt nigdy by go nie zapamiętał. Urodzony w Sembii i dorastający w muzykalnej rodzinie, Pellon Kay nigdy nie traktował swoich występów poważnie. Gdziekolwiek się pojawiał, jego ostry dowcip i zamiłowanie do konfrontacji przysparzały mu licznych wrogów. Mędrcy uważają, że Milila złościły błazeństwa Pellona, choć Talos uważał go za zabawnego. Avatar Talosa pewnej nocy w jakimś barze widział jak Pellon rozpętał bójkę z ponad dwudziestoma mężczyznami. Jako podarunek za tak wspaniałą rozrywkę Talos dotknął lutni, która leżała w pobliżu nieprzytomnego Pellona. Po tej nocy, Pellon odkrył, że gdy gra na swej lutni, kierując ją w stronę danej grupy ludzi, opada ich szał bojowy. Wiele radości sprawiało mu doprowadzanie w ten sposób do kłótni najemników z żeglarzami. W końcu, Pellon Kay zginął od kuszy ponurego wojownika, który nie pozwolił, by zbliżył się do niego na tyle, by móc użyć swej magicznej lutni. Później ten nieznany wojownik wrzucił lutnię do Morza Spadających Gwiazd.
+
+PARAMETRY:
+
+Specjalne:
+ Podczas gry rzuca na cel Okropne zauroczenie.
+Może używać tylko:
+ Bard~
+@20519 = ~Mikstura czystego zamysłu~
+@20520 = ~Bardzo niewiele z tych mikstur kiedykolwiek wytworzono. Metody, którymi się posługiwano, zaginęły. Mikstury stworzono w czasach Netherilu z przeznaczeniem dla wyższych rangą kapłanów. Miały za zadanie pozbawiać hartu ducha w zamian za wzrost umiejętności kapłańskich.
+
+PARAMETRY:
+
+Specjalne:
+ -2 do kondycji
+ +1 do mądrości
+Czas trwania: stały
+Może używać tylko:
+ Kapłan (także podklasowiec)~
+@20521 = ~Łupieżca Śnieżnej Panny~
+@20522 = ~Jedynymi materialnymi częściami tej lodowej broni są garda, rękojeść i gałka na rękojeści, które zostały wykonane z lśniącego srebra i stali. Broń powstała w roku 1099 KD, zaś jej twórczynią była wybranka bogini Auril, Ihanora Łaskawa. Ihanora przemierzyła północne tereny, walcząc nieustępliwie z tymi wszystkimi, którzy usiłowali znaleźć schronienie przed chłodem lub walczyli z jego oddziaływaniem. Podróżowała w kompanii yetich, lodowych olbrzymów oraz białego smoka, mrożąc wszystko dookoła. Ihanora została pokonana w roku 1108 KD przez cieszącą się złą sławą Brygadę Czerwonej Maski, dowodzoną przez bezwzględnego zabójcę znanego jako Zawzięty Harley.
+
+PARAMETRY:
+
+Obrażenia: 2K4 +2
+TraK0: +2
+Typ obrażeń: od zimna
+Specjalne:
+ 2% szansa na zamienienie celu w lód
+Waga: 10
+Opóźnienie: 6
+Rodzaj biegłości: miecz półtoraręczny
+Typ broni: 1-ręczna
+Wymagana siła: 11 
+Nie może używać:
+ Druid
+ Kapłan
+ Mag
+ Złodziej
+ Mnich
+ Władca zwierząt~
+@20523 = ~Pierścień czarów Ediona~
+@20524 = ~Ostatnim właścicielem tego potężnego pierścienia był Edion, umierający nekromanta z Sembii. Wykonał go sam i dla własnych potrzeb. Pod koniec życia tak się do niego przyzwyczaił, że prawie nigdy go nie ściągał. Nosił go na tym palcu, na którym nosi się obrączkę, w imię swojej jedności ze Sztuką.
+
+PARAMETRY:
+
+Specjalne:
+ Podwaja liczbę dostępnych czarów maga piątego poziomu.
+Może używać tylko:
+ Mag (jedno, dwu i wieloklasowiec)~
+@20525 = ~Kaptur łotrzyka~
+@20526 = ~Ten ciemnobrązowy kaptur przeznaczony jest do noszenia do głowie i ramionach. Wykonany został przez złodzieja/iluzjonistę gnoma Breina Kasztana. Brein używał tego kaptura w czasie swoich przygód przez kilka lat, do czasu, gdy jego ukochana z lat dziecinnych nie przekonała go, żeby się ustatkował. Kaptur przekazał bratankowi, Chirchetowi, który z kolei oddał go w zamian za duży obszar ziemi.
+
+PARAMETRY:
+
+Klasa Pancerza: +2
+Specjalne:
+ +10% do Krycia się
+ Raz dziennie pozwala rzucać Ociemniałość i Migoczące barwy
+Waga: 2
+Może używać tylko:
+ Złodziej (jedno, dwu i wieloklasowiec)
+ Łowca (jedno, dwu i wieloklasowiec)
+ Bard~
+@20527 = ~Skrząca szarfa~
+@20528 = ~Jest to jedna z wielu pięknych czarodziejskich szarf, jakie powstały w południowym dorzeczu Zakhary. Ten luksusowy jedwabny przedmiot został stworzony, by chronić jego posiadaczy przed atakami. Bractwo Prawdziwego Słońca, grupa świątobliwych zabójców, przyznawało takie szarfy swoim najbardziej oddanym sługom. Ta konkretna szarfa była ostatnio w posiadaniu świątobliwego zabójcy Khamu Bedi. Ciąg delikatnych czarnych znaków na czerwonym jedwabiu tworzy napis: „Bądź szybki, potężny i bezlitosny. Ponad wszystko jednak bądź moralny”.
+
+PARAMETRY:
+
+Specjalne:
+ Używający znajduje się pod wpływem Rozmycia
+Waga: 2
+Może używać tylko:
+ Postać o charakterze dobrym~
+@20529 = ~Bełt ognia Sekolaha~
+@20530 = ~Ta długa metalowa rurka wyposażona jest na jednym końcu w ruchomy trzpień. W środku rurki znajduje się lepka galaretowata substancja cuchnąca rybami. Po umieszczeniu w kuszy i wystrzeleniu, trzpień wystrzeliwuje zawartość tworząc strumień o długości 100 metrów. Po zetknięciu z powietrzem galareta zapala się, tworząc za sobą, w trakcie lotu do celu, smugę ognia. Trafiony obiekt pokrywa się lepką substancją i również zaczyna się palić. Bełty te szczególnie cenione są przez wysokiej rangi Sahuaginów.
+
+PARAMETRY:
+
+Obrażenia: 3K6 obrażeń na rundę przez okres 3 rund
+Typ obrażeń: od ognia
+Wyrzutnia: kusza~
+@20531 = ~Ząbkowany miecz z kości~
+@20532 = ~Emanująca bladoniebieską poświatą, ta gigantyczna broń to ząbkowany, oburęczny miecz zrobiony z kości. Od czasu do czasu jego uderzenie powoduje marznięcie ofiary na kość.
+
+PARAMETRY:
+
+Obrażenia: 1K10 +3
+TraK0: +3
+Typ obrażeń: sieczne
+Specjalne:
+ 20% szansa na zadanie dodatkowych 1K10 pkt. obrażeń od zimna
+Waga: 25
+Opóźnienie: 10
+Rodzaj biegłości: miecz oburęczny
+Typ broni: 2-ręczna
+Wymagana siła: 14 
+Nie może używać:
+ Kapłan
+ Mag
+ Druid
+ Złodziej
+ Mnich
+ Władca zwierząt~
+@20533 = ~Kołysanka Owaina~
+@20534 = ~Magiczny flet.~
+@20535 = ~Kołysanka Owaina została stworzona przez niezrównoważonego barda Owaina Dudziarza. Dudziarz był wyznawcą Auril, urodzonym w mieście Silverymoon, od małego wystawianym na wpływ oziębłej atmosfery swej ojczystej krainy. Podróżował po Morzu Księżycowym, gdzie spotkał maga imieniem Pelham z Moor. Owain i Pelham w końcu stali się dobrymi przyjaciółmi i przez ponad dekadę utrzymywali ze sobą kontakt. W końcu, za niewielką sumę, Pelham umagicznił Kołysankę Owaina, który rzadko używał jej w bitwie, natomiast często, gdy spotykał późno migrujące gęsi, które zadomowiły się na jakimś jeziorze. Dął w swój róg w ten sposób, że gęsi słysząc go, myślały że to dźwięki wydawane przez ich kuzynów lecących na południe, by przezimować. I gdy podnosiły się do lotu, jego róg zamrażał je w połowie drogi, gdzie nieuchronnie ginęły.
+
+PARAMETRY:
+
+Specjalne:
+ Podczas gry rzuca Stożek zimna, który zadaje 10K4 +10 punktów obrażeń.
+Może używać tylko:
+ Bard~
+@20536 = ~Obrońca Spendelarda~
+@20537 = ~Czarodziej Spendelard zdobył sławę dzięki swoim niezwykle praktycznym zaklęciom. W czasie swoich dalekich wypraw, życie często stawiało go w obliczu wielu zagrożeń. W takich sytuacjach używał on do obrony laski, którą sam wykonał. Potem Spendelard wszedł w posiadanie innej laski, która bardziej przypadła mu do gustu, dlatego sprzedał swoją starą broń wędrownemu druidowi Chauntei.
+
+PARAMETRY:
+
+Obrażenia: 1K6 +1
+TraK0: +1
+Typ obrażeń: obuchowe
+Specjalne:
+ +1 do Klasy Pancerza
+ +1 do rzutów obronnych przeciw czarom
+Waga: 3
+Opóźnienie: 3
+Rodzaj biegłości: kij
+Typ broni: 2-ręczna
+Wymagana siła: 5 
+Nie może używać: 
+ Mnich~
+@20538 = ~Buty Deptacza~
+@20539 = ~Para tych niezwykle mocnych butów należała do tentiańskiego badacza i podróżnika, Bordela Deptacza Dalekich Szlaków. Bordel słynął w krajach basenu Morza Księżycowego ze swych wędrówek po górach. Wraz z grupą podobnych sobie podróżników obierał sobie jakieś miejsce w Faerûnie, do którego należało dojść. Następnie uczestnicy zawodów starali się jak najszybciej tam dotrzeć. Bordel wygrał o wiele więcej zawodów niż przegrał. Znany był z tego, że miał niezwykle ciężkie kroki, skąd wziął się jego przydomek „Deptacz”. Gdy Bordel poniósł śmierć w lawinie kamieni, pochowano go gdzieś w dzikich ostępach. Kilka lat po jego śmierci zaczęły krążyć pogłoski, jakoby jego buty były zaczarowane, aby wydawać głośny stukot, kiedy Bordel się zbliżał. Pogłoski te wkrótce wymknęły się spod kontroli i zaczęły żyć własnym życiem, do tego stopnia, że zaczęto w nich przypisywać butom Bordela moc burzenia domów. Do czasu, gdy złodzieje ukradli buty dziesięć lat po śmierci Bordela, zdążyły one nabrać tych właściwości, które tak wielu ludzi im przypisywało.
+
+PARAMETRY:
+
+Specjalne:
+ Raz dziennie pozwala rzucać Trzęsienie ziemi.
+Waga: 4
+Nie może używać:
+ Zabójca magów~
+@20540 = ~Uświęcony młot bojowy +3~
+@20541 = ~Jak inne tego typu, także i ten wykonany został w całości ze stali. Na końcu niemal półmetrowego trzonka umieszczono kruszący kości obuch. Wkomponowano w niego również pewne właściwości magiczne, dzięki czemu stał się bardziej efektywny w walce.
+
+PARAMETRY:
+
+Obrażenia: 1K4 +4
+TraK0: +3
+Typ obrażeń: obuchowe
+Specjalne:
+ Umożliwia zapamiętanie 2 dodatkowych zaklęć 1. i po jednym 2. i 3. poziomu
+Waga: 6
+Opóźnienie: 3
+Rodzaj biegłości: młot bojowy
+Typ broni: 1-ręczna
+Wymagana siła: 9 
+Może używać tylko:
+ Kapłan (jedno, dwu i wieloklasowiec)~
+@20542 = ~Młot bojowy +5, Obrońca~
+@20543 = ~Jak inne tego typu, także i ten wykonany został w całości ze stali. Na końcu niemal półmetrowego trzonka umieszczono kruszący kości obuch. Wkomponowano w niego również pewne właściwości magiczne, dzięki czemu stał się bardziej efektywny w walce.
+
+PARAMETRY:
+
+Obrażenia: 1K4 +5
+TraK0: +5
+Typ obrażeń: obuchowe
+Specjalne:
+ +2 do Klasy Pancerza
+ +15% do odporności na obrażenia kłute
+ +15% do odporności na obrażenia sieczne
+ +15% do odporności na obrażenia obuchowe
+ +15% do odporności na magię
+ +3 do rzutów obronnych przeciw czarom
+ 20% szansa na uleczenie 1K4 PŻ używającego przy trafieniu
+Waga: 6
+Opóźnienie: 3
+Rodzaj biegłości: młot bojowy
+Typ broni: 1-ręczna
+Wymagana siła: 9 
+Nie może używać:
+ Druid
+ Mag
+ Złodziej
+ Mnich
+ Władca zwierząt~
+@20544 = ~Trujący topór bojowy +2~
+@20545 = ~Broń ta jest wspaniale wykonana i pokryta runami. Widać, że w jej wykonanie włożono wiele wysiłku i czasu. Po uważnym przyjrzeniu się widać, że runy emanują delikatną, niebieską poświatą.
+
+PARAMETRY:
+
+Obrażenia: 1K8 +2
+TraK0: +2
+Typ obrażeń: sieczne
+Specjalne:
+ 25% szansa na zatrucie celu
+Waga: 7
+Opóźnienie: 7
+Rodzaj biegłości: topór
+Typ broni: 1-ręczna
+Wymagana siła: 10 
+Nie może używać:
+ Postać o charakterze dobrym
+ Druid
+ Kapłan
+ Mag
+ Złodziej
+ Mnich
+ Władca zwierząt~
+@20546 = ~Prawda Benorga~
+@20547 = ~Broń ta jest wspaniale wykonana i pokryta runami. Widać, że w jej wykonanie włożono wiele wysiłku i czasu. Po uważnym przyjrzeniu się widać, że runy emanują delikatną, niebieską poświatą.
+
+PARAMETRY:
+
+Obrażenia: 1K8 +4
+TraK0: +4
+Typ obrażeń: sieczne
+Specjalne:
+ +1 do Klasy Pancerza
+ +1K6 dodatkowych obrażeń obuchowych
+ 10% szansa na ogłuszenie celu
+Waga: 7
+Opóźnienie: 7
+Rodzaj biegłości: topór
+Typ broni: 1-ręczna
+Wymagana siła: 10 
+Nie może używać:
+ Druid
+ Kapłan
+ Mag
+ Złodziej
+ Mnich
+ Władca zwierząt~
+@20548 = ~Oburęczny topór odporności +3~
+@20549 = ~Ta potężna broń składa się z trzonka o długości od 120 do 150 cm i bardzo ciężkiego ostrza, które może znajdować się z jednej strony trzonka, lub dwóch takich ostrzy, po obu stronach. Jest to nieporęczna broń, ale doświadczony wojownik może nim zadawać straszliwe ciosy. Na olbrzymim ostrzu wyryto krasnoludzkie runy, dzięki czemu broń została silnie umagiczniona.
+
+PARAMETRY:
+
+Obrażenia: 1K10 +3
+TraK0: +3
+Typ obrażeń: sieczne
+Specjalne:
+ +10% do odporności na magię
+ +10% do odporności na obrażenia sieczne
+ +10% do odporności na obrażenia kłute
+ +10% do odporności na obrażenia obuchowe
+ +10% do odporności na obrażenia od pocisków
+ +2 do rzutów obronnych
+Waga: 10
+Opóźnienie: 9
+Rodzaj biegłości: topór
+Typ broni: 2-ręczna
+Wymagana siła: 10 
+Nie może używać:
+ Druid
+ Kapłan
+ Mag
+ Złodziej
+ Mnich
+ Władca zwierząt~
+@20550 = ~Miecz półtoraręczny +3, Obrońca~
+@20551 = ~Broń ta jest wspaniale wykonana i pokryta runami. Widać, że w jej wykonanie włożono wiele wysiłku i czasu. Po uważnym przyjrzeniu się widać, że runy emanują delikatną, niebieską poświatą.
+
+PARAMETRY:
+
+Obrażenia: 2K4 +3
+TraK0: +3
+Typ obrażeń: sieczne
+Specjalne:
+ +2 do Klasy Pancerza
+ +10% do odporności na obrażenia sieczne
+ +10% do odporności na obrażenia kłute
+ +10% do odporności na obrażenia obuchowe
+ +10% do odporności na obrażenia od pocisków
+ +1 do rzutów obronnych
+Waga: 10
+Opóźnienie: 8
+Rodzaj biegłości: miecz półtoraręczny
+Typ broni: 1-ręczna
+Wymagana siła: 11 
+Nie może używać:
+ Druid
+ Kapłan
+ Mag
+ Złodziej
+ Mnich
+ Władca zwierząt~
+@20552 = ~Mężny~
+@20553 = ~Ten legendarny sejmitar był przez krótki czas własnością wojownika Ilbana z Elturel. To właśnie jego wyprawy do Calimshanu rozsławiły tę broń. Jednak przed Ilbanem, właścicielem Valianta był zabójca z odległej Zakhary. Według mędrców, ten lekki miecz został wykonany na zamówienie bractwa zabójców. Jego właściciele przeżyli wiele niesamowitych pojedynków, głównie dzięki magii miecza. Bractwo straciło go w Calimshanie, gdy jeden ze świętych zabójców ścigał bluźnierczych agentów paszy, którzy udawali się do Calimportu. Przez dwanaście lat sejmitar był własnością Barisa Cabala, aż do momentu, gdy jego banda została rozbita przez Ilbana i jego towarzyszy. Ilban wykorzystał Valianta w bitwach z ludźmi piachu, gigantycznymi skorpionami, jeźdźcami pustyni, złymi czarnoksiężnikami i demonicznymi sługami Celana Harada.
+
+PARAMETRY:
+
+Obrażenia: 1K8 +2
+TraK0: +2
+Typ obrażeń: sieczne
+Specjalne:
+ +1 atak na rundę
+Waga: 4
+Opóźnienie: 0
+Rodzaj biegłości: sejmitar/wakizashi/ninja-to
+Typ broni: 1-ręczna
+Wymagana siła: 8 
+Nie może używać:
+ Mag
+ Kapłan
+ Władca zwierząt~
+@20554 = ~Zawodzenie dziewic~
+@20555 = ~Ten prosty płaszcz, w celu ochrony noszącego, został nasycony kilkoma magicznymi właściwościami. Dotyczy to zarówno rzutów obronnych, jak i Klasy Pancerza, przez co jest idealnym rozwiązaniem zarówno dla magów, jak i innych, którzy nie mogą nosić masywniejszych bądź mocniejszych zbroi.
+
+PARAMETRY:
+
+Waga: 3~
+@20556 = ~Ten cienki płaszcz wydaje się na pierwszy rzut oka postrzępiony, ale gdy się mu bliżej przyjrzeć zauważymy, że niby przypadkowe nitki są w rzeczywistości ludzkimi włosami, z których został utkany. W świetle pochodni płaszcz wije się, a kosmyki włosów splatają i rozplatają, tak subtelnie jednak, że wydaje się, jakby muskał go lekki wietrzyk.
+Płaszcz utkany został z włosów dziewic posłanych na Wyspę Grobów, by spać u boku poległych barbarzyńskich wojowników. Pociechę owym kobietom nieść miała Wieszczka, to ona miała koić ich ból, a czyniła to biorąc kosmyk włosów od każdej z dziewic i tkając z nich płaszcz, który miał wydrzeć z nich strach i uspokoić skołatane serca. Powstało okrycie, ociekające winą i stanowiące wątpliwą osłonę przed zimnem Północy.
+Gdy go założyć, włosy oplatają ciało właściciela, a długie kosmyki splatają się jakby tkane na krośnie. Płaszcz nie rozplącze się sam, dopóki nie potraktuje się go czarem Zdjęcie Klątwy.
+
+PARAMETRY:
+
+Specjalne: 
+ +4 do Klasy Pancerza przeciw obrażeniom obuchowym, kłutym i pociskom
+ +2 do Klasy Pancerza przeciw obrażeniom siecznym
+ Noszący jest odporny na wszystkie efekty opierające się na Strachu i Emocjach
+ Raz dziennie pozwala przywołać Płaszcz strachu
+Waga: 1
+Może używać tylko:
+ Elf
+ Półelf~
+@20557 = ~Obrońca Waukeen~
+@20558 = ~W świątyniach Waukeen rozsianych po całym Faerûnie można znaleźć kilkanaście takich tarcz. Kościół wytwarza te zbroje i sprzedaje przedsiębiorczym poszukiwaczom przygód. W zamian za moce ukryte w tarczach, są oni zobowiązani nie zakrywać ich z przodu i zachowywać je w pierwotnym stanie. Jeżeli nabywca tarczy nie zgadza się na te warunki, wówczas moc tarczy zanika. W ten sposób dziesiątki poszukiwaczy przygód przemierzają krainy królestwa, mając złotą podobiznę Waukeen na ramieniu.
+
+PARAMETRY:
+
+Klasa Pancerza: +3
+Specjalne:
+ +2 do rzutów obronnych
+ +10% do odporności na magię
+Waga: 4
+Wymagana siła: 4
+Nie może używać:
+ Druid
+ Złodziej
+ Mag
+ Bard
+ Mnich
+ Kensai~
+@20559 = ~Śmiercionośne żądło~
+@20560 = ~Prawdziwa nazwa tego dziwnego sztyletu zaginęła w mrocznych głębinach Morza Mieczy. Broń ta, wykonana z magicznie wzmocnionej kości sahuagina, była podobno używana przez kuo-toa w czasie tajemniczych rytuałów. Rękojeść tego sztyletu wykonano z korala owiniętego z skórę sahuagina. W pewnym momencie należał on do Lockharta, słynnego złodzieja i przemytnika z Wybrzeża Mieczy. To on nadał ostrzu jego dzisiejszą nazwę.
+
+PARAMETRY:
+
+Obrażenia: 1K4 +2
+TraK0: +2
+Typ obrażeń: kłute
+Specjalne:
+ 2% szansa, że na cel rzucony zostanie Palec śmierci, jeśli ofierze uda się wykonać rzut przeciw czarom, otrzyma 2K8 +1 obrażeń od magii
+Waga: 1
+Opóźnienie: 1
+Rodzaj biegłości: sztylet
+Typ broni: 1-ręczna
+Wymagana siła: 4
+Nie może używać:
+ Kapłan
+ Władca zwierząt~
+@20561 = ~Szał młodości~
+@20562 = ~Topór ten został wykonany dla młodego, potężnego wojownika barbarzyńców o imieniu Hegelfden. Kiedy przyszedł na świat w Klanie Łosia, szamani prorokowali, że zostanie wielkim wojownikiem. Hegelfden dorastał w przekonaniu, że jest kimś specjalnym, ważnym i w pewien sposób lepszym niż ci, którzy go otaczają. Zanim skończył siedemnaście lat, był już wojownikiem znamienitym i wielce utalentowanym. Hegelfden, który odznaczał się ogromną posturą, szybkością oraz przebiegłością, nie mógł sobie znaleźć pośród swoich. Podczas podróży przez góry Grzbiet Świata pojmał dwóch krasnoludów, których napotkał w jakiejś jaskini.  
+Zagroził, że nie puści ich wolno, dopóki nie stworzą dlań wspaniałego topora. Krasnoludy niechętnie zgodziły się wypełnić jego wolę. W rezultacie powstał olbrzymi topór bitewny, ostry jak brzytwa, z grubym trzonem. Kiedy krasnoludy poprosiły Hegelfdena, aby ich puścił wolno, barbarzyńca odmówił, chciał bowiem, aby mu usługiwali. Wówczas krasnoludy rzuciły nań klątwę. Powiedziały, że owoc jego nadużycia będzie zarazem jego zgubą. Hegelfden roześmiał się im w twarz i nie zmienił swojej decyzji. Nazajutrz, w bitwie z wrogim szczepem, Hegelfden wpadł w szał bitewny i począł łaknąć krwi, zabijając wszystkich, którzy weszli mu w drogę. Jego współplemieńcy, przekonani że Hegelfden postradał zmysły, zamordowali go. Jego topór pozostał na polu bitwy, kiedy inni wojownicy zanieśli ciało do obozowiska. Gdy wrócili, krasnoludów nigdzie nie było.
+
+PARAMETRY:
+
+Obrażenia: 1K8 +5
+TraK0: +5
+Typ obrażeń: sieczne
+Specjalne:
+ 5% szansa przy trafieniu, ze używający wpadnie w berserk na 10 rund
+Waga: 6
+Opóźnienie: 3
+Rodzaj biegłości: topór
+Typ broni: 1-ręczna
+Wymagana siła: 10 
+Nie może używać:
+ Druid
+ Kapłan
+ Mag
+ Złodziej
+ Mnich
+ Władca zwierząt~
+@20563 = ~Ta potężna laska jest pokryta czarną skórą, na której wygrawerowano odrażające sceny i nikczemne runy. Pozwala dzierżącemu rzucać Grozę na każdego nią dotkniętego (bez rzutu obronnego), zadając jednocześnie 4-24 punkty, uleczalnych tylko zaklęciami, miksturami lub całodobowym wypoczynkiem, obrażeń. Może również zostać użyta do przyzwania demona typu I (Tanar'ri) i/lub przemiany posiadacza w demona typu III (Zabójca) na jedną turę. Każda z tych funkcji może być użyta tylko raz dziennie.
+
+PARAMETRY:
+
+Obrażenia: 4K6
+Typ obrażeń: obuchowe
+Specjalne:
+ Przy każdym trafieniu wywołuje Grozę u przeciwnika (bez rzutu obronnego)
+ Raz dziennie pozwala przyzwać Tanar'ri
+ Raz dziennie pozwala dzierżącemu zmienić się w Zabójcę
+Waga: 3
+Opóźnienie: 1
+Rodzaj biegłości: kij
+Typ broni: 2-ręczna
+Wymagana siła: 5 
+Nie może używać:
+ Mnich~
+@20564 = ~Pierścień drowa~
+@20565 = ~Pierścień ten został wykonany poprzez splecenie pasm ośmiu unikalnych metali. Opuszczający na dłuższy okres czasu swą podziemną ojczyznę drow znajdował się w kłopotliwej sytuacji, kiedy jego magiczne przedmioty pod wpływem światła słonecznego zamieniały się w pył. Pierścień drowa wytwarzany jest jedynie w Podmroku przez kapłanki Lolth, by chronić przedmioty używającego przed wspomnianym zniszczeniem. By to czynić, pierścień rozpościera aurę magicznej energii, powielając tę promieniującą w ojczyźnie drowów. Do skutków ubocznych tej aury należy zaliczyć to, że zaklęcia wykrywające magię ukazuję właściciela przedmiotu jako osobę silnie emanującą magią. Dodatkowo, niezależnie od rzeczywistego charakteru noszącego, Wykrycie zła ukazuje go jako złego, a Poznanie charakteru jako chaotycznego złego. Jeśli używający użyje psionicznej mocy przemiany aury by zapobiec zmianie, musi wykonać rzut przeciw czarom albo zmieni charakter na chaotyczny zły. Jeśli rzut się powiedzie, albo nie powiedzie, ale noszący ma taki właśnie charakter, psioniczna moc będzie działać normalnie a aura pierścienia czasowo ulegnie zmianie.
+
+Posiadanie jednego z tych pierścieni jest wśród drowów uznawane za zaszczyt, ponieważ zaświadcza, że noszący wyprawiał się daleko poza ojczyznę, oraz fakt, że cieszył się wsparciem miłej Lolth kapłanki. Drow będzie usiłował zabić każdą istotę innej rasy, jeśli w jej posiadaniu znajdzie się któryś z tych pierścieni.~
+@20566 = ~Okulary zasięgu~
+@20567 = ~Okulary zasięgu używane są zazwyczaj przez zwiadowców lub wartowników, zarówno w wojskach zaciężnych, jak i w armiach. Korzyści wynikające z możliwości ujrzenia i kontroli aktywności pojedynczych wrogów, bez użycia, mogących zaalarmować magów przeciwnika, czarów, zdecydowanie przeważają nad wadami – kiedy samotny zwiadowca znajduje się naprzeciw większej grupy.
+Tę parę otrzymałeś od prefekta Straży Miejskiej Soubar. Pozwalają, za pomocą Dalekowzroczności, jednak bez konieczności użycia magii, odkryć na mapie mały obszar oddalony od używającego. Prefekt sugerował użycie ich do tropienia bandytów kręcących się przy gospodarstwach na północ od Soubar, zalecając stosowanie, aż do zakończenia mojej misji.
+
+PARAMETRY:
+
+Specjalne:
+ Trzy razy dziennie pozwala rzucić Dalekowzroczność~
+@20568 = ~Gulasz rybny~
+@20569 = ~Każdy z obiadów Oskara zaopatruje w pożywienie. Posiłek zwiększa siłę, kondycję i inteligencję o jeden punkt na okres czterech godzin. Po prostu włóż przedmiot do przegródki szybkiego użycia.~
+@20570 = ~Polewka z owoców morza~
+@20571 = ~Herbatniki zbożowe~
+@20572 = ~Mahi Mahi~
+@20573 = ~Flądra~
+@20574 = ~Śledź~
+@20575 = ~Dorsz~
+@20576 = ~Halibut~
+@20577 = ~Ryba dnia~
+@20578 = ~Żeberka wołowe~
+@20579 = ~Steki wołowe~
+@20580 = ~Podroby baranie~
+@20581 = ~Steki z jaszczurki~
+@20582 = ~Baranina~
+@20583 = ~Pieczony kurczak~
+@20584 = ~Gulasz z węża~
+@20585 = ~Gulasz z królika~
+@20586 = ~Gulasz wołowy~
+@20587 = ~Jarzyny~
+@20588 = ~Steki z dziczyzny~
+@20589 = ~Pieczony indyk~
+@20590 = ~Pajda chleba ryżowego~
+@20591 = ~Jaja~
+@20592 = ~Jaja węża~
+@20593 = ~Szarlotka~
+@20594 = ~Każdy z obiadów Oskara zaopatruje w pożywienie. Posiłek zwiększa siłę, kondycję i inteligencję o jeden punkt na okres czterech godzin. Po prostu włóż przedmiot do przegródki szybkiego użycia.
+
+Moja babcia robi lepszą, niż Oskar...
+                          cbisson~
+@20595 = ~Serowa uczta~
+@20596 = ~Zguba ducha~
+@20597 = ~Ten rzadko spotykany, przechowywany zazwyczaj w małych fiolkach proszek, jest wysoko ceniony przez poszukiwaczy przygód i nekromantów. Kiedy, po zmieszaniu z wodą, zostanie skonsumowany przez 24 godziny chroni przed wyssaniem poziomów (Ochrona przed negatywną energią). Dla tej zdolności jest poszukiwany przez tych, którzy specjalizują się w walce z nieumarłymi.
+
+PARAMETRY:
+
+Specjalne:
+ Przez 24 godziny chroni pijącego przed wyssaniem poziomów.
+Nie może używać:
+ Zabójca magów~
+@20598 = ~Ceeb Isson – Ekologie: O Piekielnych ostrzach
+
+Przed wieloma laty opowiadano, że podczas wielkich wojen, kiedy elfy zjednoczyły się przeciw swym mrocznym pobratymcom, by zmusić je do ucieczki w rozległe podziemia, mroczny elf Gulgaraith, doświadczony wojownik/mag, stworzył, w celu przeciwdziałania tym zamiarom, liczne miecze o znacznej mocy. Tak oto Piekielne ostrza ujrzały światło dzienne pojawiając się na powierzchni, w śmiertelnym świecie ludzi. Nikt nie wie, ile tych kling wykuto i umagiczniono, ani ile spośród nich jeszcze istnieje, po tak wielu stuleciach. Jedyne, co jest wiadomym to to, że ostrza te są bronią przepełnioną złem.
+
+Ogólne efekty: Każde z Piekielnych ostrzy działa, jak zmodyfikowany Miecz Ostrości o umagicznieniu +3, dzięki czemu może odciąć kończynę w przypadku wyrzucenia w sposób naturalny (bez żadnych bonusów) 20. Bronie te są na tyle potężne, że jeśli któraś zostanie złamana, po prostu złączy się z powrotem, a jeśli kiedykolwiek zostanie oddzielona od posiadacza, ze wszystkich sił i niezależnie od okoliczności, będzie dążyć, by znaleźć się w jego zasięgu – odległość nie gra roli, aczkolwiek może wpłynąć na czas powrotu. Przepełnia je jednak zło – najbardziej znaną ich właściwością jest, kiedy naturalnie rzucona zostanie 20, natychmiastowe zabicie celu, który nie może zostać animowany lub wskrzeszony. Każde z tych ostrzy ma jaźń, inteligencję i moce służące do obrony dzierżącego, nie może jednak rozmawiać, używać telepatii i tym podobnych.
+
+Piekielne ostrza mogą być niebezpieczne zarówno dla przeciwnika, jak i dzierżącego. Kiedy wybierze sobie nowego właściciela, z całej mocy próbuje przy nim pozostać, jeśli zostanie rozdzielony z nim czy sprzedany – wróci. Kiedy więź między dzierżącym a bronią stanie się silniejsza, charakter tego pierwszego zacznie ulegać zmianie, ponadto będzie on zmuszony spełniać życzenia klingi, np. jeśli ją upuści, będzie go „napominać”, żeby ją podniósł, niezależnie od rzeczywistej woli „posiadacza”.
+
+Uważaj, kiedy będziesz chciał zbadać szczególne właściwości Piekielnego ostrza – wiedz, że mogą one spowodować „wybranie” przezeń identyfikującego, jako nowego „właściciela”.
+
+PARAMETRY:
+
+Mądrość: +1 na stałe~
+@20599 = ~Mądrość wzrosła na stałe o 1~
+@20600 = ~Ceeb Isson – Ekologie: O Piekielnych ostrzach
+Przed wieloma laty opowiadano, że podczas wielkich wojen, kiedy elfy zjednoczyły się przeciw swym mrocznym pobratymcom, by zmusić je do ucieczki w rozległe podziemia, mroczny elf Gulgaraith, doświadczony wojownik/mag, stworzył, w celu przeciwdziałania tym zamiarom, liczne miecze o znacznej mocy. Tak oto Piekielne ostrza ujrzały światło dzienne pojawiając się na powierzchni, w śmiertelnym świecie ludzi. Nikt nie wie, ile tych kling wykuto i umagiczniono, ani ile spośród nich jeszcze istnieje, po tak wielu stuleciach. Jedyne, co jest wiadomym to to, że ostrza te są bronią przepełnioną złem.
+Ogólne efekty: Każde z Piekielnych ostrzy działa, jak zmodyfikowany Miecz Ostrości o umagicznieniu +3, dzięki czemu może odciąć kończynę w przypadku wyrzucenia w sposób naturalny (bez żadnych bonusów) 20. Bronie te są na tyle potężne, że jeśli któraś zostanie złamana, po prostu złączy się z powrotem, a jeśli kiedykolwiek zostanie oddzielona od posiadacza, ze wszystkich sił i niezależnie od okoliczności, będzie dążyć, by znaleźć się w jego zasięgu – odległość nie gra roli, aczkolwiek może wpłynąć na czas powrotu. Przepełnia je jednak zło – najbardziej znaną ich właściwością jest, kiedy naturalnie rzucona zostanie 20, natychmiastowe zabicie celu, który nie może zostać animowany lub wskrzeszony. Każde z tych ostrzy ma jaźń, inteligencję i moce służące do obrony dzierżącego, nie może jednak rozmawiać, używać telepatii i tym podobnych.
+-----------------------------------
+
+Piekielne ostrze: Pożeracz żywotów
+Ten sejmitar jarzy się czystym, rubinowym blaskiem; jego inteligencja wynosi 17, a jaźń 10. Trzy razy dziennie pozwala rzucić na dzierżącego Przyspieszenie, jak mag na dwunastym poziomie.
+
+PARAMETRY:
+
+Obrażenia: 1K6 +3
+Typ obrażeń: sieczne
+Waga: 5
+Opóźnienie: 5
+Rodzaj biegłości: sejmitar/wakizashi/ninja-to
+Typ broni: 1-ręczna
+Wymagana siła: 10 
+Nie może używać:
+ Druid
+ Kapłan
+ Mag
+ Władca zwierząt~
+@20601 = ~Ceeb Isson – Ekologie: O Piekielnych ostrzach
+Przed wieloma laty opowiadano, że podczas wielkich wojen, kiedy elfy zjednoczyły się przeciw swym mrocznym pobratymcom, by zmusić je do ucieczki w rozległe podziemia, mroczny elf Gulgaraith, doświadczony wojownik/mag, stworzył, w celu przeciwdziałania tym zamiarom, liczne miecze o znacznej mocy. Tak oto Piekielne ostrza ujrzały światło dzienne pojawiając się na powierzchni, w śmiertelnym świecie ludzi. Nikt nie wie, ile tych kling wykuto i umagiczniono, ani ile spośród nich jeszcze istnieje, po tak wielu stuleciach. Jedno, co jest wiadomym to to, że ostrza te są bronią przepełnioną złem.
+Ogólne efekty: Każde z Piekielnych ostrzy działa, jak zmodyfikowany Miecz Ostrości o umagicznieniu +3, dzięki czemu może odciąć kończynę w przypadku wyrzucenia w sposób naturalny (bez żadnych bonusów) 20. Bronie te są na tyle potężne, że jeśli któraś zostanie złamana, po prostu złączy się z powrotem, a jeśli kiedykolwiek zostanie oddzielona od posiadacza, ze wszystkich sił i niezależnie od okoliczności, będzie dążyć, by znaleźć się w jego zasięgu – odległość nie gra roli, aczkolwiek może wpłynąć na czas powrotu. Przepełnia je jednak zło – najbardziej znaną ich właściwością jest, kiedy naturalnie rzucona zostanie 20, natychmiastowe zabicie celu, który nie może zostać animowany lub wskrzeszony. Każde z tych ostrzy ma jaźń, inteligencję i moce służące do obrony dzierżącego, nie może jednak rozmawiać, używać telepatii i tym podobnych.
+-----------------------------------
+
+Piekielne ostrze: Wysysacz dusz
+Ten długi miecz jarzy się rachitycznym, fioletowawo-żółtawym blaskiem; jego inteligencja wynosi 17, a jaźń 12. Trzy razy dziennie pozwala rzucić na dzierżącego Ochronę przed negatywną energią, jak kapłan na dwunastym poziomie.
+
+PARAMETRY:
+
+Obrażenia: 1K8 +3
+Typ obrażeń: sieczne
+Waga: 5
+Opóźnienie: 5
+Rodzaj biegłości: długi miecz
+Typ broni: 1-ręczna
+Wymagana siła: 6 
+Nie może używać:
+ Druid
+ Kapłan
+ Mag
+ Władca zwierząt~
+@20602 = ~Ceeb Isson – Ekologie: O Piekielnych ostrzach
+Przed wieloma laty opowiadano, że podczas wielkich wojen, kiedy elfy zjednoczyły się przeciw swym mrocznym pobratymcom, by zmusić je do ucieczki w rozległe podziemia, mroczny elf Gulgaraith, doświadczony wojownik/mag, stworzył, w celu przeciwdziałania tym zamiarom, liczne miecze o znacznej mocy. Tak oto Piekielne ostrza ujrzały światło dzienne pojawiając się na powierzchni, w śmiertelnym świecie ludzi. Nikt nie wie, ile tych kling wykuto i umagiczniono, ani ile spośród nich jeszcze istnieje, po tak wielu stuleciach. Jedno, co jest wiadomym to to, że ostrza te są bronią przepełnioną złem.
+Ogólne efekty: Każde z Piekielnych ostrzy działa, jak zmodyfikowany Miecz Ostrości o umagicznieniu +3, dzięki czemu może odciąć kończynę w przypadku wyrzucenia w sposób naturalny (bez żadnych bonusów) 20. Bronie te są na tyle potężne, że jeśli któraś zostanie złamana, po prostu złączy się z powrotem, a jeśli kiedykolwiek zostanie oddzielona od posiadacza, ze wszystkich sił i niezależnie od okoliczności, będzie dążyć, by znaleźć się w jego zasięgu – odległość nie gra roli, aczkolwiek może wpłynąć na czas powrotu. Przepełnia je jednak zło – najbardziej znaną ich właściwością jest, kiedy naturalnie rzucona zostanie 20, natychmiastowe zabicie celu, który nie może zostać animowany lub wskrzeszony. Każde z tych ostrzy ma jaźń, inteligencję i moce służące do obrony dzierżącego, nie może jednak rozmawiać, używać telepatii i tym podobnych.
+-----------------------------------
+
+Piekielne ostrze: Łupieżca dusz
+Ten sejmitar jarzy się szarawym blaskiem; jego inteligencja wynosi 16, a jaźń 13. Raz dziennie pozwala rzucić na dzierżącego Przemianę Tensera, jak mag na trzynastym poziomie.
+
+PARAMETRY:
+
+Obrażenia: 1K6 +3
+Typ obrażeń: sieczne
+Waga: 5
+Opóźnienie: 5
+Rodzaj biegłości: sejmitar/wakizashi/ninja-to
+Typ broni: 1-ręczna
+Wymagana siła: 10 
+Nie może używać:
+ Druid
+ Kapłan
+ Mag
+ Władca zwierząt~
+@20603 = ~Ceeb Isson – Ekologie: O Piekielnych ostrzach
+Przed wieloma laty opowiadano, że podczas wielkich wojen, kiedy elfy zjednoczyły się przeciw swym mrocznym pobratymcom, by zmusić je do ucieczki w rozległe podziemia, mroczny elf Gulgaraith, doświadczony wojownik/mag, stworzył, w celu przeciwdziałania tym zamiarom, liczne miecze o znacznej mocy. Tak oto Piekielne ostrza ujrzały światło dzienne pojawiając się na powierzchni, w śmiertelnym świecie ludzi. Nikt nie wie, ile tych kling wykuto i umagiczniono, ani ile spośród nich jeszcze istnieje, po tak wielu stuleciach. Jedno, co jest wiadomym to to, że ostrza te są bronią przepełnioną złem.
+Ogólne efekty: Każde z Piekielnych ostrzy działa, jak zmodyfikowany Miecz Ostrości o umagicznieniu +3, dzięki czemu może odciąć kończynę w przypadku wyrzucenia w sposób naturalny (bez żadnych bonusów) 20. Bronie te są na tyle potężne, że jeśli któraś zostanie złamana, po prostu złączy się z powrotem, a jeśli kiedykolwiek zostanie oddzielona od posiadacza, ze wszystkich sił i niezależnie od okoliczności, będzie dążyć, by znaleźć się w jego zasięgu – odległość nie gra roli, aczkolwiek może wpłynąć na czas powrotu. Przepełnia je jednak zło – najbardziej znaną ich właściwością jest, kiedy naturalnie rzucona zostanie 20, natychmiastowe zabicie celu, który nie może zostać animowany lub wskrzeszony. Każde z tych ostrzy ma jaźń, inteligencję i moce służące do obrony dzierżącego, nie może jednak rozmawiać, używać telepatii i tym podobnych.
+-----------------------------------
+
+Piekielne ostrze: Zasysacz dusz
+Ten długi miecz jarzy się rachitycznym, zielonkawo-żółtawym blaskiem; jego inteligencja wynosi 17, a jaźń 12. Daje swemu posiadaczowi 37% do Odporności na magię i trzy razy dziennie pozwala rzucić na dzierżącego Klosz niewrażliwości mniejszej, jak mag na dwunastym poziomie.
+
+PARAMETRY:
+
+Obrażenia: 1K8 +3
+Typ obrażeń: sieczne
+Waga: 5
+Opóźnienie: 5
+Rodzaj biegłości: długi miecz
+Typ broni: 1-ręczna
+Wymagana siła: 6 
+Nie może używać:
+ Druid
+ Kapłan
+ Mag
+ Władca zwierząt~
+@20604 = ~Ceeb Isson – Ekologie: O Piekielnych ostrzach
+Przed wieloma laty opowiadano, że podczas wielkich wojen, kiedy elfy zjednoczyły się przeciw swym mrocznym pobratymcom, by zmusić je do ucieczki w rozległe podziemia, mroczny elf Gulgaraith, doświadczony wojownik/mag, stworzył, w celu przeciwdziałania tym zamiarom, liczne miecze o znacznej mocy. Tak oto Piekielne ostrza ujrzały światło dzienne pojawiając się na powierzchni, w śmiertelnym świecie ludzi. Nikt nie wie, ile tych kling wykuto i umagiczniono, ani ile spośród nich jeszcze istnieje, po tak wielu stuleciach. Jedno, co jest wiadomym to to, że ostrza te są bronią przepełnioną złem.
+Ogólne efekty: Każde z Piekielnych ostrzy działa, jak zmodyfikowany Miecz Ostrości o umagicznieniu +3, dzięki czemu może odciąć kończynę w przypadku wyrzucenia w sposób naturalny (bez żadnych bonusów) 20. Bronie te są na tyle potężne, że jeśli któraś zostanie złamana, po prostu złączy się z powrotem, a jeśli kiedykolwiek zostanie oddzielona od posiadacza, ze wszystkich sił i niezależnie od okoliczności, będzie dążyć, by znaleźć się w jego zasięgu – odległość nie gra roli, aczkolwiek może wpłynąć na czas powrotu. Przepełnia je jednak zło – najbardziej znaną ich właściwością jest, kiedy naturalnie rzucona zostanie 20, natychmiastowe zabicie celu, który nie może zostać animowany lub wskrzeszony. Każde z tych ostrzy ma jaźń, inteligencję i moce służące do obrony dzierżącego, nie może jednak rozmawiać, używać telepatii i tym podobnych.
+-----------------------------------
+
+Piekielne ostrze: Obnażyciel dusz
+Ten krótki miecz jarzy się żółtawym blaskiem; jego inteligencja wynosi 17, a jaźń 12. Trzy razy dziennie pozwala rzucić na dzierżącego Kamienną skórę, jak mag na dwunastym poziomie.
+
+PARAMETRY:
+
+Obrażenia: 1K6 +3
+Typ obrażeń: sieczne
+Waga: 5
+Opóźnienie: 5
+Rodzaj biegłości: krótki miecz
+Typ broni: 1-ręczna
+Wymagana siła: 5 
+Nie może używać:
+ Druid
+ Kapłan
+ Mag
+ Władca zwierząt~
+@20605 = ~Ceeb Isson – Ekologie: O Piekielnych ostrzach
+Przed wieloma laty opowiadano, że podczas wielkich wojen, kiedy elfy zjednoczyły się przeciw swym mrocznym pobratymcom, by zmusić je do ucieczki w rozległe podziemia, mroczny elf Gulgaraith, doświadczony wojownik/mag, stworzył, w celu przeciwdziałania tym zamiarom, liczne miecze o znacznej mocy. Tak oto Piekielne ostrza ujrzały światło dzienne pojawiając się na powierzchni, w śmiertelnym świecie ludzi. Nikt nie wie, ile tych kling wykuto i umagiczniono, ani ile spośród nich jeszcze istnieje, po tak wielu stuleciach. Jedno, co jest wiadomym to to, że ostrza te są bronią przepełnioną złem.
+Ogólne efekty: Każde z Piekielnych ostrzy działa, jak zmodyfikowany Miecz Ostrości o umagicznieniu +3, dzięki czemu może odciąć kończynę w przypadku wyrzucenia w sposób naturalny (bez żadnych bonusów) 20. Bronie te są na tyle potężne, że jeśli któraś zostanie złamana, po prostu złączy się z powrotem, a jeśli kiedykolwiek zostanie oddzielona od posiadacza, ze wszystkich sił i niezależnie od okoliczności, będzie dążyć, by znaleźć się w jego zasięgu – odległość nie gra roli, aczkolwiek może wpłynąć na czas powrotu. Przepełnia je jednak zło – najbardziej znaną ich właściwością jest, kiedy naturalnie rzucona zostanie 20, natychmiastowe zabicie celu, który nie może zostać animowany lub wskrzeszony. Każde z tych ostrzy ma jaźń, inteligencję i moce służące do obrony dzierżącego, nie może jednak rozmawiać, używać telepatii i tym podobnych.
+-----------------------------------
+
+Piekielne ostrze: Spopielacz dusz
+Ten wykonany z czystej czarnej stali sejmitar jarzy się jasnym, czerwonym blaskiem ogni piekielnych; jego inteligencja wynosi 17, a jaźń 12. Daje swemu posiadaczowi pełną (100%) Odporność na ogień i trzy razy dziennie pozwala rzucić na dzierżącego Lustrzane odbicie, jak mag na dwunastym poziomie.
+
+PARAMETRY:
+
+Obrażenia: 1K8 +3
+Typ obrażeń: sieczne
+Waga: 5
+Opóźnienie: 5
+Rodzaj biegłości: sejmitar/wakizashi/ninja-to
+Typ broni: 1-ręczna
+Wymagana siła: 10 
+Nie może używać:
+ Druid
+ Kapłan
+ Mag
+ Władca zwierząt~
+@20606 = ~Urna~
+@20607 = ~Filakteria~
+@20608 = ~Ta złota urna wypełniona jest dziwną, sięgającą brzegów, substancją. Przywodzi ona na myśl płynny, powstały wskutek spalania w nadzwyczaj wysokich temperaturach, dzięki czemu posiadł niepowtarzalną strukturę, popiół.~
+@20609 = ~To oczywiście filakteria lisza, której zniszczenie w jego obecności, jak dobrze wiesz, stanowi jedyny sposób na jego zabicie. Jeśli zostanie zniszczona, zraniony lisz zostanie natychmiast zabity, jeśli nie – zregeneruje się w mniej niż 20 dni.~
+@20610 = ~Adiutant Soubar~
+@20611 = ~Kadet Soubar~
+@20612 = ~Schowek piechoty~
+@20613 = ~Prefekt Soubar dał ci ten worek z poleceniem złożenia weń WSZYSTKICH swoich rzeczy. Jeśli zlekceważysz ten rozkaz, mogą one przepaść. Kiedy wykonasz polecenie, złóż wszystko u prefekta. Worek wróci do ciebie, kiedy otrzymasz awans oficerski, jeśli jednak zdecydujesz się wstąpić do Straży Soubar, masz obowiązek nosić jej mundur.~
+@20614 = ~List ten zaadresowany jest do Wielkiego Kupca Logana Coprita w Targowie. Nadawca listu, prefekt Soubar, zlecił ci dostarczenie go do rąk własnych adresata.
+
+Witaj drogi przyjacielu!
+
+Dobrze Cię znać, Loganie. Wybacz mi bezpośredniość z jaką piszę, jednak pilnie potrzebuję każdej pomocy, jakiej mógłbyś udzielić memu miastu i jego okolicy. Jak wyjaśniłem w poprzednim liście, miejsce to jest doświadczane wielce za sprawą renegata, półorka, określanego mianem Niechybne Ostrze. Jego kompania niedawno złupiła pobliską wieś, Triel, teraz zaś próbuje zawładnąć Soubar. Jesteśmy zdesperowani, jednak bez wsparcia nie wytrzymamy długo, dlatego proszę Cię, Loganie, jeśli masz możliwość wsparcia nas ludźmi, zapasami lub pieniędzmi, nie wahaj się! Będę Twoim dłużnikiem.
+  
+Niech Helm Cię strzeże...
+
+(nieczytelny podpis uniemożliwia identyfikację nazwiska)
+Prefekt Soubar
+
+Postscriptum: Sabby kazała pozdrowić Ciebie i Twoich bliskich.~
+@20615 = ~Święty symbol Lolth~
+@20616 = ~Tylko najbardziej zdeprawowani i oddani słudzy Pajęczej Królowej godni są otrzymania tych potężnych świętych symboli.
+
+PARAMETRY:
+
+Specjalne:
+ Dodaje dwa dodatkowe zaklęcia 6. i jedno 7. poziomu
+ +5% do odporności na magię
+ +1 do siły
+Może używać tylko:
+ Elf kapłan~
+@20617 = ~List polecający~
+@20618 = ~Dziecię Bhaala!
+
+Wybacz nam sposób, w jaki się z Tobą kontaktujemy. Przebyliśmy całe Amn i Wybrzeże Mieczy szukając kogoś wystarczająco potężnego, a jednocześnie mającego odpowiednie umiejętności i wpływy, by móc udzielić wsparcia naszej okolicy.
+
+Wiedz tedy, że jeśli zdecydujesz się nam pomóc, nie zapomnij, prosimy, przynieść tego listu, wraz z tym zapieczętowanym, do gospody „U Vincenza” na Wzgórzach Umar. Nie złam pieczęci, ponieważ uczynienie tego przed spotkaniem z nami, może zagrozić naszym domom za sprawą napisanych przez nas słów.
+
+Mamy szczerą nadzieję na rychłe z Tobą spotkanie, także dzięki krążącym opowieściom o Twoich zdolnościach, umiejętności współczucia i czynach, które pozwalają wszystkim nam zachować w sercach nadzieję.
+
+Pełni szacunku,
+
+GV & AK~
+@20619 = ~Zapieczętowany list~
+@20620 = ~List ze złamaną pieczęcią~
+@20621 = ~Ten zapieczętowany list wraz z listem polecającym znalazłeś w Miedzianym Diademie.
+
+Pieczęć z wytłoczonym, nieznanym tobie, herbem została odciśnięta w wosku.
+
+Zgodnie z instrukcją masz przynieść oba listy (ten i polecający) do gospody „U Vincenza” na Wzgórzach Umar, dlatego niemądrym byłoby złamanie pieczęci już teraz.~
+@20622 = ~Krawędzie tego pergaminu złączone były zachwycającą, nierozpoznaną przez ciebie pieczęcią, którą złamałeś, mimo że polecono ci nie otwierać tego listu przed spotkaniem w gospodzie na Wzgórzach Umar. Teraz – po rozpieczętowaniu – możesz zauważyć, że czarne i czerwone runy zostały wpisane w ograniczone runami blokującymi, płynne pismo, które możesz czytać od prawej do lewej.~
+@20623 = ~Wekiera Lyrara~
+@20624 = ~Ta potężna broń została przez ciebie znaleziona podczas oblężenia Warowni Lyrara na północ od Soubar. Chroni ona dzierżącego przed wyssaniem poziomów, jak również podnosi jego siłę do 22.
+
+PARAMETRY:
+
+Obrażenia: 1K6 +6
+TraK0: +5
+Typ obrażeń: obuchowe
+Specjalne:
+ Siła: 22
+ Ochrona przed negatywną energią
+Waga: 4
+Opóźnienie: 2
+Rodzaj biegłości: wekiera
+Typ broni: 1-ręczna
+Wymagana siła: 10 
+Nie może używać:
+ Druid
+ Mag
+ Złodziej
+ Mnich
+ Władca zwierząt~
+@20625 = ~Zbroja Lyrara~
+@20626 = ~Ta, znajdująca się w przeciętnym stanie, niezwykle stara zbroja płytowa została przez ciebie znaleziona podczas oblężenia starożytnej Warowni Lyrara w mauzoleum tegoż. Pradawny i przestarzały już sposób jej wykonania powodują pewne spowolnienie ruchów noszącego – ograniczenie to dotyczy jedynie realizacji gwałtownych posunięć, np. ataku, nie mając wpływu na czynności ciągłe, jak chodzenie. Wynagradzają to twarde i mocne płyty, zapewniając 50% odporności na obrażenia obuchowe, sieczne, kłute i od pocisków.
+
+PARAMETRY:
+
+Klasa Pancerza: -1
+Specjalne:
+ +4 do Klasy Pancerza przeciw obrażeniom siecznym
+ Obniża liczbę ataków o 33%
+ +50% do odporności na obrażenia fizyczne
+ +30% do odporności na obrażenia od magii
+Waga: 35
+Wymagana siła: 12
+Nie może używać:
+ Bard 
+ Druid
+ Mag
+ Złodziej
+ Mnich
+ Zmiennokształtny
+ Barbarzyńca
+ Łucznik
+ Tropiciel
+ Władca zwierząt
+ Kensai~
+@20627 = ~Tarcza Lyrara~
+@20628 = ~Tarcza ta, wraz innym ekwipunkiem Lyrara, została przez ciebie znaleziona w jego zamku na północ od Soubar. W trakcie identyfikacji okazało się, że używający znajduje się pod wpływem Ochrony przed złem, jak gdyby rzucono nań to zaklęcie, tarcza ta zapewnia ponadto większą premię do Klasy Pancerza, niż inne tego rodzaju.
+
+PARAMETRY:
+
+Klasa Pancerza: +4
+Specjalne: 
+ +2 do Klasy Pancerza przeciw pociskom
+ Używający znajduje się pod wpływem zaklęcia Ochrona przed złem
+Waga: 15
+Wymagana siła: 15
+Nie może używać:
+ Bard
+ Druid
+ Mag
+ Złodziej
+ Mnich
+ Kensai~
+@20629 = ~Kajdany~
+@20630 = ~Kajdany te zostały umieszczone na twoich przegubach z powodu domniemania popełnienia przestępstwa. Nie możesz ich zdjąć bez klucza, nie zezwalają one również na wzmożoną aktywność.~
+@20631 = ~Kajdany stanowią proste urządzenie wykonane z kutego żelaza. Raz umieszczone na przegubach i kostkach, uniemożliwiają więźniowi każdy znaczniejszy ruch. Używane są zazwyczaj przez dozorców więziennych albo katów, by wykluczyć możliwość biegu, ataku lub jakiegokolwiek, mogącego zaszkodzić zakładającemu, innego działania ze strony więźnia.
+
+By ich użyć wystarczy jedynie „umieścić” je na przegubach i kostkach więźnia poprzez zakończony powodzeniem atak. Raz założone unieruchamiają więźnia i „nakładają klątwę” uniemożliwiając ściągnięcie ich bez klucza.~
+@20632 = ~Zakuto w kajdany~
+@20633 = ~Burmistrz Soubar~
+@20634 = ~Członek Rady miejskiej Soubar~
+@20635 = ~<CLASS>~
+@20636 = ~List ten zaadresowany jest do prałata Wessalena, przywódcy Zakonu Promiennego Serca w Athkatli. Nadawca listu, Burmistrz Soubar, zlecił ci dostarczenie go do rąk własnych adresata.
+
+Najczcigodniejszy Prałacie!
+
+Ufam, że list ten zastanie Cię zdrowego i przepełnionego radością. Obawiam się, że Soubar nie wiedzie się ostatnio najlepiej. Zostaliśmy oblężeni przez najbardziej zajadłych, od czasu Upadku bogów, bandytów, zdolnych do ataku na jakąkolwiek, nawet najbardziej niewinną wieś. Proszę Cię, Prałacie, w imię łaskawego Torma, o Twoją pomoc. Ktokolwiek, kto przybędzie z Zakonu, by wesprzeć nas w walce z tym zagrożeniem, spotka się z gorącym przyjęciem po przybyciu do Soubar. Oczekujemy Twojego wsparcia, modląc się jednocześnie, by Torm wsparł nas Swoją pomocą.
+
+Z błogosławieństwem Torma -
+
+(nieczytelny podpis uniemożliwia identyfikację nazwiska)
+Prefekt Soubar~
+@20637 = ~Ostrze Vanshira~
+@20638 = ~Wojownik Vanshir przez długi czas podróżował z grupą najemników, spośród których kilkoro nie cieszyło się jego zaufaniem; przyczyną była ich chciwość i egoizm, dlatego trzymał ich w bezpiecznej odległości. Jeden z nich, podstępny złodziej, po jednej z wielkich bitew, kiedy cała kompania leczyła rany, zdecydował się uczynić swoje życie łatwiejszym i zapragnął także reszty zdobyczy. W tym celu postanowił w pierwszej kolejności rozprawić się z najmocniejszym – Vanshirem, wbijając mu w plecy zatruty sztylet, by następnie wyeliminować resztę drużyny. Mimo to Vanshirowi udało się przeżyć i dotrzeć do pobliskiego miasta, gdzie został uleczony, by w trzy lata później, bez pomocy magii, utorować sobie drogę do swojej posiadłości. Został jednak opanowany przez pragnienie zemsty – sprzedał całą swą własność, zażądał zwrotu wszystkich należności i odstręczył większość przyjaciół, by zakupić zamówione, silnie umagicznione ostrze, z pomocą którego mógł dopaść i zabić złodziei.
+Ostrze Vanshira zapewnia odporność na strach, dodaje +3 do Klasy pancerza i +1 do rzutów obronnych. Mieni się ono i pulsuje słabą zielenią.
+
+PARAMETRY:
+
+Obrażenia: 1K8 +3
+TraK0: +3
+Typ obrażeń: sieczne
+Specjalne:
+ Uodparnia dzierżącego na strach/panikę/zamęt
+ +3 do Klasy Pancerza
+ +1 do rzutów obronnych
+Waga: 4
+Opóźnienie: 5
+Rodzaj biegłości: długi miecz
+Typ broni: 1-ręczna
+Wymagana siła: 6 
+Nie może używać:
+ Druid
+ Kapłan
+ Mag
+ Złodziej
+ Władca zwierząt~
+@20639 = ~Amulet wtajemniczonego~
+@20640 = ~Ten srebrny medalion dodaje +2 do wszystkich rzutów obronnych przeciwko czarom.
+
+PARAMETRY:
+
+Specjalne:
+ +2 do rzutów obronnych przeciw czarom
+Waga: 3
+Nie może używać: 
+ Zabójca magów~
+@20641 = ~Miecz Nazgera~
+@20642 = ~Ten umagiczniony długi miecz został wykonany z zabarwionego czerwienią srebra, wydaje się jednak być stępiony, poszczerbiony i niemożliwy do wypolerowania. Jego ostrze jest standardowej długości, aczkolwiek nieco cieńsze, niż w innych broniach tego typu, a rękojeść jest osobną częścią wykonaną ze zwykłej stali i owiniętą plecionką utworzoną przez zastosowanie na przemian nitek niebieskiego i zielonego drutu. Jelec z kolei wygląda jak dwa nachodzące na siebie – krzyżujące się na końcach, tworzące () – półksiężyce, z przechodzącą pomiędzy nimi klingą, wzdłuż której, pod wpływem światła księżyca, uwydatniają się tajemnicze glify.
+Ostrze to zostało stworzone jakieś 150 lat temu przez ludzkiego łowcę przemienionego maga z Archwood, zwanego Fraster Brązowy. Wraz z kilkoma towarzyszami pełnili straż w Archwood, kiedy wzmożony napływ wilkołaków spowodował, że spróbował posiadaną mocą stworzyć przedmiot ułatwiający ich eliminację. W zadaniu w tym wsparł go towarzyszący mu druid – z połączenia obu rodzajów magii powstało ostrze nazwane ponownie za sprawą jego późniejszego właściciela.
+Był nim sembijski żołnierz Nazger, który znalazł miecz przed półwieczem. Używał go do zlokalizowania mordujących mieszkańców, znajdującego się dokładnie na północny zachód od Archwood, Highmoon szczurołaków. Po odkryciu ich kryjówki, zabił większość z nich, jednak podczas walki w miejskich kanałach zniknął i nigdy już nie znaleziono niczego z nim związanego, za wyjątkiem tego miecza. Został rozpoznany później na targu, ale zgłoszono to po czasie, kiedy nabyty został przez zmierzającą do Ordulin karawanę.
+Jako, że Nazger nie posiadał żadnej bliskiej rodziny straż miejska nie przeprowadziła poważniejszego śledztwa. W końcu okazało się, że ostrze w kanałach znalazł uliczny żebrak i próbował sprzedać je za żywność na targu, jednak pytany o Nazgera zaklinał się, że nie wie nic więcej.
+Moce miecza mogły zostać przez karawanę odkryte i jako takie zatrzymane, jednak mogli oni nie zdołać tego uczynić i sprzedać to otrze jako zwykły srebrny miecz.
+Miecz Nazgera to pozbawione inteligencji umagicznione ostrze, które dodaje +1 do obrażeń, jednak jego prawdziwa natura ujawnia się w starciu z wszelkimi likantropami, które otrzymują jeszcze dodatkowe 2 punkty (+3) obrażeń. Ponadto użytkownik odczuwa swoiste, podobne do ścierpnięcia ręki, mrowienie, kiedy w odległości 30 metrów pojawi się likantrop, jednak nie otrzyma informacji o jego rodzaju czy ilości, jak również uczucie to nie będzie potężnieć w miarę zbliżania się potwora.
+
+PARAMETRY:
+
+Obrażenia: 1K6 +1, +3 przeciw likantropom
+TraK0: +1, +3 przeciw likantropom
+Typ obrażeń: sieczne
+Waga: 6
+Opóźnienie: 1
+Rodzaj biegłości: długi miecz
+Typ broni: 1-ręczna
+Wymagana siła: 6 
+Nie może używać:
+ Druid
+ Kapłan
+ Mag
+ Władca zwierząt~
+@20643 = ~Zwierciadło mgły~
+@20644 = ~To wytworne, obramowane złotem zwierciadło emanuje ukrytą mocą.~
+@20645 = ~To mieszczące się w dłoni zwierciadło pozwala trzy razy dziennie wywołać mgłę (jako Mgielny horror) i raz dziennie rzucić na używającego Lustrzane odbicie.
+  
+Nie może używać:
+ Zabójca magów~
+@20646 = ~Pierścień ciszy~
+@20647 = ~Założenie tego przeklętego pierścienia uniemożliwia jakiekolwiek użycie głosu – w tym mówienie, inwokacje zaklęć, pieśni barda czy bazujące na czarach specjalne zdolności (jak np. u harpii). Co więcej ten efekt może zniweczyć tylko udane Zdjęcie klątwy, albo noszący umrze.~
+@20648 = ~Księga róż~
+@20649 = ~Ten magiczny wolumin może przeczytać tylko jedna postać, jakkolwiek zajmuje to cały tydzień. Czytelnik zyskuje stałą, podobną do efektu czaru, swobodę działania, jednak utraci ją, jeśli kiedykolwiek, nawet nieświadomie, spowoduje śmierć jakiejś róży.
+
+PARAMETRY:
+
+Specjalne:
+ Swoboda działania
+Wymagany poziom: 10~
+@20650 = ~Poświęcono cały tydzień na przeczytanie Księgi róż.~
+@20651 = ~Płonąca krew Beltyna~
+@20652 = ~Płonąca krew Beltyna (Nekromancja)
+Poziom: 4
+Zasięg: pole widzenia
+Czas działania: 1 runda/2 poziomy
+Czas rzucania: 4
+Obszar działania: 1 istota
+Rzut obronny: neguje
+
+Zaklęcie to zamienia krew wskazanego wroga w ogień, wyrządzając mu od 3 do 12 punktów obrażeń w czasie każdej rundy. Ofiara może na początku każdej rundy wykonać rzut obronny z modyfikatorem -3; jeśli będzie on pomyślny, to zaklęcie straci moc. Czar ten nie działa na nieumarłych ani na stwory z innych sfer, które nie mają krwi (np. żywiołaki). Jeśli wskazany cel jest odporny na ogień, to ta odporność przynajmniej częściowo ochroni go przed obrażeniami, które mógłby odnieść w wyniku działania zaklęcia.~
+@20653 = ~Mówi się, że istnieje sześć takich mieczy. Każdy z tych Przeklętych mieczy +5 został w całości wykonany z czarnego żelaza, a ich rękojeści i klejnoty z kości. Każdy z nich pozwala raz dziennie na rzucenie Symbolu: Śmierć, ponadto absorbuje zarówno czary, jak i zaklęcia, podobnie jak Różdżka absorpcji, jednak bez ograniczenia ilości wchłonięć. Z kolei podczas walki ta przesiąknięta złem broń z każdym trafieniem pozbawia przeciwnika na jeden dzień jednego poziomu.
+
+PARAMETRY:
+
+Obrażenia: 1K10 +5
+TraK0: +5
+Typ obrażeń: sieczne
+Specjalne: 
+ Raz dziennie pozwala rzucać Symbol: Śmierć
+ Przy trafieniu wysysa ofierze jeden poziom
+ Zapewnia dzierżącemu odporność na magię
+Waga: 5
+Opóźnienie: 5
+Rodzaj biegłości: miecz oburęczny
+Typ broni: 2-ręczna
+Wymagana siła: 14
+Wymagany poziom: 19 
+Nie może używać:
+ Druid
+ Kapłan
+ Mag
+ Złodziej
+ Mnich
+ Władca zwierząt
+ Postać o charakterze dobrym
+ Postać o praworządnym charakterze~
+@20654 = ~Amulet przechowywania duszy~
+@20655 = ~Ten wykonany ze złota lub srebra, z umieszczonym w środku klejnotem lub kryształem, amulet umieszczono na łańcuchu, dzięki czemu może być noszony na szyi. Jeśli PŻ noszącego spadną do -1, jego dusza automatycznie przenoszona jest do kryształu, jak gdyby znalazł się on pod wpływem czaru Magiczny Słój, włączając to znajdujące się w pobliżu stworzenia.
+Jeśli noszący zostanie zabity, jego dusza zostaje przechowana w amulecie do czasu przywrócenia (poprzez Uleczenie lub Zmartwychwstanie).
+
+PARAMETRY:
+
+Specjalne:
+ Chroni noszącego przed nieodwracalną śmiercią, jednak nie przed nią samą.
+Nie może używać:
+ Zabójca magów~
+@20656 = ~Płaszcz szału~
+@20657 = ~Płaszcz ten szyty jest z futra, zazwyczaj silnego i dzikiego zwierza, jak niedźwiedź czy lew. Kiedy jest noszony pozwala używającemu wpaść w szał, jak barbarzyńca na pierwszym poziomie, z wszelkimi zaletami i ograniczeniami; zauważ jednak, że płaszcz nie dodaje dodatkowych punktów biegłości w broniach, czy innych zdolności bojowych, po prostu umożliwia użycie szału. Jeśli używający jest barbarzyńcą, może dzięki niemu użyć swej zdolności więcej razy dziennie.
+
+PARAMETRY:
+
+Specjalne:
+ Dodaje zdolność specjalną – Szał barbarzyńcy
+Wymagany poziom: 11~
+@20658 = ~Woluminy takie jak ten, spotyka się co najwyżej raz w przeciągu całego życia, a Ty, jak sądzę, masz tyle rozumu, by potem dzięki niemu móc odłożyć nieco złota, bowiem przed oczyma masz więcej przydatnej rzucającemu czary wiedzy, niż znaleźć można gdziekolwiek w całym Faerûnie. Och, są oczywiście potężniejsze czary, czy przepełnione mocą księgi, jednak w tej ukazana jest wiedza o korzystaniu z takiej magii. Czytający Ars Arcanaque Magica Volothampa może poznać posmak bogactwa różnorodności i złożoności Sztuki używania magii, przynajmniej na takim poziomie, jak praktykujący ją poza sekretnymi Thay i Halruaa, ludzcy magowie.
+
+Pisanie tej księgi nieomal skończyło się moją śmiercią, albo, co gorsza, przemianą w bezbronny kształt i umieszczeniem w rządzonym czarami miejscu niekończącej się męki, gdzie śmierć pozostawałaby jedynie w sferze marzeń, tym bardziej pożądaną z uwagi na nieprzerwanie doświadczany okrutny ból (jak mi to obiecała niejaka Catanarla Spowita Purpurą, czarodziejka z Telflamm). Mam wrażenie, że wielu magów miało zastrzeżenia co do ujawnienia ich ulubionych czarów, dawnych przewin, tajemnych słów i nazw mocy. Mojego życia strzegli między innymi Elminster i Khelben, chociaż nie powstrzymało ich to przed oddaniem mnie, celem dostarczenia rozrywki, w pełne wdzięku szpony Simbul, wiedźmie, królowej Aglarondu, która na mojej osobie dokonała pokazu, konsekwencji nieautoryzowanego czaropisarstwa. Nie jest zbyt zabawne zostać zamienionym w ptaka, którego dodatkowo zmuszono do lotu z pełną prędkością na kamienną ścianę, by nie wspomnieć o przejmującym zapachu spalonych włosów z mojej głowy, czy innych, nie mniej wyrafinowanych, doświadczeniach.
+
+Nie chcę rozpoczynać tematu klątw, które przejadą po mnie, jak zwykliśmy mówić, gotowe by uderzyć, jeśli będę się dalej zagłębiał w jakiekolwiek sposoby ujawnienia sekretów czarowania. Musi Wam wystarczyć, jeśli powiem, że staję się grzecznym chłopcem, bo na dobre relacje z magami będę musiał czekać przez długi czas, ale doczekam. Obiecali mi to.
+
+Dzięki temu wszystkiemu moją, jakkolwiek odpowiednio przyciętą, zrewidowaną i upiększoną przez czujnego Elminstera księgę, będzie mogła zobaczyć szersza publiczność, niż mógłbym kiedykolwiek marzyć, a ja mam możliwość podzielić się z czytelnikami, spośród których nie wszyscy (mam nadzieję) będą zramolałymi arcymagami czy liszami, kilkoma, przynajmniej, pikantnymi sekretami. Tak więc witajcie i czytajcie dalej: wspaniała moc i fascynująca wiedza o niej oczekuje Was, jakby powiedział stary Elminster. 
+
+To miejsce jest być może najlepsze, by dotknąć kilku dziwnych, niepasujących nigdzie indziej w tej dysertacji spraw, dotyczących paru aspektów z fascynujących rzeczy, których nauczyłem się o czarowaniu w Faerûnie. Przeczytajcie dalej i odkryjcie, że jest ich cała księga. Mam nadzieję, że moi faerûńscy czytelnicy będą postrzegać to dzieło zarówno, jako przyjemne, jak i pożyteczne, a po zapoznaniu się zapragną przynajmniej dociec istoty magii. Życie wszystkich w Krainach może stać się tylko bogatszym i lepszym, jeśli będzie więcej ludzi zdolnych i potrafiących dzierżyć nawet skromną ilość magii, niż znaczny jej zasób miałby pozostać w rękach jedynie kilku ograniczonych, siwobrodych starców!
+
+-Volothamp Geddarm~
+@20659 = ~Berło Savrasa~
+@20660 = ~Berło to stanowi ponad metrowy kostur z rzeźbionego, siwego drewna wyłożony wzdłuż dziewięcioma mieniącymi się szafirami. Okalają go dwa diamenty: jeden 2,5 centymetrowy z wyrytym znakiem Savrasa Wszechwidzącego stanowi podstawę, zwieńczenie natomiast 7,5 centymetrowy (szacuje się, że posiada 1000 faset) z wygrawerowanym symbolem Azutha.
+W okresie pomiędzy upadkiem Netheril a założeniem Myth Drannor, bogowie Krain walczyli w Kataklizmie Świtu, zapowiadając zniszczenie, jakie miałoby miejsce, jako wynik Upadku Bogów w Roku Cienia. Bogowie ginęli w bitwach, które wstrząsały Krainami, powstawały nowe bóstwa, a Tyche została podzielona na Tymorę i Beshabę. Podczas tych wydarzeń, dwaj (wyniesieni w różnych czasach przez Mystrę, by pomagać jej w nadzorowaniu  magów) bogowie walczyli o zwierzchnictwo. Azuth pokonał Savrasa i uwięził jego esencję wewnątrz potężnego artefaktu, który skonstruował przed rozpoczęciem konfliktu.
+Pan Czarów, jak był nazywany od tego czasu Azuth, zamierzał zatrzymać więżące Savrasa berło, jako oznakę swego urzędu. Jednak Savras, chociaż pozbawiony w wyniku konfliktu znacznej części mocy, był jeszcze na tyle potężny, by teleportować swoje więzienie do Krain, gdzie pozostawał poza zasięgiem zwycięzcy (jako Wszechwidzący i Pan Magii Poznania mógłby zablokować każdą zdolność poznawczą Azutha). Berło szybko zasłynęło jako artefakt, przechodząc w ciągu stuleci przez ręce niezliczonych arcymagów. Z kolei sam Savras zawsze usiłował wydostać się ze swego więzienia, wpływając (jako Duch Berła) na podświadomość wielu magów, by pomogli mu w spełnieniu swego celu.
+Zanim zdołał się uwolnić, Berło dostało się w ręce Sylune Srebrnorękiej, jednej z Siedmiu Sióstr. Savras dał jej trwałą zdolność smokołaka, umożliwiając przyjęcie na życzenie kształtu dorosłego srebrnego smoka. Wszechwidzący uczynił to w nadziei, że uda mu się przekonać ją do uwolnienia go ze starożytnego więzienia, wierząc, że jako jedna z Wybrańców Mystry, dysponuje ona mocą zdolną dokonać tego.
+Sylune, nie ufając upadłemu bogu, pozostała głucha na jego błagania i ze swoich ogromnych mocy oraz Berła korzystała podczas licznych przygód. Ostatecznie na żądanie Azutha (do którego wreszcie dotarły wieści o lokalizacji artefaktu) bez przymusu oddała Panu Magów jego własność. Sylune użyła Berła do odkrycia kilku tajemnic o czynach mocy (bogów) Krain, o których Mystra sądziła, że dla śmiertelnych lepiej byłoby o nich nie wiedzieć.
+Kiedy w końcu Azuth odzyskał swój artefakt, zmartwił się, doznanym ze swojej ręki, długim uwięzieniem Wszechwidzącego. Podczas Czasu Niepokojów Patron Magów przychylił się do prośby Savrasa i uwolnił go w zamian za przysięgę wierności.
+Obecnie Sarvas wciąż jest pozbawiony części mocy, pozostając, aczkolwiek niechętnie, w służbie Azutha, jego domeną są wszelkie wizje i magia poznania. Oba bóstwa wydają się ostrożnie współpracować w przyjaźni, przy ścisłym rozdziale kompetencji. Kilku mędrców spekuluje, że Wszechwidzący próbuje poszerzyć swoją dziedzinę o wyroki losu, z uwagi na umiejętność widzenia przyszłości tak dokładnie, jak przeszłości. Jednak te zamierzenia prawdopodobnie spełzną na niczym, ponieważ takie posunięcie nie przypadłoby do gustu, głównym zainteresowanym, Tymorze i Beshabie.
+Samo Berło znikło nagle podczas uwolnienia esencji Sarvasa, widocznie, podobnie jak w przypadku Cyrinishad, pozostaje niewidzialnym dla boskiego postrzegania. Pojawiające się coraz częściej wieści o jego pojawieniu się w różnych miejscach Faerûnu, pozwalają mniemać, iż artefakt ten ciągle znajduje się w Krainach, a także, że wciąż zawiera wiele, z użytej do jego stworzenia, mocy.
+
+PARAMETRY:
+
+Raz na dzień dzierżący może powtórzyć specjalną umiejętność każdego z oczu obserwatora.
+Zdolności te obejmują:
+ Zauroczenie osoby
+ Zauroczenie potwora
+ Uśpienie
+ Zamiana ciała w kamień
+ Dezintegracja
+ Strach
+ Spowolnienie
+ Zadawanie poważnych ran
+ Promień śmierci
+ Promień antymagii
+Wymagany poziom: 14~
+@20661 = ~Zeladazar, Widmowy miecz~
+@20662 = ~Ostrze tego długiego miecza jest niewidzialne, chociaż rozbłyski światła wzdłuż klingi, kiedy trafia w coś – zbroję na przykład – umagicznionego, mogą czasami uczynić je widzialnym. Wszystko, co można zazwyczaj zobaczyć, to ciężka metalowa rękojeść od jelca po klejnot, który stanowi wypolerowana, stalowa kula wielkości małej pomarańczy. Uchwyt z kolei jest owinięty czarną skórą, a dający się zauważyć gładki, masywny metal mieni się na niebiesko.
+W gasnących, schyłkowych dniach Netheril, osobliwy (dla swojego ludu) mag zwany Twyluth Ornadyn wpadł na pomysł, że ratunek dla Netherese (tamtejsi zmarli) leży w odwróceniu ich magicznych umiejętności i przywróceniu do życia, w zgodzie z naturą i innymi żyjącymi. Ornadyn przewidział zapotrzebowanie na bitewną magię, w celu zapewnienia przeżycia ocalonym spośród Netherese przed pozostałymi, mogącymi korzystać przecież z doświadczeń całych swoich żywotów, i przejrzał zbrojownię umagicznionych mieczy, których posiadacze mogli wzajemnie komunikować się, nawet na bardzo duże odległości, poprzez medytację i transmisję za pomocą ostrzy mentalnych obrazów i słyszalnych dźwięków. Przystąpił do tworzenia pary takich mieczy, żeby sprawdzić istniejącą, adekwatną magię i, w razie potrzeby, wzbogacić ją nowymi czarami – jednak został zabity przez zdradzieckiego adepta, który chwycił jedno z umagicznionych ostrzy i ściął głowę swego mistrza. Zdekapitowane ciało arcymaga, żyjące wciąż dzięki rzuconym wcześniej zaklęciom ochronnym, podniosło inny miecz, by dokonać zemsty. W walce, która się wywiązała, Ornadyn został pocięty na kawałki, jednak jedno z ostrzy eksplodowało, doszczętnie niszcząc zdrajcę.
+Drugi z mieczy został odnaleziony i stał się własnością arcymaga Netherese Aladosa Sorngola, który przemianował go na Miecz Snów, z powodu wizji, które wciąż przynosił. Źródłem tych obrazów było umagicznienie ostrza i powracający duch Ornadyna, który wysyłał wciąż zjawy, żeby przestraszyć nowego posiadacza i wydrzeć mu kontrolę nad mieczem. Ich osiągnięciem było dodatkowe umagicznienie, jakie przerażony Alados wkomponował w tę broń – miało stać się niszczycielem nieumarłych. Nie pomogło to Sorngolowi, który wkrótce potem zginął, kiedy Ornadyn wysłał poprzez ostrze ostatni „czar krwi”, zespalając żywotność Aladosa z własną nieumarłością, przez co esencje obu wzajemnie się zniszczyły.
+Ostrze Zeladazara może stać się widzialne jedynie dzięki magii. Dzierżący je jest odporny na unieruchomienie, wyssanie energii, jak również otrzymuje korzyści właściwe Pierścieniowi Swobody działania. Jego posiadacz może swobodnie i normalnie poruszać się i atakować, nawet kiedy rzucono nań takie czary, jak Pajęczyna, Unieruchomienie czy Spowolnienie (dzięki Zeladazorowi, dającemu trzymającemu go pełną odporność na nie) czy znajduje się pod wodą (aczkolwiek nie zapewnia tam powietrza do oddychania).
+Miecz zadaje 1K12 punktów obrażeń wszystkim żyjącym istotom (niezależnie od wielkości) i 4K12 przy zakończonym powodzeniem ataku wszystkim nieumarłym; ponadto poprzez samo dotknięcie niszczy duchy.
+
+PARAMETRY:
+
+Obrażenia: 1K12, 4K12 przeciwko nieumarłym
+Typ obrażeń: sieczne
+Specjalne: 
+ Odporność na unieruchomienie
+ Odporność na wyssanie poziomów
+ Swoboda działania
+Waga: 2
+Opóźnienie: 0
+Rodzaj biegłości: długi miecz
+Typ broni: 1-ręczna
+Wymagana siła: 6 
+Nie może używać:
+ Druid
+ Kapłan
+ Mag
+ Władca zwierząt~
+@20663 = ~Strażnik Dzance'a~
+@20664 = ~Tarcza ta została znaleziona w skrzyni w głębiach Gauntlgrym, Utraconego Miasta, przez łowcę imieniem Dzance; jej pochodzenie nie jest znane, jednak wygląda na wykonaną przez krasnoludów. Właściwości jej zostały szeroko opisane w Dziennikach Dzance'a, a sam łowca po zakończeniu swoich przygód, kiedy zamieszkał na Dworze Pani w Silverymoon, przekazał Strażnika w ręce miejscowego rycerza, młodego Belpira. Nowy właściciel natychmiast wyruszył na poszukiwanie przygód, jednak od tego czasu zaginął po nim słuch, a losy zarówno jego, jak i tarczy owiane są tajemnicą.
+Strażnik jest „tarczą +0” – naturalnie umagiczniony, jednak nie dodający żadnej premii do Klasy Pancerza, z wyjątkiem tej, która jest właściwa dla każdej przedstawicielki tego rodzaju broni. Posiada jednak specjalną moc obronną: kiedy jest założona, emanuje specjalnym, niematerialnym polem energii magicznej, otulającym dzierżącego (i tylko jego) jak powietrze. Każdy, skierowany weń z dowolnego, z wyjątkiem przodu, kierunku, Magiczny pocisk uderza w to pole i jest odbijany dokładnie w rzucającego, nie zadając posiadaczowi Strażnika żadnych obrażeń. Absorbuje ono wszystkie, zarówno naturalnego, jak i magicznego pochodzenia, wyładowania elektryczne, jak Porażający uścisk, Błyskawica czy Wyładowanie łańcuchowe bez szkody dla noszącego. Ataki te ulegają stopniowemu i nieszkodliwemu rozproszeniu, gdy tarcza zostanie zdjęta, jeśli jednak dzierżący zdecyduje się wejść z nią w kontakt fizyczny z wrogiem, może przenieść cały zgromadzony ładunek elektryczności na tego ostatniego (udany rzut przeciw paraliżowi redukuje obrażenia o połowę). Jeśli właściciel zdecyduje się na tę aktywację, ma 30% szansę na przeniesienie (poprzez Przesunięcie płaszczyzny) wraz tarczą (ale bez jakichkolwiek towarzyszy czy wrogów) do przypadkowej, znanej płaszczyzny egzystencji.
+
+Nie może używać:
+ Bard
+ Mag
+ Złodziej
+ Druid
+ Mnich
+ Kensai~
+@20665 = ~Pancerz burzy Laeral~
+@20666 = ~Zbroja ta otrzymała miano magiczki, która ją zaprojektowała, podobnie jak kilka innych, dla najlepszych w jej, położonym na dalekiej północy, królestwie. Niestety sekret ich tworzenia przepadł, mimo trwających od stuleci prób magów z północy, wraz z jej śmiercią, a z w przybliżeniu tuzina, który stworzono, o dwóch wiadomo, że zostały zniszczone, trzy, używane na północy, pozostają w obiegu, siedem pozostałych zaginęło i nie wiadomo, czy jeszcze istnieją.
+Pancerz burzy stanowi, wykonaną z osobliwego niemetalicznego stopu, pełną zbroję płytową +2. Nie przewodzi elektryczności i ma moc przenoszenia ciepła, w zależności od potrzeby z i do otaczającego powietrza, dzięki czemu noszący ją odczuwa działanie mrożącego wichru lub palącego słońca. Ponadto jest w znacznej części niepodatny na pewne czary, takie jak Ognista kula, Lodowa nawałnica czy Stożek zimna i odporny na jakiekolwiek obrażenia od elektryczności; może również stać lub iść z normalną prędkością nawet pod najsilniejszy wiatr.
+
+PARAMETRY:
+
+Klasa Pancerza: -1
+Specjalne:
+ Swoboda działania
+ Ustala odporność na elektryczność, ogień i zimno na 100%
+Waga: 70
+Wymagana siła: 17
+Wymagana inteligencja: 17
+Może używać tylko:
+ Praworządny dobry lub neutralny dobry wojownik lub wojownik/mag~
+@20667 = ~Broszka~
+@20668 = ~Giiraegisir~
+@20669 = ~Broszka lub szpilka stanowią proste upiększenie każdego płaszcza, kaptura czy innego gustownego ubrania.~
+@20670 = ~Brosza Straży
+Te, noszone jako amulety i ozdoby szyi, mocujące na piersi kamee zdobne agrafy i spinające płaszcze szpilki, misterne brosze powstały w wyniku swoistego szału, który ogarnął modę zarówno wczesnego, jak i współczesnego Myth Drannor. Mimo że każda jest odmienna i unikalna w swym zdobnictwie, szczegółach i materiałach, wszystkie oparte są na podstawowej formie: owalnej kamei wykonanej z kości słoniowej, z tyłu której umocowano dużą metalową szpilę, pozwalającej na umocowanie łańcuszka, pamiątki lub ukrytego przedmiotu, wnęki i standardowego umagicznienia.
+Kiedy giiraegisir zostanie wzięty do ręki i rozłożony wzdłuż oprawy (przesuwa się z cichym stuknięciem, ale nie opuszcza zapięcia) jego bazowa moc zostaje aktywowana: noszący zostaje otoczony niewidzialnym polem energii, które na okres 3 rund zapewnia mu Klasę Pancerza równą 0. Magii giiraegis'u można użyć tylko raz dziennie, potem brosza jest bezużyteczna i pozbawiona mocy przez 24 godziny.
+Wiele giiraegisirów zostało specjalnie zaprojektowanych by przedstawiać określone symbole, takie jak herby dynastii czy pieczęcie magów, lub zawierać kunsztowne upiększenia mające na celu uczynić je istotnymi częściami biżuterii – celem tych drugich było ukazanie raczej majętności posiadającego je elfa, niż jego rzeczywistej mocy. Jednocześnie mogą zostać tak wykonane, by wyglądać na nieodrodną część zawiłego dekoltu sukni szlachcianki, sprzączkę pasa, zbyt duże kolczyki czy nawet na ozdobę opancerzonej rękawicy.
+Możliwe jest także umagicznienie giiraegisirów poprzez umieszczenie w nich pomniejszych zaklęć, które jednak zostają aktywowane jednocześnie poprzez wciśnięcie czy też przesunięcie, dwukrotne potarcie zgodnie z ruchem słońca albo po prostu trzykrotne stuknięcie w ozdobę.
+
+Może używać tylko:
+ Półelf o prawdziwie neutralnym charakterze
+ Bard
+ Wojownik/druid~
+@20671 = ~Pas lwa~
+@20672 = ~Pas ten, na pierwszy rzut oka wydaje się być podobny do innych, jednak założony pozwala odkryć kilka innych specjalnych zdolności. Po pierwsze: umożliwia noszącemu zarówno porozumiewanie się z kotami wszelkiego rodzaju, jak i wezwanie najbliższego (zazwyczaj lwa), który będzie służył radą lub wykonywał rozsądne polecenia. Ponadto podczas upadku używający będzie opadał na ziemie w taki sposób, by odnosić jak najmniej obrażeń. Umożliwia również Ciche chodzenie, na tej samej zasadzie, jak zdolność złodziejską, z minimum 50% szansą na powodzenie. Jeśli noszący jest złodziejem, zabójcą, mnichem lub inną klasą czy stworzeniem z tą zdolnością, wtedy do jej naturalnego poziomu dodaje się 50%, aż do maksymalnego – 99%. Na koniec, pas pozwala widzieć w nocy w sposób właściwy kotom – jeśli w zasięgu wzroku znajduje się jakiekolwiek źródło światła, noszący widzi wszystko tak dokładnie, jak gdyby działo się to w dzień.
+
+Nie może używać:
+ Wojownik
+ Kapłan
+ Mag
+ Złodziej
+ Paladyn~
+@20673 = ~Różdżka oka~
+@20674 = ~Różdżka ta pozwala rzucić Czarodziejskie oko, jednak każde użycie zużywa jeden ładunek. Zasięg i czas trwania czaru jest, niezależnie od poziomu dzierżącego, stały – identyczny, jak dla maga na szóstym poziomie. Rzucający, który nigdy wcześniej nie użył Czarodziejskiego oka, potrzebuje zazwyczaj 1-2 rundy, by zogniskować i zrozumieć widzenie. Różdżki można użyć także do Leczenia oślepienia, poprzez dotknięcie i wypowiedzenie polecenia. Dotknięcie nią oczu jakiejkolwiek istoty pozwoli jej ujrzeć w zasięgu wzroku wszelkie niewidzialne stworzenia i przedmioty, jednak zdolność ta trwa tylko przez następną rundę, ponadto nie opiera się na zasadach promieniowania rentgenowskiego, dlatego istoty ukryte za stałymi przeszkodami nie będą mogły zostać zauważone. Z różdżki, niezależnie od użycia, można skorzystać tylko raz na rundę, ale nie ma ograniczeń, co do rodzaju ładunku. Niestety, nie zostały odkryte żadne metody ponownego jej ładowania.
+  
+Nie może używać:
+ Zabójca magów~
+@20675 = ~Kostur arcymaga~
+@20676 = ~Podobnie jak Pierścień czarów, ten potężny, używany zazwyczaj przez maga o wielkiej mocy, kostur pozwala dzierżącemu na zapamiętanie większej ilości czarów, niż wynikałoby to z jego poziomu. Ten kostur został umagiczniony przez maga o znacznej mocy, dzięki czemu ilość dodatkowych czarów jest naprawdę pokaźna.
+
+PARAMETRY:
+
+Obrażenia: 1K6 +2
+TraK0: +2
+Typ obrażeń: obuchowe
+Specjalne:
+ Pozwala zapamiętać dodatkowo po 4 czary z poziomów 1-5. i 1 z 6.
+Waga: 3
+Opóźnienie: 2
+Rodzaj biegłości: kij
+Typ broni: 2-ręczna
+Wymagana siła: 5 
+Może używać:
+  Mag (jedno, dwu i wieloklasowiec)~
+@20677 = ~Pojemnik na kostury~
+@20678 = ~Pojemnik ten nadaje się idealnie do trzymania mniejszych kosturów.~
+@20679 = ~Kostur maga-specjalisty~
+@20680 = ~Kostur ten dołącza zestaw czarów z danej szkoły magii. Przedmioty takie są niezwykle przydatne dla specjalistów.
+
+PARAMETRY:
+
+Obrażenia: 1K6 +2
+Typ obrażeń: obuchowe
+Specjalne:
+ Pozwala rzucać czary szkoły Odrzucania
+Waga: 4
+Opóźnienie: 2
+Rodzaj biegłości: kij
+Typ broni: 2-ręczna
+Wymagana siła: 5
+Wymagany poziom: 13
+Może używać:
+ Mistrz Odrzucania~
+@20681 = ~Kostur ten dołącza zestaw czarów z danej szkoły magii. Przedmioty takie są niezwykle przydatne dla specjalistów.
+
+PARAMETRY:
+
+Obrażenia: 1K6 +2
+Typ obrażeń: obuchowe
+Specjalne:
+ Pozwala rzucać czary szkoły Przywołań
+Waga: 4
+Opóźnienie: 2
+Rodzaj biegłości: kij
+Typ broni: 2-ręczna
+Wymagana siła: 5 
+Wymagany poziom: 13
+Może używać:
+ Mistrz Przywołań~
+@20682 = ~Kostur ten dołącza zestaw czarów z danej szkoły magii. Przedmioty takie są niezwykle przydatne dla specjalistów.
+
+PARAMETRY:
+
+Obrażenia: 1K6 +2
+Typ obrażeń: obuchowe
+Specjalne:
+ Pozwala rzucać czary szkoły Poznania
+Waga: 4
+Opóźnienie: 2
+Rodzaj biegłości: kij
+Typ broni: 2-ręczna
+Wymagana siła: 5 
+Wymagany poziom: 13
+Może używać:
+ Mistrz Poznania~
+@20683 = ~Kostur ten dołącza zestaw czarów z danej szkoły magii. Przedmioty takie są niezwykle przydatne dla specjalistów.
+
+PARAMETRY:
+
+Obrażenia: 1K6 +2
+Typ obrażeń: obuchowe
+Specjalne:
+ Pozwala rzucać czary szkoły Zauroczeń
+Waga: 4
+Opóźnienie: 2
+Rodzaj biegłości: kij
+Typ broni: 2-ręczna
+Wymagana siła: 5 
+Wymagany poziom: 13
+Może używać:
+ Mistrz Zauroczeń~
+@20684 = ~Kostur ten dołącza zestaw czarów z danej szkoły magii. Przedmioty takie są niezwykle przydatne dla specjalistów.
+
+PARAMETRY:
+
+Obrażenia: 1K6 +2
+Typ obrażeń: obuchowe
+Specjalne:
+ Pozwala rzucać czary szkoły Inwokacji
+Waga: 4
+Opóźnienie: 2
+Rodzaj biegłości: kij
+Typ broni: 2-ręczna
+Wymagana siła: 5 
+Wymagany poziom: 13
+Może używać:
+ Mistrz Inwokacji~
+@20685 = ~Kostur ten dołącza zestaw czarów z danej szkoły magii. Przedmioty takie są niezwykle przydatne dla specjalistów.
+
+PARAMETRY:
+
+Obrażenia: 1K6 +2
+Typ obrażeń: obuchowe
+Specjalne:
+ Pozwala rzucać czary szkoły Iluzji
+Waga: 4
+Opóźnienie: 2
+Rodzaj biegłości: kij
+Typ broni: 2-ręczna
+Wymagana siła: 5 
+Wymagany poziom: 13
+Może używać:
+ Iluzjonista~
+@20686 = ~Kostur ten dołącza zestaw czarów z danej szkoły magii. Przedmioty takie są niezwykle przydatne dla specjalistów.
+
+PARAMETRY:
+
+Obrażenia: 1K6 +2
+Typ obrażeń: obuchowe
+Specjalne:
+ Pozwala rzucać czary szkoły Nekromancji
+Waga: 4
+Opóźnienie: 2
+Rodzaj biegłości: kij
+Typ broni: 2-ręczna
+Wymagana siła: 5 
+Wymagany poziom: 13
+Może używać:
+ Nekromanta~
+@20687 = ~Kostur ten dołącza zestaw czarów z danej szkoły magii. Przedmioty takie są niezwykle przydatne dla specjalistów.
+
+PARAMETRY:
+
+Obrażenia: 1K6 +2
+Typ obrażeń: obuchowe
+Specjalne:
+ Pozwala rzucać czary szkoły Przemian
+Waga: 4
+Opóźnienie: 2
+Rodzaj biegłości: kij
+Typ broni: 2-ręczna
+Wymagana siła: 5 
+Wymagany poziom: 13
+Może używać:
+ Mistrz Przemian~
+@20688 = ~Dziennik Niechybnego Ostrza~
+@20689 = ~Szorstkie i szybkie ruchy niewprawnego pisarza cechują pismo znaczące strony tej księgi, zawierającej obrazowe opisy gwałtu i zniszczenia. Kilka wpisów o czynach z przeszłości pozwala ci dowiedzieć się więcej o działalności Niechybnego Ostrza: rozkazy wydane przezeń przed, i w czasie napadu na Soubar i okoliczne gospodarstwa; wcześniejsze opisy dotyczą podboju Triel. W dzienniku nie ma nic więcej, co nie było by ci już wiadomym, dlatego umieszczasz go, jako dowód, w swojej sakwie.~
+@20690 = ~Szorstkie i szybkie ruchy niewprawnego pisarza cechują pismo znaczące strony tej księgi, zawierającej obrazowe opisy gwałtu i zniszczenia. Kilka wpisów o czynach z przeszłości pozwala ci dowiedzieć się więcej o działalności Niechybnego Ostrza: rozkazy wydane przezeń przed, i w czasie napadu na Soubar i okoliczne gospodarstwa; wcześniejsze opisy dotyczą podboju Triel.
+
+Jednakże jeden wpis przyciąga twoją uwagę. Nie posiada daty, ale, ponieważ nie ma po nim wielu nowszych, musiał zostać umieszczony tam całkiem niedawno:
+
+„Kupiony przeze mnie oberżysta spełnił swoje zadanie dość dobrze, chociaż nie jestem zadowolony z jego kontaktów z Pomiotem Bhaala. Nie powinien zostać zdemaskowany przez Dziecię, ale zapłacił za swój błąd. Fakt jego odkrycia zmusza mnie jednak do użycia drastycznych środków przeciw Soubar, szybciej, niż sobie tego życzyłem i oczekuję, że do końca roku cały region znajdzie się wreszcie pod moją kontrolą.”
+
+W dzienniku nie ma nic więcej, co nie było by ci już wiadomym, dlatego umieszczasz go, jako dowód, w swojej sakwie.~
+@20691 = ~Szorstkie i szybkie ruchy niewprawnego pisarza cechują pismo znaczące strony tej księgi, zawierającej obrazowe opisy gwałtu i zniszczenia. Kilka wpisów o czynach z przeszłości pozwala ci dowiedzieć się więcej o działalności Niechybnego Ostrza: rozkazy wydane przezeń przed, i w czasie napadu na Soubar i okoliczne gospodarstwa; wcześniejsze opisy dotyczą podboju Triel.
+
+Jednakże jeden wpis przyciąga twoją uwagę. Nie posiada daty, ale, ponieważ nie ma po nim wielu nowszych, musiał zostać umieszczony tam całkiem niedawno:
+
+„Przekupiony, by mi pomagać, mag spełnił swoje zadanie dość dobrze, chociaż nie jestem zadowolony z jego kontaktów z Pomiotem Bhaala. Nie powinien zostać zdemaskowany przez Dziecię, ale zapłacił za swój błąd. Fakt jego odkrycia zmusza mnie jednak do użycia drastycznych środków przeciw Soubar, szybciej, niż sobie tego życzyłem i oczekuję, że do końca roku cały region znajdzie się wreszcie pod moją kontrolą.”
+
+W dzienniku nie ma nic więcej, co nie było by ci już wiadomym, dlatego umieszczasz go, jako dowód, w swojej sakwie.~
+@20692 = ~Szorstkie i szybkie ruchy niewprawnego pisarza cechują pismo znaczące strony tej księgi, zawierającej obrazowe opisy gwałtu i zniszczenia. Kilka wpisów o czynach z przeszłości pozwala ci dowiedzieć się więcej o działalności Niechybnego Ostrza: rozkazy wydane przezeń przed, i w czasie napadu na Soubar i okoliczne gospodarstwa; wcześniejsze opisy dotyczą podboju Triel.
+
+Jednakże jeden wpis przyciąga twoją uwagę. Nie posiada daty, ale, ponieważ nie ma po nim wielu nowszych, musiał zostać umieszczony tam całkiem niedawno:
+
+„Mały chłopiec, syn miejscowego rolnika, okazał się być znakomitym wyborem – dzięki niemu mogłem, bez rzucania podejrzeń na siebie, szpiegować Soubar. Spełnił swoje zadanie dość dobrze, chociaż nie jestem zadowolony z jego kontaktów z Pomiotem Bhaala. Nie powinien zostać zdemaskowany przez Dziecię, ale zapłacił za swój błąd. Fakt jego odkrycia zmusza mnie jednak do użycia drastycznych środków przeciw Soubar, szybciej, niż sobie tego życzyłem i oczekuję, że do końca roku cały region znajdzie się wreszcie pod moją kontrolą.”
+
+W dzienniku nie ma nic więcej, co nie było by ci już wiadomym, dlatego umieszczasz go, jako dowód, w swojej sakwie.~
+@20693 = ~Szorstkie i szybkie ruchy niewprawnego pisarza cechują pismo znaczące strony tej księgi, zawierającej obrazowe opisy gwałtu i zniszczenia. Kilka wpisów o czynach z przeszłości pozwala ci dowiedzieć się więcej o działalności Niechybnego Ostrza: rozkazy wydane przezeń przed, i w czasie napadu na Soubar i okoliczne gospodarstwa; wcześniejsze opisy dotyczą podboju Triel.
+
+Jednakże jeden wpis przyciąga twoją uwagę. Nie posiada daty, ale, ponieważ nie ma po nim wielu nowszych, musiał zostać umieszczony tam całkiem niedawno:
+
+„Rolnicy, których wybrałem, by zdradzili swój lud, okazali się być znakomitym wyborem – dzięki nim mogłem, bez rzucania podejrzeń na siebie, szpiegować Soubar. Spełnili swoje zadanie dość dobrze, chociaż nie jestem zadowolony z ich kontaktów z Pomiotem Bhaala. Nie powinni zostać zdemaskowani przez Dziecię, ale zapłacili za swój błąd. Fakt ich odkrycia zmusza mnie jednak do użycia drastycznych środków przeciw Soubar, szybciej, niż sobie tego życzyłem i oczekuję, że do końca roku cały region znajdzie się wreszcie pod moją kontrolą.”
+
+W dzienniku nie ma nic więcej, co nie było by ci już wiadomym, dlatego umieszczasz go, jako dowód, w swojej sakwie.~
+@20694 = ~Szorstkie i szybkie ruchy niewprawnego pisarza cechują pismo znaczące strony tej księgi, zawierającej obrazowe opisy gwałtu i zniszczenia. Kilka wpisów o czynach z przeszłości pozwala ci dowiedzieć się więcej o działalności Niechybnego Ostrza: rozkazy wydane przezeń przed, i w czasie napadu na Soubar i okoliczne gospodarstwa; wcześniejsze opisy dotyczą podboju Triel.
+
+Jednakże jeden wpis przyciąga twoją uwagę. Nie posiada daty, ale, ponieważ nie ma po nim wielu nowszych, musiał zostać umieszczony tam całkiem niedawno:
+
+„Burmistrz Soubar kosztował mnie znacznie mniej, niż zakładałem. Okazał się być znakomitym wyborem, by dać mi potrzebną o mieście wiedzę, spełnił swoje zadanie dość dobrze, chociaż nie jestem zadowolony z jego kontaktów z Pomiotem Bhaala. Nie powinien zostać zdemaskowany przez Dziecię, ale zapłacił za swój błąd. Fakt jego odkrycia zmusza mnie jednak do użycia drastycznych środków przeciw Soubar, szybciej, niż sobie tego życzyłem i oczekuję, że do końca roku cały region znajdzie się wreszcie pod moją kontrolą.”
+
+W dzienniku nie ma nic więcej, co nie było by ci już wiadomym, dlatego umieszczasz go, jako dowód, w swojej sakwie.~
+@20695 = ~Szorstkie i szybkie ruchy niewprawnego pisarza cechują pismo znaczące strony tej księgi, zawierającej obrazowe opisy gwałtu i zniszczenia. Kilka wpisów o czynach z przeszłości pozwala ci dowiedzieć się więcej o działalności Niechybnego Ostrza: rozkazy wydane przezeń przed, i w czasie napadu na Soubar i okoliczne gospodarstwa; wcześniejsze opisy dotyczą podboju Triel.
+
+Jednakże jeden wpis przyciąga twoją uwagę. Nie posiada daty, ale, ponieważ nie ma po nim wielu nowszych, musiał zostać umieszczony tam całkiem niedawno:
+
+„Łowca, którego namówiłem do szpiegowania miasta, sprawił się lepiej, niż zakładałem. Okazał się być znakomitym wyborem, by dać mi potrzebną o mieście wiedzę – spełnił swoje zadanie dość dobrze, chociaż nie jestem zadowolony z jego kontaktów z Pomiotem Bhaala. Nie powinien zostać zdemaskowany przez Dziecię, ale zapłacił za swój błąd. Fakt jego odkrycia zmusza mnie jednak do użycia drastycznych środków przeciw Soubar, szybciej, niż sobie tego życzyłem i oczekuję, że do końca roku cały region znajdzie się wreszcie pod moją kontrolą.”
+
+W dzienniku nie ma nic więcej, co nie było by ci już wiadomym, dlatego umieszczasz go, jako dowód, w swojej sakwie.~
+@20696 = ~Tarcza Rolfa Niechybne Ostrze~
+@20697 = ~W posiadanie tej potężnej tarczy udało ci się wejść dzięki pokonaniu przywódcy bandytów, Rolfa Niechybne Ostrze, w jego twierdzy leżącej na północ od Soubar. Jest ona naprawdę ważnym przedmiotem i powinno się ją cenić, ponieważ niejednokrotnie może uratować życie, kiedy będziesz przemierzać Faerûn. Obniża KP o 6 i dodaje 3 do wszystkich rzutów obronnych, dodatkowo zwiększa prędkość poruszania się o 2 i zapewnia całkowitą odporność na nieumagicznione bronie dystansowe. 
+
+PARAMETRY:
+
+Klasa Pancerza: +6
+Specjalne:
+ Odporność na zwykłe bronie dystansowe
+ Zwiększa prędkość poruszania się
+Waga: 10
+Wymagana siła: 16
+Może używać:
+ Wojownik~
+@20698 = ~Miecz Rolfa Niechybne Ostrze~
+@20699 = ~Ten miecz, dzierżony przeciwko tobie w straszliwej walce, stał się twoją własnością dzięki pokonaniu przywódcy bandytów, Rolfa Niechybne Ostrze, w jego twierdzy leżącej na północ od Soubar. Jest on broną zaiście godną twoich umiejętności, jako, że pozwala przebić się przez osłony większości innych stworzeń. Trafieni przeciwnicy poniżej 18. poziomu natychmiast umierają; zdolność ta staje się przydatna zwłaszcza w walce z wieloma potężnymi przeciwnikami.
+
+PARAMETRY:
+
+Obrażenia: 2K6 +3
+TraK0: +3
+Typ obrażeń: sieczne
+Specjalne:
+ Wrogowie poniżej 18. poziomu giną natychmiast po trafieniu, chyba, że uda im się rzut przeciw śmierci z modyfikatorem -2
+Waga: 8
+Opóźnienie: 4
+Rodzaj biegłości: miecz półtoraręczny
+Typ broni: 1-ręczna
+Wymagana siła: 15 
+Może używać:
+ Wojownik~
+@20700 = ~Konopny sznur~
+@20701 = ~Długość tej liny jest wystarczająca, by umożliwić przeprawę przez Chionthar – wystarczy oba jej końce umocować na przeciwległych brzegach rzeki, co zapobiegnie porwaniu przez jej wartki nurt.~
+@20702 = ~Flet~
+@20703 = ~Fujarka szczurołapa~
+@20704 = ~Jest to jedna z dość licznie rozpowszechnionych fujarek, mających jedno zadanie: prowadzić szczury dokądkolwiek podąży grający. Podczas grania z instrumentu wydobywają się dziwne, hipnotyzujące dźwięki, które zdają się uspokajać przebywające w pobliżu szczury. Dla jednych jest to błogosławieństwo, dla innych przekleństwo. Zagranie na fujarce przyciąga te gryzonie, gromadzące się licznie wokół źródła muzyki.
+
+PARAMETRY:
+
+Specjalne:
+ Grający przyzywa 25 szczurów~
+@20705 = ~To jest klucz, który dała ci Selence Gwiezdne Wzgórze. Nie powiedziała do czego mógłby być użyty, stwierdziła jednak, że jeżeli znajdziesz zamknięte pomieszczenie, które będziesz mógł nim otworzyć, powinieneś znaleźć tam więcej informacji mających doprowadzić cię do poszukujących ciebie informatorów.~
+@20706 = ~Sakwa~
+@20707 = ~Sakwa Selence~
+@20708 = ~Podobnie, jak sakwy noszone przez podróżników, żaków i poszukiwaczy przygód, również tę można nosić przerzuconą przez jedno lub oba ramiona, ewentualnie trzymać w dłoni, co umożliwia zamocowany powyżej, zabezpieczającego rzeczy przed wypadnięciem podczas podróży, zamknięcia uchwyt. Wewnątrz znajdują się liczne kieszonki, które zapobiegają przemieszczaniu drobnych przedmiotów, takich jak pióra, butelki atramentu czy kawałki chleba; znajdują się tam również skórzane rzemienie pozwalające na bezpieczne przechowywanie podczas podróży.
+
+PARAMETRY:
+
+Waga: 2~
+@20709 = ~To sakwa, w której Selence Gwiezdne Wzgórze przechowuje większość ze swoich towarów na sprzedaż. Nie pozwoli ci jej zabrać dopóki żyje, jednak możesz zapoznać się z jej zawartością; niestety, nie możesz liczyć na żadną zniżkę.~
+@20710 = ~O Shadows over Soubar:
+Do nieoficjalnych dodatków dla gier opartych na Silniku Infinity (DSotSC, TDD), jak to jest w zwyczaju, dodaje się informacje o nich; dlatego pomyślałem, że również to uczynię. Oto rezultat:
+Po pierwsze, jestem cbisson, twórca SoS. Chciałbym podziękować wszystkim grającym w mój mały (300 MB to jednak nie tak mało*) dodatek, mając nadzieję, że będzie w stanie was zainteresować. Mogę ci powiedzieć (jeśli tylko masz ochotę), że miałem sporo frajdy tworząc SoS, pomimo rozlicznych problemów towarzyszących mi podczas realizacji tego zamierzenia. Zapełniłem kopiami dwa dyski twarde laptopa i więcej płyt CD, niż jestem w stanie zliczyć, a mimo to straciłem obszary cmentarzyska i wszystko związane z questem dla Selence – obrabowaniem Targu Przygód. Nie stanowiło większego problemu ponowne stworzenie tych plików, jednak spowodowało to dwu-trzytygodniowe opóźnienie.
+Po drugie, zdaję sobie sprawę, że główny wątek nie jest rewelacyjny pod jakimkolwiek względem, mam na myśli to, na ile oryginalnym pomysłem jest napaść na miasto przez grupę bandytów? Cóż, jakby nie było, myślę, że całkiem niezłą robotą było napisanie w większości indywidualnych ról dla wszystkich zadań. Na przykład, bardzo cieszy mnie ujęcie dialogów za kulisami pierwszego planu i osób z nim związanych, jak Selence i jej ciągoty do kradzieży kieszonkowych. Opisanie Piekielnych ostrzy, które zakrawa nieomal na oszustwo – dużo radości powinno dać odkrycie, że zasada, na jakiej działają, była zamierzona, nawet jeśli wygląda to na zrobione odrobinę mechanicznie. Tak więc mam nadzieję, że masz możliwość, by rozsiąść się i zobaczyć kilka z tych rzeczy.
+Po trzecie, myślę, że powinienem poświęcić kilka słów samemu procesowi kreacji. Nic z tych zamierzeń nie stałoby się możliwym do realizacji, gdyby nie bezpośrednie wsparcie tak wielu ludzi, w większości należących do TeamBG. Ken Baker, TL, Cat, Gorin, Gaelion and PatternStorm, gafman, Theo, Manveru, Maltanar i Jon. Wybaczcie, jeśli kogokolwiek pominąłem... i proszę o kontakt – sprostuję to w łatce! Bez ich umiejętności tworzenia licznych programów, które użyłem do kreacji SoS, nie czytałbyś teraz tych słów, jako, że nawet nie próbowałbym podjąć się tego zadania. Tak więc, ze słowami największego uznania dla tych programistów, powiem: dziękuję za kawał dobrej roboty.  
+Na koniec, kiedy piszę te słowa, zakończenie prac nad Shadows of Soubar jest coraz bliższe. To, co szacowałem na ok. 150 MB z może 40 dodatkowymi lokacjami, rozrosło się do ok. 300 MB i blisko 100 obszarów, w tym trzy zupełnie nowego rodzaju. To, co planowałem na 4-5 miesięcy, zajęło całe 9. Hej, mogłem mieć dziecko w tym czasie. Nie, czekaj, nie mogę mieć dziecka, ale miałem sporo męczącej uciechy przez ostatnie dziewięć miesięcy, a teraz nie ma nic do roboty z tym dodatkiem, jeśli czaisz, co mam na myśli (mrugnięcie mrugnięcie, szturch szturch).
+Poważnie jednak, jestem całkiem zadowolony z wyniku. Shadows over Soubar są moim osiągnięciem, a z Wami wszystkimi, którzy w gracie, być może będzie to także udane i warte swej ceny przedsięwzięcie.
+Dziękuję,
+wszystko, co mam najlepszego,
+z Bożym błogosławieństwem,
+CBisson
+(**** poniżej następuje kilka krwawych plam ze straszliwymi literami, które tworzą napis: Król tu był ****)
+* Tyle miał w pierwotnej, nie-WeiDU'owskiej wersji, dziś dzięki panu Westleyowi Weimerowi, który stworzył genialne WeiDU, mod „schudł” do 64 MB, ponadto jest kompatybilny z innymi (przyp. – m).
+
+Wersja PL: Gwiazdy Mystry (SoM), część Klanu Children of Bhaal
+Tłumaczący: morgan, Cuttooth, A.Kapuśniak, chisette, gumilka, Kynio
+Korekta: morgan, Cuttooth, kol, Torn
+Podziękowania: dla wszystkich zaangażowanych w procesy tłumaczenia i korekty, którzy udzielali się na Forum tłumaczenia
+
+Dedykacja:
+„Trauriger Sonntag, Dein Abend ist nicht mehr weit
+Mit schwarzen Schatten teil ich meine Einsamkeit.
+Schließ' ich die Augen dann seh' ich sie hundertfach;
+Ich kann nicht schlafen und sie werden nie mehr wach...
+Ich seh' Gestalten ziehen im Zigarettenrauch
+Laßt mich nicht hier, sagt den Engeln ich komme auch.”
+Rezső Seress
+
+„Én mennék veled, de nem akarod, csak nézek utánad az ablakon.
+ahogy egy kisfiú, ha nem hiszi el, hogy most már menni kell.
+A mesének vége és álmodom, hogy virág nyílik a domboldalon
+a felhők fölött ragyog a nap, ha itt lennél velem.
+Én letörölném a könnyeid, és elmondanám, hogy szép lehet
+a holnap, hogy ha elhiszed, ha itt lennél velem.
+
+Ha itt lennél velem, és fognád a két kezem
+én nem engedném el többé már sosem.”
+Bodi László
+
+„Nikt nie zna ścieżek gwiazd, Wybrańcem kto wśród nas?
+Zapukał ktoś – to do mnie gość!?
+Włóczyłem się jak cień, Czekałem na ten dzień
+
+Nieśmiało sunie brzask, Zatrzymać chciałbym czas;
+Inaczej jest – czas musi biec.
+Gdzieś w dali zapiał kur, Niemodny wdziewasz strój
+Już stoisz w drzwiach jak dziwny ptak.”
+Edward Stachura
+
+Dorottyám illetve Dúrkám (emlékszel még?), igazán szerettelek, de nem értettem ekkor (mint mindig), mit éreztem Hozzád. Sokat kaptam Tőled, semmit sem adtam Neked. Nagyon örülöm, hogy mindent sikerült életedben. Remélem, hogy tudni fogsz elfelejteni engem és megbocsátoni egész fájdalmadat, amit tőlem kaptad. Mindent köszönöm szépen és bocsánatot kérem. Sok szerencét.
+							coordinatorus~
+@20711 = ~Identyfikator~
+@20712 = ~Papiery te zawierają twoje rozkazy i potwierdzają twoje członkostwo w Straży Soubar. Musisz obchodzić się z nimi ostrożnie przez cały czas kiedy przynależysz do tej organizacji.~
+@20713 = ~Strażnik Straży Soubar~
+@20714 = ~Kostur ten może ożywić szkielety, jednak każde takie, zainicjowane słowem „Powstań!”, użycie kosztuje jeden ładunek. Szkielety pozostają pod kontrolą dzierżącego (podobnie jak Ożywienie martwego), jednak, jeśli kostur zmieni właściciela, przejmie on kontrolę również nad przywołanymi nieumarłymi. Szkielety muszą mieć czaszki, aczkolwiek nie ma potrzeby, by szkielety były kompletne, jednak ewentualne braki mają oczywiście wpływ na ich działania lub/i zdolności ruchowe. Ożywienie jest trwałe, aż do rozproszenia magii lub zniszczenia nieumarłych.
+Jednak czwarta tych kosturów ma także dodatkową właściwość: potrafi uleczyć złamane nogi, zarówno żyjących, jak i martwych istot. Kosztem jednego ładunku przyłączy utraconą kończynę czy palec, lub przywróci PŻ lecząc rany. Do przyłączenia mogą zostać użyte członki nie należące do poddanego leczeniu; tak więc sterta kości może posłużyć do uzupełnienia uszkodzonych szkieletów. Kostury te wykonane są zazwyczaj z hebanu zakończonego czaszką z kości słoniowej lub skonstruowane z gładko wypolerowanej czaszki połączonej z olbrzymiego rozmiaru kością udową.
+
+PARAMETRY:
+
+Obrażenia: 1K6 +2
+TraK0: +2
+Specjalne:
+ Za cenę jednego ładunku pozwala przywołać szkielety (jak Ożywienie martwego)
+ Pozwala rzucić Leczenie Poważnych ran
+Waga: 3
+Opóźnienie: 1
+Rodzaj biegłości: kij
+Typ broni: 2-ręczna
+Wymagana siła: 5~
+@20715 = ~Podróżna sakwa~
+@20716 = ~Ten worek jest prostą sakwą, którą dał ci prefekt Straży Soubar. Zawiera kilka przedmiotów, które możesz zatrzymać udając się do położonych z dala od miasta gospodarstw.~
+@20717 = ~Serce robaka wstrząsów~
+@20718 = ~To serce jeszcze do niedawna biło w trzewiach robaka wstrząsów. Posiada właściwości odpowiadające wierzeniom zjadających serca pokonanych wrogów barbarzyńców – sądzą oni, że w ten sposób mogą posiąść ich siłę i mądrość*, z tym że w tym przypadku o 1 na okres 2 godzin wzrastają siła i kondycja, jednak posiłek ten nie pozostaje bez wpływu na jedzącego, który czuje się nieco niezdrów (traci 10 PŻ).
+
+*W rzeczywistości odwagę (przyp. – m)
+
+Nie może używać:
+ Zabójca magów~
+@20719 = ~Święta zbroja Torma~
+@20720 = ~Tak znakomicie wykonana zbroja płytowa została pobłogosławiona przez Torma i jego kler. Napierśnik inkrustowano wizerunkiem świętego symbolu tego boga z wygrawerowanym pod spodem (tuż powyżej dolnej krawędzi) napisem „IRNI”, którego znaczenie jest ci nieznane.
+Chociaż nie została umagiczniona, jest jednak uświęcona i przesiąknięta boską opieką – chroni noszącego przed skutkami Negatywnej energii (np. Wyssanie poziomów), dodaje również podobne premie jak Błogosławieństwo Torma.
+
+PARAMETRY:
+
+Klasa Pancerza: 3
+Waga: 18
+Wymagana siła: 12
+Nie może używać:
+ Bard
+ Druid
+ Mag
+ Złodziej
+ Zmiennokształtny
+ Barbarzyńca
+ Łucznik
+ Tropiciel
+ Władca zwierząt
+ Kensai
+ Postać o charakterze złym
+ Postać o chaotycznym charakterze~
+@20721 = ~Święty miecz Torma~
+@20722 = ~Broń ta została pobłogosławiona przez wszechmogącego Torma, jednak efekty tego zauważalne są jedynie, gdy jest dobyta. Po pierwsze, trafione demoniczne istoty zostają spetryfikowane (chyba, że uda im się wykonać rzut obronny przeciw czarom z modyfikatorem -2). Ponadto dzierżący ostrze otrzymuje po dodatkowym zaklęciu kapłańskim 6 i 7 poziomu, oraz 5% do odporności na magię i +1 do siły.
+
+PARAMETRY:
+
+Obrażenia: 1K10 +3
+TraK0: +3
+Typ obrażeń: sieczne
+Specjalne:
+ Dodaje po jednym zaklęciu kapłańskim 6 i 7 poziomu
+ +5% do odporności na magię
+ +1 do siły
+ Wszystkie trafione demoniczne istoty muszą wykonać udany rzut przeciwko czarom z modyfikatorem -2, albo zostaną spetryfikowane
+Waga: 10
+Opóźnienie: 7
+Rodzaj biegłości: miecz oburęczny
+Typ broni: 2-ręczna
+Wymagana siła: 14 
+Nie może używać:
+ Druid
+ Kapłan
+ Mag
+ Złodziej
+ Władca zwierząt~
+@20723 = ~Zainfekowano likantropią!!!~
+@20724 = ~Wino~
+@20725 = ~Zimowe wino~
+@20726 = ~To jest butelka wina. Możesz ją otworzyć i wypić zawartość, kiedy tylko masz ochotę, możesz jednak zachować ją w nienaruszonym stanie w nadziei, że jej wartość wraz z upływem czasu wzrośnie. Jeśli chcesz dowiedzieć się więcej o samym winie, jego tłoczeniu, a zwłaszcza o winobraniu, skosztuj kilku gatunków tego szlachetnego trunku dostępnych u kipera w tawernie Oskara w Soubar.~
+@20727 = ~Wino arabellańskie~
+@20728 = ~Wino berduskańskie~
+@20729 = ~Krwawe wino~
+@20730 = ~Wino saerlooniańskie~
+@20731 = ~Wino alurlyathańskie~
+@20732 = ~Wino z Wrót Zachodu~
+@20733 = ~Białe wino~
+@20734 = ~Czerwone wino~
+@20735 = ~Wino murannijskie~
+@20736 = ~Wino corwelliańskie~
+@20737 = ~Wino thayviańskie~
+@20738 = ~Rocznik 1369 KD
+
+To jest butelka wina. Możesz ją otworzyć i wypić zawartość, kiedy tylko masz ochotę, możesz jednak zachować ją w nienaruszonym stanie w nadziei, że jej wartość wraz z upływem czasu wzrośnie. Jeśli chcesz dowiedzieć się więcej o samym winie, jego tłoczeniu, a zwłaszcza o winobraniu, skosztuj kilku gatunków tego szlachetnego trunku dostępnych u kipera w tawernie Oskara w Soubar.~
+@20739 = ~Rocznik 1358 KD
+
+To jest butelka wina. Możesz ją otworzyć i wypić zawartość, kiedy tylko masz ochotę, możesz jednak zachować ją w nienaruszonym stanie w nadziei, że jej wartość wraz z upływem czasu wzrośnie. Jeśli chcesz dowiedzieć się więcej o samym winie, jego tłoczeniu, a zwłaszcza o winobraniu, skosztuj kilku gatunków tego szlachetnego trunku dostępnych u kipera w tawernie Oskara w Soubar.~
+@20740 = ~Rocznik 1314 KD
+
+To jest butelka wina. Możesz ją otworzyć i wypić zawartość, kiedy tylko masz ochotę, możesz jednak zachować ją w nienaruszonym stanie w nadziei, że jej wartość wraz z upływem czasu wzrośnie. Jeśli chcesz dowiedzieć się więcej o samym winie, jego tłoczeniu, a zwłaszcza o winobraniu, skosztuj kilku gatunków tego szlachetnego trunku dostępnych u kipera w tawernie Oskara w Soubar.~
+@20741 = ~Rocznik 1290 KD
+
+To jest butelka wina. Możesz ją otworzyć i wypić zawartość, kiedy tylko masz ochotę, możesz jednak zachować ją w nienaruszonym stanie w nadziei, że jej wartość wraz z upływem czasu wzrośnie. Jeśli chcesz dowiedzieć się więcej o samym winie, jego tłoczeniu, a zwłaszcza o winobraniu, skosztuj kilku gatunków tego szlachetnego trunku dostępnych u kipera w tawernie Oskara w Soubar.~
+@20742 = ~Rocznik 1288 KD
+
+To jest butelka wina. Możesz ją otworzyć i wypić zawartość, kiedy tylko masz ochotę, możesz jednak zachować ją w nienaruszonym stanie w nadziei, że jej wartość wraz z upływem czasu wzrośnie. Jeśli chcesz dowiedzieć się więcej o samym winie, jego tłoczeniu, a zwłaszcza o winobraniu, skosztuj kilku gatunków tego szlachetnego trunku dostępnych u kipera w tawernie Oskara w Soubar.~
+@20743 = ~Rocznik 1266 KD
+
+To jest butelka wina. Możesz ją otworzyć i wypić zawartość, kiedy tylko masz ochotę, możesz jednak zachować ją w nienaruszonym stanie w nadziei, że jej wartość wraz z upływem czasu wzrośnie. Jeśli chcesz dowiedzieć się więcej o samym winie, jego tłoczeniu, a zwłaszcza o winobraniu, skosztuj kilku gatunków tego szlachetnego trunku dostępnych u kipera w tawernie Oskara w Soubar.~
+@20744 = ~Wino turmijskie~
+@20745 = ~Wino lantańskie~
+@20746 = ~Rocznik 1342 KD
+
+To jest butelka wina. Możesz ją otworzyć i wypić zawartość, kiedy tylko masz ochotę, możesz jednak zachować ją w nienaruszonym stanie w nadziei, że jej wartość wraz z upływem czasu wzrośnie. Jeśli chcesz dowiedzieć się więcej o samym winie, jego tłoczeniu, a zwłaszcza o winobraniu, skosztuj kilku gatunków tego szlachetnego trunku dostępnych u kipera w tawernie Oskara w Soubar.~
+@20747 = ~Rocznik 1338 KD
+
+To jest butelka wina. Możesz ją otworzyć i wypić zawartość, kiedy tylko masz ochotę, możesz jednak zachować ją w nienaruszonym stanie w nadziei, że jej wartość wraz z upływem czasu wzrośnie. Jeśli chcesz dowiedzieć się więcej o samym winie, jego tłoczeniu, a zwłaszcza o winobraniu, skosztuj kilku gatunków tego szlachetnego trunku dostępnych u kipera w tawernie Oskara w Soubar.~
+@20748 = ~Wino lantańskie~
+@20749 = ~Rocznik 1304 KD
+
+To jest butelka wina. Możesz ją otworzyć i wypić zawartość, kiedy tylko masz ochotę, możesz jednak zachować ją w nienaruszonym stanie w nadziei, że jej wartość wraz z upływem czasu wzrośnie. Jeśli chcesz dowiedzieć się więcej o samym winie, jego tłoczeniu, a zwłaszcza o winobraniu, skosztuj kilku gatunków tego szlachetnego trunku dostępnych u kipera w tawernie Oskara w Soubar.~
+@20750 = ~Wino Shou Lung~
+@20751 = ~Rocznik 1360 KD
+
+To jest butelka wina. Możesz ją otworzyć i wypić zawartość, kiedy tylko masz ochotę, możesz jednak zachować ją w nienaruszonym stanie w nadziei, że jej wartość wraz z upływem czasu wzrośnie. Jeśli chcesz dowiedzieć się więcej o samym winie, jego tłoczeniu, a zwłaszcza o winobraniu, skosztuj kilku gatunków tego szlachetnego trunku dostępnych u kipera w tawernie Oskara w Soubar.~
+@20752 = ~Klucz do sejfu Sir Williama~
+@20753 = ~Kluczem tym otworzyć można w domu Sir Williama w Athkatli ukryty za gobelinem sejf. Wygląda na to, że nie był on nigdy łaskaw zapłacić Selence Gwiezdne Wzgórze za świadczone mu usługi, a zdobycie tych pieniędzy zawdzięcza jej; wykonywała ona dlań, gdy nie chciał, by były z nim kojarzone, wszelkie czynności, o których z góry wiadomo było, że są nielegalne.~
+@20754 = ~Pismo Williama~
+@20755 = ~Tutaj powinny widnieć jakieś słowa...~
+@20756 = ~Instalowanie czarow...~
+@20757 = ~Znana klasa i poziom~
+@20758 = ~Płonąca smoła~
+@20759 = ~Gwałtowny nurt~
+@20760 = ~Porwał cię wartki nurt w rzece Chionthar; miota tobą więcej razy, niż jesteś w stanie policzyć.~
+@20761 = ~Śmierdząca chmura~
+@20762 = ~Zimna woda~
+@20763 = ~Topniejący śnieg z gór spowodował, że woda w rzece jest lodowata, pobyt w niej przyprawia cię o dreszcze.~
+@20764 = ~Instalowanie sklepow...~
+@20765 = ~Apteka w Soubar~
+@20766 = ~U Szalonego Eda~
+@20767 = ~Skład Erdane'a~
+@20768 = ~Sklep Reyny~
+@20769 = ~Karczma Berdy~
+@20770 = ~Karczma i tawerna Narwal~
+@20771 = ~Pod Rozszczepionym Stopniem~
+@20772 = ~U Mary~
+@20773 = ~Tawerna Oskara~
+@20774 = ~Modnie – od Jill Anny~
+@20775 = ~Jadłodajnia Doliniarza~
+@20776 = ~Luskańska zupa z owoców morza~
+@20777 = ~Polędwiczki~
+@20778 = ~Przystawki warzywne~
+@20779 = ~Półmisek tuńczyka~
+@20780 = ~Kromka chleba~
+@20781 = ~Pieczyste po cormyrsku~
+@20782 = ~Półmisek krewetek~
+@20783 = ~Parówki po iriaeborańsku~
+@20784 = ~Zupa z owoców morza z Waterdeep~
+@20785 = ~Wędzonka z Wrót Zachodu~
+@20786 = ~Prawie legalne towary Selence Gwiezdne Wzgórze~
+@20787 = ~Kiper poleca~
+@20788 = ~Wino thayviańskie – 1358 KD~
+@20789 = ~Wino thayviańskie – 1369 KD~
+@20790 = ~Wino lantańskie – 1338 KD~
+@20791 = ~Wino thayviańskie – 1266 KD~
+@20792 = ~Wino lantańskie – 1304 KD~
+@20793 = ~Wino lantańskie – 1369 KD~
+@20794 = ~Wino Shou Lung – 1360 KD~
+@20795 = ~Wino lantańskie – 1342 KD~
+@20796 = ~Wino thayviańskie – 1314 KD~
+@20797 = ~Wino thayviańskie – 1290 KD~
+@20798 = ~Wino Shou Lung – 1342 KD~
+@20799 = ~Wino thayviańskie – 1288 KD~
+@20800 = ~Instalowanie podklasy pasera...~
+@20802 = ~PASER: Jest czarnorynkowym handlarzem nielegalnymi towarami. Prawie zawsze można go znaleźć siedzącego w mieście, gdzie potencjalnych klientów (i ofiar) jest najwięcej, jak również zdobyczy, w którą zaopatrują go złodzieje. Kluczową, dla zostania dobrym paserem, cechą jest bystry umysł, by oszacować tak ludzi, jak i towary, lecz również nie popaść w konflikt z prawem.
+Paser stanowi podporę skomplikowanej siatki czarnego rynku. Złodzieje sprzedają mu swoje prawie legalne zdobycze za nieco mniej pieniędzy, niż są w rzeczywistości warte, on z kolei wprowadza te „gorące” towary na czarny rynek. Jeżeli miejscem jego działalności jest duże miasto, a dobra są dostatecznie nieznaczne (przedmioty typu klejnot z korony miejscowego monarchy zdecydowanie odpadają), mogą być redystrybuowane prosto w ręce lokalnych nabywców. Jeśli zaś uważa, że jakiś towar jest „zbyt gorący”, będzie próbował zorganizować przemyt i sprzedać gdzieś indziej. Prawdziwym wyznacznikiem potęgi pasera, nie jest poziom doświadczenia, lecz rozpiętość jego siatki i niezawodność kontaktów w niej. Oczywiście, by ją stworzyć, zdobyć czy utrzymać  potrzebuje dużej dozy przebiegłości i doświadczenia, które może przypadkowo okazać się wysokim poziomem. Może wywodzić się z wszelkich grup społecznych, jednak w fachu tym niezmiernie rzadko trafiają się pochodzący z bogatych i szlacheckich rodów. Jedno jest pewne – działający utrzymują swoją tożsamość w ścisłej tajemnicy, z wiadomych powodów. W takim przypadku inne – znacznie wyższe – są również stawki za świadczone usługi. Czarnorynkowa siatka równie dobrze, jak towary, przenosi informacje. Być może to właśnie paser jest najlepiej poinformowaną osobą w podziemiu. 
+Mniej potężni paserzy (ci o niższej pozycji w siatce, z mniejszą ilością kontaktów) mogą być zmuszeni do używania umiejętności złodziejskich. Kradzież kieszonkowa może dostarczyć trochę dochodu, kiedy interesy kręcą się powoli; stosowanie tego sposobu jako ćwiczenia zręczności także ma pewne walory (chociaż nie jest bezpiecznym oszukiwać klientów). Otwieranie zamków oraz Wykrywanie (i unieszkodliwianie) pułapek stanowią użyteczne umiejętności dla badania przedmiotów handlu. O tych ostatnich dobrze wiedzą nie mogący czasem poradzić sobie np. z ogniotrwałą kasą, włamywacze, którzy po prostu wynoszą całość, mając nadzieję, że ich paser będzie w stanie to otworzyć. Również Czytanie różnych języków może być przydatne do sprawdzania towarów. Umiejętności ukrycia się (Ciche chodzenie itd.) mają pewną wartość na ulicy; drobni paserzy, którzy mają bezpośredni kontakt z klientami mogą poświęcić trochę czasu na ich rozwinięcie, jednak ci potężniejsi często je lekceważą.
+Z powodu jego kontaktów, paser jest przypuszczalnie najlepszą osobą, by znajdować i wynajmować złodziei i przemytników, zwłaszcza na obszarach nie podległych gildii. Cieszą się również dużym uznaniem podziemia w swojej okolicy. Jeśli złodziej nie jest motywowany poważną wendettą, najprawdopodobniej zastosuje się, ze względu na interesy, do zaleceń pasera. Przedstawiciel tej klasy otrzymuje także premię +3 do reakcji ze złodziejami, jeśli ma renomę w środowisku. Jest stosunkowo uprzywilejowany, jednak z powodu konieczności utrzymywania nieprzerwanych kontaktów konieczne jest, by posiadał stałe miejsce pobytu. Oznacza to, że także lokalne władze mogą być świadome jego tożsamości i działalności – mogą one regularnie nękać pomniejszych paserów lub domagać się łapówek czy zatrzymywać w poszukiwaniu informacji.
+Część półludzi może preferować handel tylko wybranymi dobrami, z kolei na przykład krasnolud czy gnom są cenieni jako wybitni rzeczoznawcy rynku kradzionych kamieni szlachetnych czy klejnotów.
+
+Zalety:
+– Może osiągnąć wielkie mistrzostwo w każdej klasie miecza
+– Otrzymuje premię +3 do reakcji ze złodziejami
+– Może skłonić większość złodziei do realizacji swoich poleceń
+– Może wywodzić się z każdej rasy
+
+Wady:
+– Wymagana inteligencja 12~
+@20803 = ~Urok pasera~
+@20804 = ~Selence Gwiezdne Wzgórze~
+@20805 = ~Selence~
+@20806 = ~Zapytana o przeszłość, SELENCE opowiada o tym, jak dorastała na ulicach Athkatli – niezbyt odpowiednim miejscu dla młodej dziewczyny – nie mając nawet cienia szansy na dzieciństwo. Okoliczności zostania młodym, ulicznym złodziejem nie były z pewnością najmilsze, jednak nigdy nie posunie się do stwierdzenia, że w głębi duszy żałuje, iż jej życie nie potoczyło się inaczej. Jak to już jest, jej profesja zawładnęła nią, doprowadzając do jedynego marzenia: kierowania tajną siecią szpiegów, przemytników i rabusiów. Ma plan, jak zostać uznaną za znaczniejszą, niż większość innych w całym Faerûnie i zrobi wszystko, by jej sny się ziściły, nawet jeśli nie zaliczają się do najbardziej etycznych.~
+@21000 = ~paser~
+@21001 = ~Paser~
