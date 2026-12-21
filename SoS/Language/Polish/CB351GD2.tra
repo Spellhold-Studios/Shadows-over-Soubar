@@ -1,0 +1,15 @@
+@0    = ~Hej, ty tam! Strażniku! Wachmistrz chce, żeby wytrenować tych nowych w walce mieczem. Wyposażyć i poinstruować ich.~ ~Hej, ty tam! Strażniku! Wachmistrzyni chce, żeby wytrenować tych nowych w walce mieczem. Wyposażyć i poinstruować ich.~
+@1    = ~Uwaga, strażniku! Wytrenuj tych mężczyzn, aby byli biegli w cięciu mieczem. I zrób to błyskawicznie, strażniku!~
+@2    = ~Strażniku! Wachmistrz <CHARNAME> chce, aby nauczyć tych mężczyzn cięć zza głowy! Wykonać!~ ~Strażniku! Wachmistrzyni <CHARNAME> chce, aby nauczyć tych mężczyzn cięć zza głowy! Wykonać!~
+@3    = ~W porządku, żołnierze! Wachmistrz <CHARNAME> chce, aby każdy z was wiedział, jak używać łuku. To będzie trudniejsze od poprzednich ćwiczeń, ale dzięki ćwiczeniom nauczycie się celności.~ ~W porządku, żołnierze! Wachmistrzyni <CHARNAME> chce, aby każdy z was wiedział, jak używać łuku. To będzie trudniejsze od poprzednich ćwiczeń, ale dzięki ćwiczeniom nauczycie się celności.~
+@4    = ~Strażniku, przygotuj tych mężczyzn do musztry i zaczynaj!~
+@5    = ~Strażniku, przeszkol tych mężczyzn w maszerowaniu rzędami. Stwórz dwie grupy. Niech maszerują w górę i w dół placu.~
+@6    = ~Strażniku, przeszkol tych mężczyzn w marszu kolumnami! Dwa razy! Dwanaście mil marszu!~
+@7    = ~Strażniku, spróbujemy manewrów flankowych. Niech nowi zaczną maszerować w formacjach!~
+@8    = ~Całkiem nieźle, strażniku. Pogratuluj nowym dobrej roboty i jeśli chcesz to przećwicz zwroty w tył i w przód.~
+@9    = ~Dobra robota, strażniku. Nowi wciąż potrzebują trochę praktyki w maszerowaniu, ale musztra idzie im ogólnie nieźle.~
+@10   = ~W porządku, strażniku. Nowi mogliby nieco lepiej maszerować, ale i tak wykonałeś kawał dobrej roboty.~
+@11   = ~Strażniku, wachmistrz <CHARNAME> chce, aby nowi poszli na obchód miasta. Proszę ich wyposażyć i dać im szczegółowe rozkazy!~ ~Strażniku, wachmistrzyni <CHARNAME> chce, aby nowi poszli na obchód miasta. Proszę ich wyposażyć i dać im szczegółowe rozkazy!~
+@12   = ~Strażniku, wachmistrz <CHARNAME> chce, aby nowi ochraniali drogę wiodącą do Soubar. Proszę ich wyposażyć i dać im szczegółowe rozkazy!~ ~Strażniku, wachmistrzyni <CHARNAME> chce, aby nowi ochraniali drogę wiodącą do Soubar. Proszę ich wyposażyć i dać im szczegółowe rozkazy!~
+@13   = ~Tak, wachmistrzu?~ ~Tak, wachmistrzyni?~
+@14   = ~Nic, żołnierzu, możesz odejść.~
