@@ -1,0 +1,13 @@
+@0    = ~Wachmistrzu <CHARNAME>. Mamy rozkaz, by pomóc ci w twoim zadaniu. Będziemy podążać za tobą i pomagać, jeśli czegoś będziesz potrzebować.~  ~Wachmistrzyni <CHARNAME>. mamy rozkaz, by pomóc ci w twoim zadaniu. Będziemy podążać za tobą i pomagać, jeśli będziesz czegoś potrzebować.~
+@1    = ~Wachmistrzu <CHARNAME>? Wchodzimy do tej tawerny? Jeśli tak, to muszę wydać moim ludziom odpowiednie rozkazy.~ ~Wachmistrzyni <CHARNAME>? Wchodzimy do tej tawerny? Jeśli tak, to muszę wydać moim ludziom odpowiednie rozkazy.~
+@2    = ~Nie, żołnierzu. Dlaczego nie pójdziesz teraz ze mną? Mamy inne zadania, które musimy wykonać.~
+@3    = ~Tak jest, żołnierzu. Dziś wieczór będziemy chronić Narwal. Nie chcę widzieć żadnych karczemnych bójek. Jeśli pojawią się problemy, pojmiemy więźniów, tak więc być może trzeba będzie użyć płazów waszych mieczy.~
+@4    = ~Tak jest, wachmistrzu.~ ~Tak jest, wachmistrzyni.~
+@5    = ~Tak jest, wachmistrzu. Jednak jeśli mamy tylko zapobiegać przestępstwom, dlaczego nie weźmiemy tego? Będzie bardziej pomocne, niż twoja broń.~ ~Tak jest, wachmistrzyni. Jednak jeśli mamy tylko zapobiegać przestępstwom, dlaczego nie weźmiemy tego? Będzie bardziej pomocne, niż twoja broń~
+@6    = ~Spotkamy się w środku.~
+@7    = ~Tak jest, wachmistrzu <CHARNAME>? Jakie rozkazy?~ ~Tak jest, wachmistrzyni <CHARNAME>? Jakie rozkazy?~
+@8    = ~Nic, żołnierzu. Tak trzymać.~
+@9    = ~Wygląda na to, że nasze obowiązki tutaj są zakończone. Wróćmy do koszar. Dalej.~
+@10   = ~Ci ludzie tylko sobie piją, wachmistrzu <CHARNAME>. Tak długo, jak nie powodują żadnych problemów, nasza interwencja nie będzie potrzebna.~ ~Ci ludzie tylko sobie piją, wachmistrzyni <CHARNAME>. Tak długo, jak nie powodują żadnych problemów, nasza interwencja nie będzie potrzebna.~
+@11   = ~WACHMISTRZU <CHARNAME>! LUDZIE Z TRIEL SIĘ AWANTURUJĄ! TO WBREW PRAWU! MUSISZ ICH ARESZTOWAĆ ALBO ROZKAZAĆ OBIĆ!~ ~WACHMISTRZYNI <CHARNAME>! LUDZIE Z TRIEL SIĘ AWANTURUJĄ! TO WBREW PRAWU! MUSISZ ICH ARESZTOWAĆ ALBO ROZKAZAĆ OBIĆ!~
+@12   = ~Zgodnie z rozkazem!~
